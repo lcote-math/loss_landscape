@@ -4,6 +4,8 @@ The experiments in this repository accompany my blog post
 **[Small weight updates, big changes: some mental images for pre-training and RL](https://lcotenotesonai.wordpress.com/small-weight-updates/)**.
 The post explains the motivation and how the results fit together; this repository holds the code, data and results.
 
+All code in this repository is AI written.
+
 Background: pre-training moves the weights of a language model by an amount comparable to their norm, but RL typically moves them by only about 1/1000 of their norm. The first four experiments probe the pre-training loss landscape. The last two look at how much a tiny weight change can matter once a model generates long outputs.
 
 ## The experiments
