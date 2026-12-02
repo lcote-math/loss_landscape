@@ -1,0 +1,422 @@
+[
+  {
+    "id": "hard_bakery_00",
+    "question": "A bakery makes 282 trays of 99 rolls each. It sells 20566 rolls. It puts all the remaining rolls into bags containing 8 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 282 trays of 99 rolls each. It sells 20566 rolls. It puts all the remaining rolls into bags containing 8 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 282,
+      "b": 99,
+      "c": 20566,
+      "d": 8,
+      "product": 27918,
+      "remaining": 7352,
+      "answer": 919
+    },
+    "canonical_completion": "Total rolls: 282 * 99 = 27918\nRemaining rolls: 27918 - 20566 = 7352\nBags: 7352 / 8 = 919\nANSWER: 919",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 24,
+        "end": 29,
+        "number": 27918
+      },
+      {
+        "name": "subtract",
+        "start": 63,
+        "end": 67,
+        "number": 7352
+      },
+      {
+        "name": "divide",
+        "start": 85,
+        "end": 88,
+        "number": 919
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_01",
+    "question": "A bakery makes 858 trays of 37 rolls each. It sells 17524 rolls. It puts all the remaining rolls into bags containing 13 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 858 trays of 37 rolls each. It sells 17524 rolls. It puts all the remaining rolls into bags containing 13 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 858,
+      "b": 37,
+      "c": 17524,
+      "d": 13,
+      "product": 31746,
+      "remaining": 14222,
+      "answer": 1094
+    },
+    "canonical_completion": "Total rolls: 858 * 37 = 31746\nRemaining rolls: 31746 - 17524 = 14222\nBags: 14222 / 13 = 1094\nANSWER: 1094",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 24,
+        "end": 29,
+        "number": 31746
+      },
+      {
+        "name": "subtract",
+        "start": 63,
+        "end": 68,
+        "number": 14222
+      },
+      {
+        "name": "divide",
+        "start": 88,
+        "end": 92,
+        "number": 1094
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_02",
+    "question": "A bakery makes 670 trays of 51 rolls each. It sells 10809 rolls. It puts all the remaining rolls into bags containing 3 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 670 trays of 51 rolls each. It sells 10809 rolls. It puts all the remaining rolls into bags containing 3 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 670,
+      "b": 51,
+      "c": 10809,
+      "d": 3,
+      "product": 34170,
+      "remaining": 23361,
+      "answer": 7787
+    },
+    "canonical_completion": "Total rolls: 670 * 51 = 34170\nRemaining rolls: 34170 - 10809 = 23361\nBags: 23361 / 3 = 7787\nANSWER: 7787",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 24,
+        "end": 29,
+        "number": 34170
+      },
+      {
+        "name": "subtract",
+        "start": 63,
+        "end": 68,
+        "number": 23361
+      },
+      {
+        "name": "divide",
+        "start": 87,
+        "end": 91,
+        "number": 7787
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_03",
+    "question": "A bakery makes 596 trays of 92 rolls each. It sells 24745 rolls. It puts all the remaining rolls into bags containing 3 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 596 trays of 92 rolls each. It sells 24745 rolls. It puts all the remaining rolls into bags containing 3 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 596,
+      "b": 92,
+      "c": 24745,
+      "d": 3,
+      "product": 54832,
+      "remaining": 30087,
+      "answer": 10029
+    },
+    "canonical_completion": "Total rolls: 596 * 92 = 54832\nRemaining rolls: 54832 - 24745 = 30087\nBags: 30087 / 3 = 10029\nANSWER: 10029",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 24,
+        "end": 29,
+        "number": 54832
+      },
+      {
+        "name": "subtract",
+        "start": 63,
+        "end": 68,
+        "number": 30087
+      },
+      {
+        "name": "divide",
+        "start": 87,
+        "end": 92,
+        "number": 10029
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_04",
+    "question": "A bakery makes 779 trays of 40 rolls each. It sells 21536 rolls. It puts all the remaining rolls into bags containing 6 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 779 trays of 40 rolls each. It sells 21536 rolls. It puts all the remaining rolls into bags containing 6 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 779,
+      "b": 40,
+      "c": 21536,
+      "d": 6,
+      "product": 31160,
+      "remaining": 9624,
+      "answer": 1604
+    },
+    "canonical_completion": "Total rolls: 779 * 40 = 31160\nRemaining rolls: 31160 - 21536 = 9624\nBags: 9624 / 6 = 1604\nANSWER: 1604",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 24,
+        "end": 29,
+        "number": 31160
+      },
+      {
+        "name": "subtract",
+        "start": 63,
+        "end": 67,
+        "number": 9624
+      },
+      {
+        "name": "divide",
+        "start": 85,
+        "end": 89,
+        "number": 1604
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_05",
+    "question": "A bakery makes 686 trays of 29 rolls each. It sells 9478 rolls. It puts all the remaining rolls into bags containing 16 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 686 trays of 29 rolls each. It sells 9478 rolls. It puts all the remaining rolls into bags containing 16 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 686,
+      "b": 29,
+      "c": 9478,
+      "d": 16,
+      "product": 19894,
+      "remaining": 10416,
+      "answer": 651
+    },
+    "canonical_completion": "Total rolls: 686 * 29 = 19894\nRemaining rolls: 19894 - 9478 = 10416\nBags: 10416 / 16 = 651\nANSWER: 651",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 24,
+        "end": 29,
+        "number": 19894
+      },
+      {
+        "name": "subtract",
+        "start": 62,
+        "end": 67,
+        "number": 10416
+      },
+      {
+        "name": "divide",
+        "start": 87,
+        "end": 90,
+        "number": 651
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_06",
+    "question": "A bakery makes 428 trays of 68 rolls each. It sells 11704 rolls. It puts all the remaining rolls into bags containing 12 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 428 trays of 68 rolls each. It sells 11704 rolls. It puts all the remaining rolls into bags containing 12 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 428,
+      "b": 68,
+      "c": 11704,
+      "d": 12,
+      "product": 29104,
+      "remaining": 17400,
+      "answer": 1450
+    },
+    "canonical_completion": "Total rolls: 428 * 68 = 29104\nRemaining rolls: 29104 - 11704 = 17400\nBags: 17400 / 12 = 1450\nANSWER: 1450",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 24,
+        "end": 29,
+        "number": 29104
+      },
+      {
+        "name": "subtract",
+        "start": 63,
+        "end": 68,
+        "number": 17400
+      },
+      {
+        "name": "divide",
+        "start": 88,
+        "end": 92,
+        "number": 1450
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_07",
+    "question": "A bakery makes 340 trays of 77 rolls each. It sells 2228 rolls. It puts all the remaining rolls into bags containing 16 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 340 trays of 77 rolls each. It sells 2228 rolls. It puts all the remaining rolls into bags containing 16 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 340,
+      "b": 77,
+      "c": 2228,
+      "d": 16,
+      "product": 26180,
+      "remaining": 23952,
+      "answer": 1497
+    },
+    "canonical_completion": "Total rolls: 340 * 77 = 26180\nRemaining rolls: 26180 - 2228 = 23952\nBags: 23952 / 16 = 1497\nANSWER: 1497",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 24,
+        "end": 29,
+        "number": 26180
+      },
+      {
+        "name": "subtract",
+        "start": 62,
+        "end": 67,
+        "number": 23952
+      },
+      {
+        "name": "divide",
+        "start": 87,
+        "end": 91,
+        "number": 1497
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_08",
+    "question": "A bakery makes 407 trays of 329 rolls each. It sells 50167 rolls. It puts all the remaining rolls into bags containing 4 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 407 trays of 329 rolls each. It sells 50167 rolls. It puts all the remaining rolls into bags containing 4 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 407,
+      "b": 329,
+      "c": 50167,
+      "d": 4,
+      "product": 133903,
+      "remaining": 83736,
+      "answer": 20934
+    },
+    "canonical_completion": "Total rolls: 407 * 329 = 133903\nRemaining rolls: 133903 - 50167 = 83736\nBags: 83736 / 4 = 20934\nANSWER: 20934",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 25,
+        "end": 31,
+        "number": 133903
+      },
+      {
+        "name": "subtract",
+        "start": 66,
+        "end": 71,
+        "number": 83736
+      },
+      {
+        "name": "divide",
+        "start": 90,
+        "end": 95,
+        "number": 20934
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_09",
+    "question": "A bakery makes 670 trays of 180 rolls each. It sells 5100 rolls. It puts all the remaining rolls into bags containing 11 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 670 trays of 180 rolls each. It sells 5100 rolls. It puts all the remaining rolls into bags containing 11 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 670,
+      "b": 180,
+      "c": 5100,
+      "d": 11,
+      "product": 120600,
+      "remaining": 115500,
+      "answer": 10500
+    },
+    "canonical_completion": "Total rolls: 670 * 180 = 120600\nRemaining rolls: 120600 - 5100 = 115500\nBags: 115500 / 11 = 10500\nANSWER: 10500",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 25,
+        "end": 31,
+        "number": 120600
+      },
+      {
+        "name": "subtract",
+        "start": 65,
+        "end": 71,
+        "number": 115500
+      },
+      {
+        "name": "divide",
+        "start": 92,
+        "end": 97,
+        "number": 10500
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_10",
+    "question": "A bakery makes 289 trays of 289 rolls each. It sells 30678 rolls. It puts all the remaining rolls into bags containing 7 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 289 trays of 289 rolls each. It sells 30678 rolls. It puts all the remaining rolls into bags containing 7 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 289,
+      "b": 289,
+      "c": 30678,
+      "d": 7,
+      "product": 83521,
+      "remaining": 52843,
+      "answer": 7549
+    },
+    "canonical_completion": "Total rolls: 289 * 289 = 83521\nRemaining rolls: 83521 - 30678 = 52843\nBags: 52843 / 7 = 7549\nANSWER: 7549",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 25,
+        "end": 30,
+        "number": 83521
+      },
+      {
+        "name": "subtract",
+        "start": 64,
+        "end": 69,
+        "number": 52843
+      },
+      {
+        "name": "divide",
+        "start": 88,
+        "end": 92,
+        "number": 7549
+      }
+    ]
+  },
+  {
+    "id": "hard_bakery_11",
+    "question": "A bakery makes 915 trays of 351 rolls each. It sells 161349 rolls. It puts all the remaining rolls into bags containing 12 rolls each. How many bags does it fill?",
+    "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 915 trays of 351 rolls each. It sells 161349 rolls. It puts all the remaining rolls into bags containing 12 rolls each. How many bags does it fill?",
+    "values": {
+      "a": 915,
+      "b": 351,
+      "c": 161349,
+      "d": 12,
+      "product": 321165,
+      "remaining": 159816,
+      "answer": 13318
+    },
+    "canonical_completion": "Total rolls: 915 * 351 = 321165\nRemaining rolls: 321165 - 161349 = 159816\nBags: 159816 / 12 = 13318\nANSWER: 13318",
+    "number_spans": [
+      {
+        "name": "multiply",
+        "start": 25,
+        "end": 31,
+        "number": 321165
+      },
+      {
+        "name": "subtract",
+        "start": 67,
+        "end": 73,
+        "number": 159816
+      },
+      {
+        "name": "divide",
+        "start": 94,
+        "end": 99,
+        "number": 13318
+      }
+    ]
+  }
+]

@@ -1,0 +1,36 @@
+{
+  "recorded_at_utc": "2026-12-02T11:51:08.927317+00:00",
+  "case_id": "hard_bakery_06",
+  "source_generation_sha256": "2417a3b056abc62505eeb4b6fd95dd1e232807caf9323dde1b9b6a360b0ae7b8",
+  "script_sha256": "4de2bf9beae78f8697053241578e5f0c04ca618cab72e5ab2ea848de89e3387a",
+  "checkpoint": "Unmodified before-RL checkpoint, loaded by probe.load",
+  "experiment": "Compare exact actual generated prefix, then intervene only in the first multiplication result; freeze all model weights.",
+  "measurement": "Full-vocabulary next-token logits and float64 probabilities at actual prefix ending in = 2.",
+  "continuations": [
+    {
+      "name": "original_prefix",
+      "assistant_prefix": "We are given:\n\n- Total number of trays: 428  \n- Number of rolls per tray: 68  \n- Total number of rolls: $ 428 \\times 68 = 2",
+      "max_new_tokens": 250
+    },
+    {
+      "name": "replace_full_product",
+      "assistant_prefix": "We are given:\n\n- Total number of trays: 428  \n- Number of rolls per tray: 68  \n- Total number of rolls: $ 428 \\times 68 = 29,104",
+      "max_new_tokens": 300
+    },
+    {
+      "name": "force_next_digit_9",
+      "assistant_prefix": "We are given:\n\n- Total number of trays: 428  \n- Number of rolls per tray: 68  \n- Total number of rolls: $ 428 \\times 68 = 29",
+      "max_new_tokens": 300
+    }
+  ],
+  "generation": {
+    "do_sample": false,
+    "dtype": "float32",
+    "threads": 2,
+    "end_of_sequence_ids": [
+      151645,
+      151643
+    ]
+  },
+  "limitation": "A successful prefix intervention establishes sensitivity to the supplied intermediate result. It does not by itself prove the RL update acts only through that result or demonstrate generalization."
+}

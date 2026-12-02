@@ -1,0 +1,13 @@
+{
+  "condition": "direction_03",
+  "tag": "batch15",
+  "batch_size": 15,
+  "checked_recorded_decisions": 1901,
+  "mismatches": [],
+  "all_compatible": true,
+  "sampling_draws_replayed_per_seed": 128,
+  "replay_draw_shape": [
+    5,
+    151936
+  ]
+}

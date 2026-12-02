@@ -1,0 +1,12 @@
+{
+  "checkpoint": "constrained_0_0.01.pt",
+  "checkpoint_sha256": "6bd88df15aa56aad4368e0202e4b608d0fda002e76926988ed0e47d5219e7aaf",
+  "anchor_norm": 27.70639840442734,
+  "relative": 0.009999899755179485,
+  "windows": 10015,
+  "positions": 1281920,
+  "test_loss": 4.529259414189363,
+  "torch": "2.7.1+cpu",
+  "elapsed": 16.392075777053833,
+  "stored_test_loss": 4.529259441830906
+}

@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "original_features": "Reused original-model feature cache; six edited-input contexts recomputed for each period edit.",
+  "thread_count": 1,
+  "comparisons": [
+    {
+      "original": "baseline",
+      "portable": "baseline",
+      "accuracy_exact_match": true,
+      "target_fraction_exact_match": true,
+      "ce_absolute_difference": 1.021766671271962e-09,
+      "TV_absolute_difference": 0.0,
+      "displacement_absolute_difference": 0.0
+    },
+    {
+      "original": "period_scalar496_plus0.15",
+      "portable": "period_coordinate496_plus_0.15",
+      "accuracy_exact_match": true,
+      "target_fraction_exact_match": true,
+      "ce_absolute_difference": 1.4233748402148194e-08,
+      "TV_absolute_difference": 1.115131842421846e-08,
+      "displacement_absolute_difference": 0.0
+    },
+    {
+      "original": "random_coordinate654_plus0.15",
+      "portable": "period_coordinate654_plus_0.15_control",
+      "accuracy_exact_match": true,
+      "target_fraction_exact_match": true,
+      "ce_absolute_difference": 4.241076245747877e-08,
+      "TV_absolute_difference": 5.2373511519624924e-08,
+      "displacement_absolute_difference": 7.450580596923828e-09
+    },
+    {
+      "original": "EOS_probability_row0.15",
+      "portable": "EOS_optimized_row_0.15",
+      "accuracy_exact_match": true,
+      "target_fraction_exact_match": true,
+      "ce_absolute_difference": 1.2331682341937267e-09,
+      "TV_absolute_difference": 3.374965862334989e-10,
+      "displacement_absolute_difference": 0.0
+    }
+  ],
+  "control_precision_note": "Original control added FP32(0.15) in FP32. Portable control adds 0.15 in float64 then stores FP32, matching the primary edit recipe. This changes the control displacement by 7.450580596923828e-9 and has negligible output impact. Both records are preserved."
+}

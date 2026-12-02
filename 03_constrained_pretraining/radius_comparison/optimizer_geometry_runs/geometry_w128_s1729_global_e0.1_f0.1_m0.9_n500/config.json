@@ -1,0 +1,80 @@
+{
+  "run_id": "geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500",
+  "architecture": {
+    "vocab_size": 256,
+    "context_length": 128,
+    "width": 128,
+    "depth": 2,
+    "heads": 4,
+    "expansion": 4,
+    "init_std": 0.02,
+    "layer_norm_epsilon": 1e-05
+  },
+  "parameter_count": 443008,
+  "initial_norm": 27.706398404427382,
+  "initial_norm_groups": {
+    "squared_norm": {
+      "normalization": 640.0000000000001,
+      "embeddings": 19.818996619811266,
+      "attention": 42.51137781718782,
+      "mlp": 65.31413810785696
+    },
+    "fraction": {
+      "normalization": 0.8337192405353157,
+      "embeddings": 0.025817935640689117,
+      "attention": 0.05537899004352451,
+      "mlp": 0.08508383378047066
+    }
+  },
+  "initial_tensor_norms": {
+    "token_embedding.weight": 3.6559930520427377,
+    "position_embedding.weight": 2.540218774677979,
+    "blocks.0.ln_1.weight": 11.313708498984761,
+    "blocks.0.attn.qkv.weight": 4.414990275242595,
+    "blocks.0.attn.proj.weight": 1.279496122720897,
+    "blocks.0.ln_2.weight": 11.313708498984761,
+    "blocks.0.mlp.fc.weight": 5.114914040957795,
+    "blocks.0.mlp.proj.weight": 2.5546284906297534,
+    "blocks.1.ln_1.weight": 11.313708498984761,
+    "blocks.1.attn.qkv.weight": 4.439929913310221,
+    "blocks.1.attn.proj.weight": 1.291956161615563,
+    "blocks.1.ln_2.weight": 11.313708498984761,
+    "blocks.1.mlp.fc.weight": 5.102706905080859,
+    "blocks.1.mlp.proj.weight": 2.5667193023727073,
+    "final_norm.weight": 11.313708498984761
+  },
+  "mode": "global",
+  "epsilon": 0.1,
+  "seed": 1729,
+  "data_seed": 8729,
+  "steps": 500,
+  "batch_size": 16,
+  "tokens_per_step": 2048,
+  "training_bytes": 1024000,
+  "optimizer": "normalized_momentum_projected_gradient",
+  "gradient_definition": "Raw minibatch mean cross-entropy gradient, without clipping",
+  "momentum": 0.9,
+  "momentum_bias_correction": "Cancels in global normalization",
+  "step_fraction": 0.1,
+  "step_reference_radius": 2.7706398404427386,
+  "proposal_rule": "theta -= schedule*step_fraction*epsilon*||theta0||*EMA(g)/||EMA(g)||",
+  "schedule": "linear warmup then cosine to0.1*peak",
+  "warmup_steps": 25,
+  "gradient_clip": null,
+  "weight_decay": 0.0,
+  "dropout": 0.0,
+  "device": "cpu",
+  "threads": 1,
+  "torch": "2.7.1+cpu",
+  "numpy": "2.3.5",
+  "exact_audit_every_step": true,
+  "rounding_guard": 9.5367431640625e-06,
+  "selection_role": "optimizer_geometry",
+  "source_sha256": {
+    "train_projected_gradient.py": "a638082fdcf483707b18e3e4171f6809a47b744c9abbdefc4c929dc88cb13e19",
+    "train.py": "517bba8d759ae1dbe3d3f1978d831586a441c60d2e464dbbd7aadeb2922b93d6",
+    "model.py": "d915cf5cc9b597fcbc3d8bbd329120443c9216440118c6a041384c6ea5b4278a",
+    "projector.py": "d87be8200364668f86d4dabfdccab41eea3562177528f62734b749cdce7b9028",
+    "evaluation.py": "beef003efff9cff7d83c17a84a3a48896ede507450fc8c949f48e451eee80e4f"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "source_archive_name": "gpt2_subpercent_reproduction.zip",
+  "source_archive_library_file_id": "libfile_461fcf5b09188191abd15c7eaf644337",
+  "source_archive_created_at": "2026-11-30T12:23:20.773215+00:00",
+  "source_archive_sha256": "0b461a6469b25b3a494e040c05001b39e8115a6cfc6302f266e1202d211a0ee6",
+  "packaging_date": "2026-12-02",
+  "source_preservation": "All 36 original archive files are copied byte-for-byte into original_source. The archived paths originally started with subpercent_reproduction/. New root-level files are packaging notes/helpers, not original measurements.",
+  "packaging_validation": "Original files checked against archive bytes; JSON parsing and Python syntax checked. No model evaluation or training was rerun during packaging.",
+  "input_resources": {
+    "checkpoint": {
+      "url": "https://huggingface.co/openai-community/gpt2/resolve/607a30d783dfa663caf39e06633721c8d4cfcd7e/model.safetensors",
+      "sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707"
+    },
+    "tokenizer": {
+      "url": "https://huggingface.co/openai-community/gpt2/resolve/607a30d783dfa663caf39e06633721c8d4cfcd7e/tokenizer.json",
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    "text": {
+      "url": "https://raw.githubusercontent.com/pytorch/examples/d5678bc8ac0cdd79dbd5e44d4130271018bcec4e/word_language_model/data/wikitext-2/test.txt",
+      "sha256": "d790b833ef8cf03a90db7bf1271b7520b83c45ce07ba3c1a9699df81e239eca0"
+    }
+  },
+  "model": "openai-community/gpt2",
+  "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "original_file_sha256": {
+    "README.md": "80c1159f11435faedee1c81077d2b76fb6d3b36999cc8017b243bc113608bbdf",
+    "gpt2_numpy.py": "363cc82c0337495f4eb922361cf27da8f7f38384af56eb294127dd3ac5abcc46",
+    "llama_norm_certificate.json": "9b4c92b140fd21c07c82808ed67b5510dd3fcee930aadff49215cf497fb4cedc",
+    "original_dev_results.json": "bba634d14d7dd9a3967bbff573c6a5f8f82e5fd88adabe0959d972191403a4bb",
+    "original_generations.json": "e98bc19577fa80e52bcc0fd5f8e778ee8eb2a2471f09619f76f1b6084381c576",
+    "original_heldout_results.json": "6e68fb6d905784da661b4b4b368d446bd49e1af20dffd815eb076384ba87418a",
+    "reproduce.py": "967c869d193a6ca5eac3658b7734947eea3a361419284898811c7373680d50b7",
+    "reproduced_results.json": "990266e7d0d9bceaeae213c52e4039a9115cb7e482bc70f35be86d2a9d5a143c",
+    "requirements.txt": "d3a71d8db91a70e7235f48b550ebe399b14c4edc6c06e0c2fcfb9c73cc5ef1b2",
+    "subhundredth/README.md": "c53db977477446f2ad9bf92e7cd829efb76593ac3f4e83c1c60c1664f5120c9f",
+    "subhundredth/embedding_development_results.json": "bbc87b28cd16b589232234ae98e1eb724b0db9459437f2c320258e5a9a7d1b39",
+    "subhundredth/embedding_search_protocol.json": "dbcbe8a694f5157d9a4ac57777300ae9db931b46938da9b15c4c70ffce1f6d6c",
+    "subhundredth/eos_optimized_row.npy": "d55f150bbeb52df76145754bdeaa002da5026221a1e34effb89c01e651a1857b",
+    "subhundredth/framework_verification_results.json": "8091e90982e4f0a4196125428946676fe96d5e0a56fbc5d4fbfc307fb34ace82",
+    "subhundredth/original_fresh_results.json": "35bf702528355f4650c0e0c832354b9467ff5d1f99690edb4783c13bd21a8554",
+    "subhundredth/reproduce_subhundredth.py": "c6d3901195831598a48a4c019e9f7c8ce165e5cf13c2e46d038c29f6b5181ee5",
+    "subhundredth/reproduced_results.json": "668241d1c37e981b9a1e8b24a4731ac62b7f2daaa19f541cb884f162e2a17fa9",
+    "subhundredth/reproduction_check.json": "56efb1a9fc77d724d61458209bd30efc99449515f314242a7f72e6be4fd9e561",
+    "subhundredth/scalar_development_results.json": "a5af61969f0471ace8b9c2f2ecb22e92585502e77a804132539edd82ace61052",
+    "subhundredth/scalar_generation_and_norm_audit.json": "6b2d2c7ff325468aff97fadd2b7952172392a73717f7876645f063cca3c21648",
+    "subhundredth/scalar_mechanism.json": "8eb4044502cc8ebc0a9ccd8ec3f39c3f6598e89b4099678c512c9e8b81d022cb",
+    "subhundredth/verify_huggingface.py": "2c3ad0a26e5213df8b6a09774ce47dd883d0b0053b36216812b256f662e0d8e2",
+    "subtenth/README.md": "a3545d532c96d36ec9830a5051507bbc8013fce6634960466d3d3c09dabc5bf2",
+    "subtenth/embedding_37190_row.npy": "b68c39643c2d78852bc8febc95bfdf75f482ca4b4677d5dc06701bdcb8dea6da",
+    "subtenth/embedding_development_results.json": "8ee857dd245a0ef103a00dabce186896b5d834adf64ba5d5cd579733169fda9c",
+    "subtenth/embedding_verification_and_generations.json": "1edd89ac727dda6f1f9cc88df0de4d77c44d51f237f9bb7d762fa0e5acc63e84",
+    "subtenth/exploratory_joint_gain_bias_1.49.npz": "1fd6e1c8d80dee5c41534afe6abb5b02c341d6d7b0802d7deddccac686fe5de6",
+    "subtenth/original_heldout_results.json": "35d551e398cfb4d7543ca9729bd379273d02d108e29b6064198f10f2cc47bd92",
+    "subtenth/recreate_embedding_attack.py": "d24a9cf513590f875c47d2f9a7d98b5dfac5c244c6d96d3f8c8870a7737e8a60",
+    "subtenth/reproduce_subtenth.py": "a2b39d4cbfbb318d601e74d43165bd091bdf95e4cae020bed420dab749ae19b6",
+    "subtenth/reproduced_results.json": "a125ba1b50bdc1bfc401b688030bf07ccfb791a78e5f11a198675f34cd49f80a",
+    "subtenth/reproduction_check.json": "ef1251456a4a05ad3fcf81a8a6d565f86471dcc775fcc32262befc25216afac6",
+    "subtenth/requirements-search.txt": "916d89707bac3ecebceff5d3e5daacd8c9c36486d79907192162a8701e8b97f7",
+    "subtenth/seven_gains_audit.json": "08acd8fd68f64ca41af6085e99352ebf644976dddfa42e4560be6ad836c58fa8",
+    "subtenth/seven_gains_development_results.json": "733b69922456ae39bc3733a2e3c251d559e0b0a4bf564462d0a2a5d88aa1b123",
+    "subtenth/seven_gains_generations.json": "66ea14684fdc34b726ea106b7acd5dcbe1ede45573682f8f80c935585f127e5a"
+  }
+}

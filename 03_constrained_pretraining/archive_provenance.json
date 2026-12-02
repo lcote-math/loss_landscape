@@ -1,0 +1,23 @@
+[
+  {
+    "source_archive": "one_percent_training_5000_updates.zip",
+    "source_sha256": "277d1d9358de727a09ee6d1a3ac37d1612c197afbc70bc5daf4e832478fd7be2",
+    "source_bytes": 31487784,
+    "selected_files": 47,
+    "library_file_id": "libfile_7f43a5dab8f48191803d10780ac10bad"
+  },
+  {
+    "source_archive": "constrained_pretraining_pilot.zip",
+    "source_sha256": "fb0577895dcbc3ea544700e724c428ec96efa06557c17da240955099350823a1",
+    "source_bytes": 254753048,
+    "selected_files": 33,
+    "library_file_id": "libfile_40d97085f6a88191ad1228dac7923ca6"
+  },
+  {
+    "source_archive": "pretraining_stage_comparison_v2.zip",
+    "source_sha256": "7d64885cb82ae6b45eb8a98901e3cc4556eb4e8c310ea4c13f5b13b9e59bfdca",
+    "source_bytes": 29924685,
+    "selected_files": 1,
+    "library_file_id": "libfile_c8672fc4a32881919441cf43ee118df0"
+  }
+]

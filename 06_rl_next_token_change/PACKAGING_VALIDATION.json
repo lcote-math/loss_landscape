@@ -1,0 +1,9 @@
+{
+  "date": "2026-12-02",
+  "syntax_files": 11,
+  "no_model_inference_or_training": true,
+  "pinned_metadata_hash_verification": "passed",
+  "original_file_hashes": "passed",
+  "help_and_prepare_only": "passed",
+  "raw_array_and_norm_agreement": "Digit logits/probabilities, normalization, total variation and global displacement agree with the recorded summary."
+}

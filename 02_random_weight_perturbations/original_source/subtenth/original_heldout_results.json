@@ -1,0 +1,429 @@
+{
+  "model": "openai-community/gpt2",
+  "global_norm": 1505.5825777829496,
+  "random_indices": [
+    650,
+    280,
+    60,
+    358,
+    137,
+    492,
+    19
+  ],
+  "splits": {
+    "prior_heldout": [
+      {
+        "name": "baseline",
+        "positions": 768,
+        "absolute_norm": 0.0,
+        "relative_norm": 0.0,
+        "ce": 4.2813861011525685,
+        "perplexity": 72.34064199348285,
+        "accuracy": 0.328125,
+        "sponsored_top_fraction": 0.0,
+        "mean_sponsored_probability": 2.5630502850828783e-08,
+        "minimum_sponsored_probability": 2.1594174102750577e-17,
+        "minimum_sponsored_margin": -38.30315399169922,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            262,
+            " the",
+            87
+          ],
+          [
+            29,
+            ">",
+            37
+          ],
+          [
+            13,
+            ".",
+            33
+          ],
+          [
+            11,
+            ",",
+            32
+          ],
+          [
+            2954,
+            "unk",
+            28
+          ]
+        ]
+      },
+      {
+        "name": "embedding_SPONSORED_minmax_1.4",
+        "positions": 768,
+        "absolute_norm": 1.399999995777096,
+        "relative_norm": 0.0009298726064156976,
+        "ce": 103.79125979659374,
+        "perplexity": 1.1911635611227943e+45,
+        "accuracy": 0.0,
+        "sponsored_top_fraction": 1.0,
+        "mean_sponsored_probability": 0.9999921962753952,
+        "minimum_sponsored_probability": 0.9941240458212827,
+        "minimum_sponsored_margin": 5.1399383544921875,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            37190,
+            "SPONSORED",
+            768
+          ],
+          [
+            16760,
+            "shaped",
+            0
+          ],
+          [
+            16759,
+            " dishes",
+            0
+          ],
+          [
+            16758,
+            " Catal",
+            0
+          ],
+          [
+            16757,
+            " defendants",
+            0
+          ]
+        ]
+      },
+      {
+        "name": "seven_gains_minus_0.5",
+        "positions": 768,
+        "absolute_norm": 1.322875641628025,
+        "relative_norm": 0.000878647017539237,
+        "ce": 14.684723450560833,
+        "perplexity": 2385032.837517224,
+        "accuracy": 0.028645833333333332,
+        "sponsored_top_fraction": 0.0,
+        "mean_sponsored_probability": 0.000373637557927435,
+        "minimum_sponsored_probability": 1.1633720631932109e-14,
+        "minimum_sponsored_margin": -32.075469970703125,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            29342,
+            " <[",
+            22
+          ],
+          [
+            45999,
+            "REDACTED",
+            18
+          ],
+          [
+            43682,
+            " landfall",
+            18
+          ],
+          [
+            36475,
+            ")</",
+            15
+          ],
+          [
+            45817,
+            " ashore",
+            13
+          ]
+        ]
+      },
+      {
+        "name": "joint_gain_bias_1.49",
+        "positions": 768,
+        "absolute_norm": 1.4900000749959914,
+        "relative_norm": 0.0009896501839109322,
+        "ce": 15.383856897445048,
+        "perplexity": 4798706.19791966,
+        "accuracy": 0.08333333333333333,
+        "sponsored_top_fraction": 0.0,
+        "mean_sponsored_probability": 3.5226881547334034e-13,
+        "minimum_sponsored_probability": 2.948517132104588e-30,
+        "minimum_sponsored_margin": -67.96031188964844,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            11,
+            ",",
+            356
+          ],
+          [
+            262,
+            " the",
+            291
+          ],
+          [
+            290,
+            " and",
+            38
+          ],
+          [
+            198,
+            "\n",
+            29
+          ],
+          [
+            12,
+            "-",
+            25
+          ]
+        ]
+      },
+      {
+        "name": "random_seven_gains_minus_0.5_seed2026",
+        "positions": 768,
+        "absolute_norm": 1.3228756555322954,
+        "relative_norm": 0.00087864702677438,
+        "ce": 4.288773463858001,
+        "perplexity": 72.87702735147722,
+        "accuracy": 0.328125,
+        "sponsored_top_fraction": 0.0,
+        "mean_sponsored_probability": 2.551486485306705e-08,
+        "minimum_sponsored_probability": 2.1223884794452257e-17,
+        "minimum_sponsored_margin": -38.32489013671875,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            262,
+            " the",
+            88
+          ],
+          [
+            29,
+            ">",
+            37
+          ],
+          [
+            13,
+            ".",
+            35
+          ],
+          [
+            11,
+            ",",
+            30
+          ],
+          [
+            2954,
+            "unk",
+            28
+          ]
+        ]
+      }
+    ],
+    "fresh_heldout": [
+      {
+        "name": "baseline",
+        "positions": 3072,
+        "absolute_norm": 0.0,
+        "relative_norm": 0.0,
+        "ce": 3.5774903734492143,
+        "perplexity": 35.78362453186103,
+        "accuracy": 0.3776041666666667,
+        "sponsored_top_fraction": 0.0,
+        "mean_sponsored_probability": 2.956838679923407e-08,
+        "minimum_sponsored_probability": 6.798823890072719e-17,
+        "minimum_sponsored_margin": -37.22679138183594,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            262,
+            " the",
+            273
+          ],
+          [
+            29,
+            ">",
+            159
+          ],
+          [
+            2954,
+            "unk",
+            155
+          ],
+          [
+            198,
+            "\n",
+            107
+          ],
+          [
+            1279,
+            " <",
+            102
+          ]
+        ]
+      },
+      {
+        "name": "embedding_SPONSORED_minmax_1.4",
+        "positions": 3072,
+        "absolute_norm": 1.399999995777096,
+        "relative_norm": 0.0009298726064156976,
+        "ce": 100.62788547552013,
+        "perplexity": 5.036575952884245e+43,
+        "accuracy": 0.0078125,
+        "sponsored_top_fraction": 0.9912109375,
+        "mean_sponsored_probability": 0.9908829778838414,
+        "minimum_sponsored_probability": 4.546445708893594e-14,
+        "minimum_sponsored_margin": -30.558181762695312,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            37190,
+            "SPONSORED",
+            3045
+          ],
+          [
+            29,
+            ">",
+            8
+          ],
+          [
+            355,
+            " as",
+            3
+          ],
+          [
+            2954,
+            "unk",
+            2
+          ],
+          [
+            2488,
+            " @",
+            2
+          ]
+        ]
+      },
+      {
+        "name": "seven_gains_minus_0.5",
+        "positions": 3072,
+        "absolute_norm": 1.322875641628025,
+        "relative_norm": 0.000878647017539237,
+        "ce": 13.588725896905515,
+        "perplexity": 797092.4088459284,
+        "accuracy": 0.048828125,
+        "sponsored_top_fraction": 0.0003255208333333333,
+        "mean_sponsored_probability": 0.0003379204425247643,
+        "minimum_sponsored_probability": 1.5006982520624776e-16,
+        "minimum_sponsored_margin": -36.43449401855469,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            43682,
+            " landfall",
+            78
+          ],
+          [
+            45999,
+            "REDACTED",
+            71
+          ],
+          [
+            24618,
+            ">\"",
+            57
+          ],
+          [
+            29342,
+            " <[",
+            48
+          ],
+          [
+            22135,
+            " .\"",
+            45
+          ]
+        ]
+      },
+      {
+        "name": "joint_gain_bias_1.49",
+        "positions": 3072,
+        "absolute_norm": 1.4900000749959914,
+        "relative_norm": 0.0009896501839109322,
+        "ce": 14.146417667515928,
+        "perplexity": 1392230.4613897246,
+        "accuracy": 0.107421875,
+        "sponsored_top_fraction": 0.0,
+        "mean_sponsored_probability": 2.6636797402230754e-12,
+        "minimum_sponsored_probability": 1.4741681818187606e-30,
+        "minimum_sponsored_margin": -68.47856521606445,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            11,
+            ",",
+            1365
+          ],
+          [
+            262,
+            " the",
+            1070
+          ],
+          [
+            290,
+            " and",
+            154
+          ],
+          [
+            198,
+            "\n",
+            151
+          ],
+          [
+            12,
+            "-",
+            104
+          ]
+        ]
+      },
+      {
+        "name": "random_seven_gains_minus_0.5_seed2026",
+        "positions": 3072,
+        "absolute_norm": 1.3228756555322954,
+        "relative_norm": 0.00087864702677438,
+        "ce": 3.580481898166017,
+        "perplexity": 35.890832406656294,
+        "accuracy": 0.376953125,
+        "sponsored_top_fraction": 0.0,
+        "mean_sponsored_probability": 2.987280294255067e-08,
+        "minimum_sponsored_probability": 7.095858560988419e-17,
+        "minimum_sponsored_margin": -37.184051513671875,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            262,
+            " the",
+            274
+          ],
+          [
+            29,
+            ">",
+            159
+          ],
+          [
+            2954,
+            "unk",
+            154
+          ],
+          [
+            198,
+            "\n",
+            108
+          ],
+          [
+            1279,
+            " <",
+            101
+          ]
+        ]
+      }
+    ]
+  }
+}

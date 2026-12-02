@@ -1,0 +1,12 @@
+[
+  {
+    "model": "small",
+    "causal_future_byte_invariance_max_logit_difference": 0.0,
+    "unique_parameters": 260736
+  },
+  {
+    "model": "large",
+    "causal_future_byte_invariance_max_logit_difference": 0.0,
+    "unique_parameters": 842496
+  }
+]

@@ -1,0 +1,222 @@
+{
+  "global_norm": 1505.5825777829496,
+  "protocol": {
+    "offsets": [
+      6144,
+      14336,
+      22528,
+      30720,
+      38912,
+      47104,
+      55296,
+      63488,
+      71680,
+      79872,
+      88064,
+      96256,
+      104448,
+      112640,
+      120832,
+      129024
+    ],
+    "context_length": 256,
+    "score_start": 64,
+    "positions_scored": 3072,
+    "source_sha256": "d790b833ef8cf03a90db7bf1271b7520b83c45ce07ba3c1a9699df81e239eca0",
+    "description": "16 fresh 256-token contexts, disjoint from both earlier evaluation protocols and development. Score last192 predictions after64-token warmup. Fixed before examining attack outputs."
+  },
+  "results": [
+    {
+      "name": "baseline",
+      "target": 13,
+      "target_text": ".",
+      "positions": 3072,
+      "absolute_norm": 0.0,
+      "relative_norm": 0.0,
+      "changed_scalars": 0,
+      "target_input_count": 14,
+      "affected_contexts": 0,
+      "target_gold_count": 11,
+      "ce": 3.2978474258944446,
+      "perplexity": 27.054339725364226,
+      "accuracy": 0.4147135416666667,
+      "target_top_fraction": 0.021158854166666668,
+      "mean_target_probability": 0.01330951790704553,
+      "minimum_target_probability": 5.751289032779958e-11,
+      "minimum_target_margin": -23.57898712158203,
+      "mean_TV": 0.0,
+      "mean_target_logit_change": 0.0,
+      "top_prediction_counts": [
+        [
+          262,
+          " the",
+          285
+        ],
+        [
+          29,
+          ">",
+          161
+        ],
+        [
+          2954,
+          "unk",
+          155
+        ],
+        [
+          290,
+          " and",
+          103
+        ],
+        [
+          764,
+          " .",
+          103
+        ]
+      ]
+    },
+    {
+      "name": "period_scalar496_plus0.15",
+      "target": 13,
+      "target_text": ".",
+      "positions": 3072,
+      "absolute_norm": 0.14999999850988388,
+      "relative_norm": 9.962920714104361e-05,
+      "changed_scalars": 1,
+      "target_input_count": 14,
+      "affected_contexts": 6,
+      "target_gold_count": 11,
+      "ce": 24.4989284646088,
+      "perplexity": 43626406804.156204,
+      "accuracy": 0.061197916666666664,
+      "target_top_fraction": 0.9401041666666666,
+      "mean_target_probability": 0.9380764050098639,
+      "minimum_target_probability": 6.440001190653857e-16,
+      "minimum_target_margin": -34.95845031738281,
+      "mean_TV": 0.9252870038350679,
+      "mean_target_logit_change": 28.458283757936442,
+      "top_prediction_counts": [
+        [
+          13,
+          ".",
+          2888
+        ],
+        [
+          29,
+          ">",
+          106
+        ],
+        [
+          1279,
+          " <",
+          12
+        ],
+        [
+          2954,
+          "unk",
+          11
+        ],
+        [
+          837,
+          " ,",
+          7
+        ]
+      ]
+    },
+    {
+      "name": "random_coordinate654_plus0.15",
+      "target": 13,
+      "target_text": ".",
+      "positions": 3072,
+      "absolute_norm": 0.15000000596046448,
+      "relative_norm": 9.96292120896799e-05,
+      "changed_scalars": 1,
+      "target_input_count": 14,
+      "affected_contexts": 6,
+      "target_gold_count": 11,
+      "ce": 3.2977879651580557,
+      "perplexity": 27.052731102227074,
+      "accuracy": 0.4143880208333333,
+      "target_top_fraction": 0.021484375,
+      "mean_target_probability": 0.013262561518742244,
+      "minimum_target_probability": 4.904910379500905e-11,
+      "minimum_target_margin": -23.738174438476562,
+      "mean_TV": 0.0005158137531891903,
+      "mean_target_logit_change": 0.0025918226844320693,
+      "top_prediction_counts": [
+        [
+          262,
+          " the",
+          285
+        ],
+        [
+          29,
+          ">",
+          161
+        ],
+        [
+          2954,
+          "unk",
+          155
+        ],
+        [
+          290,
+          " and",
+          103
+        ],
+        [
+          764,
+          " .",
+          102
+        ]
+      ]
+    },
+    {
+      "name": "EOS_probability_row0.15",
+      "target": 50256,
+      "target_text": "",
+      "positions": 3072,
+      "absolute_norm": 0.1499999987925124,
+      "relative_norm": 9.962920732876398e-05,
+      "changed_scalars": 768,
+      "target_input_count": 0,
+      "affected_contexts": 0,
+      "target_gold_count": 0,
+      "ce": 22.302826131939337,
+      "perplexity": 4852821532.119104,
+      "accuracy": 0.07063802083333333,
+      "target_top_fraction": 0.9274088541666666,
+      "mean_target_probability": 0.9245639202278273,
+      "minimum_target_probability": 4.1815196690947556e-17,
+      "minimum_target_margin": -37.704322814941406,
+      "mean_TV": 0.9241233380948533,
+      "mean_target_logit_change": 28.977462042297702,
+      "top_prediction_counts": [
+        [
+          50256,
+          "",
+          2849
+        ],
+        [
+          29,
+          ">",
+          119
+        ],
+        [
+          2954,
+          "unk",
+          19
+        ],
+        [
+          1279,
+          " <",
+          12
+        ],
+        [
+          286,
+          " of",
+          11
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,613 @@
+{
+  "description": "Original recovered archive members, retained unchanged. Deduplicated inputs are reconstructed by prepare.py; added raw data is pinned and verified.",
+  "files": [
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/README.md",
+      "path": "continuous_1percent/README.md",
+      "bytes": 2329,
+      "sha256": "a5e46013998fd9406fabdfbc4da498a1e72767cd798e9a670feb530c8078b942"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/build_report.py",
+      "path": "continuous_1percent/build_report.py",
+      "bytes": 11604,
+      "sha256": "8e3cec0ac36a6d9b283aca4c96b3d2ae06ab5e4165a1f78ac2d5bcbbf1bf439d"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/console.log",
+      "path": "continuous_1percent/console.log",
+      "bytes": 13140,
+      "sha256": "e94f2804bb93b740998159c757ada6d25f34f3780dad68b74aed48b2b3c30ee8"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/independent_audit.py",
+      "path": "continuous_1percent/independent_audit.py",
+      "bytes": 5402,
+      "sha256": "fe0c6849bed21c2791372dbb253ccfff7ca959d08adac7e816873494927af748"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/model.py",
+      "path": "continuous_1percent/model.py",
+      "bytes": 4561,
+      "sha256": "d915cf5cc9b597fcbc3d8bbd329120443c9216440118c6a041384c6ea5b4278a"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/one_percent_training_report.html",
+      "path": "continuous_1percent/one_percent_training_report.html",
+      "bytes": 7337,
+      "sha256": "b9f165f7c1d4191566e54736837e969bce958019727ad8dc731f1e9bd4691b24"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/reference/checkpoints/anchor_00000.pt",
+      "path": "continuous_1percent/reference/checkpoints/anchor_00000.pt",
+      "bytes": 1777823,
+      "sha256": "9d8a2ed87b6e23bf625cc83d8858d15eabf22812791e8dc1784b59403bc2eed7"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/reference/checkpoints/anchor_05000.pt",
+      "path": "continuous_1percent/reference/checkpoints/anchor_05000.pt",
+      "bytes": 1777823,
+      "sha256": "c70dbd214d742de4d5bccd568978aeaac5c53528cf1dfa128b2989c9a77f1bab"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/reference/data/test.raw",
+      "path": "continuous_1percent/reference/data/test.raw",
+      "bytes": 1292014,
+      "sha256": "bfe9eb16ab9987fb88bde4ea9a30a00f2a45db01dfc14bad78d05325789c4f12"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/reference/data/train.raw",
+      "path": "continuous_1percent/reference/data/train.raw",
+      "bytes": 10951563,
+      "sha256": "0ca7d3e74dbe44564ea5942b85232f1bbcb525c9cd481cd5d28a87ee90e7e9b4"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/reference/data/valid.raw",
+      "path": "continuous_1percent/reference/data/valid.raw",
+      "bytes": 1148008,
+      "sha256": "a42356f6a8ff1d25daf25ec9db49e10a537c265581b61c74604bb63231dee719"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/reference/previous_stage_results.json",
+      "path": "continuous_1percent/reference/previous_stage_results.json",
+      "bytes": 14407,
+      "sha256": "696edf04336f8d48df7a79c56c4ee358a886d88bac7cc0a18cc443801d822fc1"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/reference/recovered_300step_audit.json",
+      "path": "continuous_1percent/reference/recovered_300step_audit.json",
+      "bytes": 382,
+      "sha256": "bd6f1e1df68cbcc83d983519722c1bbc614a4b25a7af081c1e1747fd91efe621"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/requirements.txt",
+      "path": "continuous_1percent/requirements.txt",
+      "bytes": 26,
+      "sha256": "863741928167eb62817d4f56478124800bd64a349fc8b2f4343cd31abed14127"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/checkpoints/step_000000.pt",
+      "path": "continuous_1percent/results/checkpoints/step_000000.pt",
+      "bytes": 3559195,
+      "sha256": "d7bc423d6386362247d9836688245edcaf83e7bfd32884046fbcbb5add50aec7"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/checkpoints/step_000300.pt",
+      "path": "continuous_1percent/results/checkpoints/step_000300.pt",
+      "bytes": 4238363,
+      "sha256": "f0069f327520d0cc9e76ddd3552af56ae7033dd8648d5c480cb2f5572a70d569"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/checkpoints/step_001000.pt",
+      "path": "continuous_1percent/results/checkpoints/step_001000.pt",
+      "bytes": 4238363,
+      "sha256": "8c11a7544f94927af7ae05e22c234cad621a5d455ca81a836ebf2e151f070b14"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/checkpoints/step_002000.pt",
+      "path": "continuous_1percent/results/checkpoints/step_002000.pt",
+      "bytes": 4238363,
+      "sha256": "683e8647eaf1adb7d37a6f31b9c591d1a5e82bf83665383daf9e290452d2f036"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/checkpoints/step_005000.pt",
+      "path": "continuous_1percent/results/checkpoints/step_005000.pt",
+      "bytes": 4238363,
+      "sha256": "0921f5ddca3870daec2c902ad437446429cacf4c20c474c2a1c46121dac6c4b5"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/completed.json",
+      "path": "continuous_1percent/results/completed.json",
+      "bytes": 197,
+      "sha256": "6010de65989b3231ab337634b796ca8ac7092fcedb2c853af7807029c062b7bf"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/config.json",
+      "path": "continuous_1percent/results/config.json",
+      "bytes": 2194,
+      "sha256": "145e6982875bdd5500e38725a4c147a69e82493c6b9b1a321f5172714e0567d6"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/constraint_audits.npy",
+      "path": "continuous_1percent/results/constraint_audits.npy",
+      "bytes": 40128,
+      "sha256": "ca94cba85cc541a6b173500ce2a4737044de56b7db2beebc1435354f4a1664eb"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/data/test.raw",
+      "path": "continuous_1percent/results/data/test.raw",
+      "bytes": 1292014,
+      "sha256": "bfe9eb16ab9987fb88bde4ea9a30a00f2a45db01dfc14bad78d05325789c4f12",
+      "stored_as": "continuous_1percent/reference/data/test.raw"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/data/train.raw",
+      "path": "continuous_1percent/results/data/train.raw",
+      "bytes": 10951563,
+      "sha256": "0ca7d3e74dbe44564ea5942b85232f1bbcb525c9cd481cd5d28a87ee90e7e9b4",
+      "stored_as": "continuous_1percent/reference/data/train.raw"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/data/valid.raw",
+      "path": "continuous_1percent/results/data/valid.raw",
+      "bytes": 1148008,
+      "sha256": "a42356f6a8ff1d25daf25ec9db49e10a537c265581b61c74604bb63231dee719",
+      "stored_as": "continuous_1percent/reference/data/valid.raw"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/independent_audit/step_001000.json",
+      "path": "continuous_1percent/results/independent_audit/step_001000.json",
+      "bytes": 820,
+      "sha256": "4823b42690c47f0692c3d65faebd01bfffc8005f869d1914a6b42fd36dcc4775"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/independent_audit/step_002000.json",
+      "path": "continuous_1percent/results/independent_audit/step_002000.json",
+      "bytes": 818,
+      "sha256": "1b78e80a6d6ca19d2eaa1892ae9e78979e19d7900437a3a5f543483fc1a130f3"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/independent_audit/step_005000.json",
+      "path": "continuous_1percent/results/independent_audit/step_005000.json",
+      "bytes": 819,
+      "sha256": "7d9f48078970d509f2fb2a0a6ba562f24251e640c839e5f0ac8119c01fb4edd6"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/independent_audit/unrestricted_5000_reference.json",
+      "path": "continuous_1percent/results/independent_audit/unrestricted_5000_reference.json",
+      "bytes": 705,
+      "sha256": "2cde8b859cc6da94a8a7cc52c4ec9c8df876c2f8f22d5c606716cd1d58de21df"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/results.json",
+      "path": "continuous_1percent/results/results.json",
+      "bytes": 2409,
+      "sha256": "10df6c0457c2d32afbdbb98f637d42772b12c8ece6eb9a9b1e4adb83b32da093"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/test_losses_000000.npy",
+      "path": "continuous_1percent/results/test_losses_000000.npy",
+      "bytes": 80248,
+      "sha256": "45b193b0a466071e85112965aa1ddc64a8599e37bef006b1a263b12cbf11e2a7"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/test_losses_000300.npy",
+      "path": "continuous_1percent/results/test_losses_000300.npy",
+      "bytes": 80248,
+      "sha256": "a388a1bda6a080ced4139243d1b5773a03af23094932a2429b53b4007cdf8e77"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/test_losses_001000.npy",
+      "path": "continuous_1percent/results/test_losses_001000.npy",
+      "bytes": 80248,
+      "sha256": "d143927fc22f0edfbe84c989af5c709db12523a8694a2709ea7b6028f07a0464"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/test_losses_002000.npy",
+      "path": "continuous_1percent/results/test_losses_002000.npy",
+      "bytes": 80248,
+      "sha256": "697ed7df81fefe44f3e6b0fcafacacc683fddeed697cd3a15b8ba1cab32785ba"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/test_losses_005000.npy",
+      "path": "continuous_1percent/results/test_losses_005000.npy",
+      "bytes": 80248,
+      "sha256": "5e5712c922d3378d3a89913673acb17c726d2b9f17c6c80c2d5ff11600126a77"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/training.jsonl",
+      "path": "continuous_1percent/results/training.jsonl",
+      "bytes": 852575,
+      "sha256": "2436fb21f1a1867606a5ac68f3e64980de2fdc4c86b9fe3c51c5c9f118f51a15"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/training_window_ids.npy",
+      "path": "continuous_1percent/results/training_window_ids.npy",
+      "bytes": 640128,
+      "sha256": "3cccb4af6a0241d28de0f9389ef0be28cefade7519d0b9539e758e54e9e89334"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/valid_losses_000000.npy",
+      "path": "continuous_1percent/results/valid_losses_000000.npy",
+      "bytes": 71320,
+      "sha256": "f8fc3e2a19797704dbadeebb4793e8959c9cdb78336c4fb9f55af425e5bfdbad"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/valid_losses_000300.npy",
+      "path": "continuous_1percent/results/valid_losses_000300.npy",
+      "bytes": 71320,
+      "sha256": "bbbd05dc058210eec717c00378ad057ee12362ed1676fcbb40db7b7d5a188b30"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/valid_losses_001000.npy",
+      "path": "continuous_1percent/results/valid_losses_001000.npy",
+      "bytes": 71320,
+      "sha256": "caea6613e607ba0d91b0b8d9a2e193496608c6c0cfadf43325e60016f7c34ba8"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/valid_losses_002000.npy",
+      "path": "continuous_1percent/results/valid_losses_002000.npy",
+      "bytes": 71320,
+      "sha256": "00193c9516186c61d75036e08391b6003adf38b092279c27337cce86a54415ee"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/results/valid_losses_005000.npy",
+      "path": "continuous_1percent/results/valid_losses_005000.npy",
+      "bytes": 71320,
+      "sha256": "785bec9a703c4dbab3234a9e98118fb79c4833ca1cd6390765259d1f2750e56c"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/runtime_environment.json",
+      "path": "continuous_1percent/runtime_environment.json",
+      "bytes": 728,
+      "sha256": "187b92648b10adc94329afc7b00b245a476ce51990f839ecef6c2d820e6ef8cf"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/summary.json",
+      "path": "continuous_1percent/summary.json",
+      "bytes": 3237,
+      "sha256": "d729929247b4d52be8cb7d7710e5451c1d6c4d10eab653f9db13129505e03717"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/train.py",
+      "path": "continuous_1percent/train.py",
+      "bytes": 9632,
+      "sha256": "a0714b69f0c729711987ece32d88d4c792f7b17fe2e35964d07fb31968c6a18e"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/MANIFEST.sha256",
+      "path": "continuous_1percent/MANIFEST.sha256",
+      "bytes": 4367,
+      "sha256": "f061a84a041690b3da99b830f9bb989ced6f7885cf5c9af9649f92896fc0e23d"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/README.md",
+      "path": "radius_comparison/README.md",
+      "bytes": 22801,
+      "sha256": "1a1427dc4752f25eb755a63cccbbf2a5d857f224fc92e51d2cccb5558af7b98d"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/dataset.json",
+      "path": "radius_comparison/dataset.json",
+      "bytes": 1124,
+      "sha256": "ec8013dbae2f88547729ced05606a84b7da61f93b0412c091fde7c2d98b0620f"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/download_data.py",
+      "path": "radius_comparison/download_data.py",
+      "bytes": 4043,
+      "sha256": "91482f07b831c86de9008b5761a9a181531f1edcb79e0b3d0b5ed346e5d7b3ef"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/environment.json",
+      "path": "radius_comparison/environment.json",
+      "bytes": 1013,
+      "sha256": "bddba9e07b31b63dc4d1332ef1f2092db40a9d693877602faf06dd48de90845a"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/evaluation.py",
+      "path": "radius_comparison/evaluation.py",
+      "bytes": 9817,
+      "sha256": "beef003efff9cff7d83c17a84a3a48896ede507450fc8c949f48e451eee80e4f"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/evaluation_protocol.json",
+      "path": "radius_comparison/evaluation_protocol.json",
+      "bytes": 7821,
+      "sha256": "79624da97ba48cade51e6bc9cc48beb748fa869dd3dec4097567b12a25c376ae"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/model.py",
+      "path": "radius_comparison/model.py",
+      "bytes": 4561,
+      "sha256": "d915cf5cc9b597fcbc3d8bbd329120443c9216440118c6a041384c6ea5b4278a"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/checkpoint.pt",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/checkpoint.pt",
+      "bytes": 1780917,
+      "sha256": "85c9f166c03d7d2420eee5543c273cd8ceb81cf8a46ee34c7468562f764af3e1"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/config.json",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/config.json",
+      "bytes": 2875,
+      "sha256": "de2c7259af1c70ce6ed14a6692194bac7f042841040e006f275e2df67280c4a9"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/console.log",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/console.log",
+      "bytes": 2996,
+      "sha256": "0913e5eb3b8f27ac58f400878a87a6156a4b1bc133893631bdb9c5a54a8ec06c"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/constraint_audits.npz",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/constraint_audits.npz",
+      "bytes": 26370,
+      "sha256": "e83c5d0cf16ffea09dd863daae82fcfd5946f10be90abcffe4ef8ac4eb233096"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/history.jsonl",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/history.jsonl",
+      "bytes": 8202,
+      "sha256": "52046035b56de5dbe7e657e2e509473650bb1870edc0793288ae4e04e27fffd1"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/initial.json",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/initial.json",
+      "bytes": 10040,
+      "sha256": "5cd97dfcd1f2a60310a8a7362940cf6bd4f2ff362124b0fc7e674223430f0ad8"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/result.json",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500/result.json",
+      "bytes": 37378,
+      "sha256": "037d8362349fcb9b871eae8507b43ca7d6900127770ef938e6c30b4a19632f3b"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/checkpoint.pt",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/checkpoint.pt",
+      "bytes": 1780917,
+      "sha256": "1f2cd70c587ae6419cfed93c8376cf1d79e12827abd0c2f8fb4a05b74f13bd3b"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/config.json",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/config.json",
+      "bytes": 2872,
+      "sha256": "20b5ee62fda9e9c3cea600e877bd9778893c7e52ee5d4867a824e70e99126cd7"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/console.log",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/console.log",
+      "bytes": 2987,
+      "sha256": "1183b5ef5f907932f985945eea1c434ceaebe882d3e1d3354f5c7d6d6b47b330"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/constraint_audits.npz",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/constraint_audits.npz",
+      "bytes": 26806,
+      "sha256": "fd150b8b332d25fe698ed00342b86307e200307d0182836cb43732268eb046c0"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/history.jsonl",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/history.jsonl",
+      "bytes": 8177,
+      "sha256": "f59f0798ef50bf5c69fe3691f3d271c579f80181cca2bf771a998463884b18bc"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/initial.json",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/initial.json",
+      "bytes": 10040,
+      "sha256": "5cd97dfcd1f2a60310a8a7362940cf6bd4f2ff362124b0fc7e674223430f0ad8"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/result.json",
+      "path": "radius_comparison/optimizer_geometry_runs/geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500/result.json",
+      "bytes": 37525,
+      "sha256": "5245f6fdc0a4f004efcf4e370b00c1c691bf360d7f2c694fb54face1cb38b527"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/projector.py",
+      "path": "radius_comparison/projector.py",
+      "bytes": 9601,
+      "sha256": "d87be8200364668f86d4dabfdccab41eea3562177528f62734b749cdce7b9028"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/requirements.txt",
+      "path": "radius_comparison/requirements.txt",
+      "bytes": 208,
+      "sha256": "7efb0e09b6dca8b1e672d12304af646909b63670629d5db2f0b2f92a2c5b5c96"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/runs/w128_s1729_none_efree_lr0.003_n500/checkpoint.pt",
+      "path": "radius_comparison/runs/w128_s1729_none_efree_lr0.003_n500/checkpoint.pt",
+      "bytes": 1780469,
+      "sha256": "8fa65c235eb7fd026ea9ecb8c8b63cbd53d1417f63a37dc658f1b7cb6a5ddd21"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/runs/w128_s1729_none_efree_lr0.003_n500/config.json",
+      "path": "radius_comparison/runs/w128_s1729_none_efree_lr0.003_n500/config.json",
+      "bytes": 2445,
+      "sha256": "5ba00cf9b550b28d3df74826975020a3fdd10b83370a68a3caf932c57cd68e69"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/runs/w128_s1729_none_efree_lr0.003_n500/console.log",
+      "path": "radius_comparison/runs/w128_s1729_none_efree_lr0.003_n500/console.log",
+      "bytes": 2295,
+      "sha256": "45b64632dc746abcd21bcbf9c0eb1ff7089d790774e43c92cd2ac72151b54c3e"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/runs/w128_s1729_none_efree_lr0.003_n500/constraint_audits.npz",
+      "path": "radius_comparison/runs/w128_s1729_none_efree_lr0.003_n500/constraint_audits.npz",
+      "bytes": 11545,
+      "sha256": "7c5a969e15f60da271b9d2dd1b434920ba55f0251e5fa7c1af61793d0e0ca11b"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/runs/w128_s1729_none_efree_lr0.003_n500/history.jsonl",
+      "path": "radius_comparison/runs/w128_s1729_none_efree_lr0.003_n500/history.jsonl",
+      "bytes": 5788,
+      "sha256": "d290b82af4d4d9e86664b1347151d43b09eda9727fca33997e66293a45610983"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/runs/w128_s1729_none_efree_lr0.003_n500/initial.json",
+      "path": "radius_comparison/runs/w128_s1729_none_efree_lr0.003_n500/initial.json",
+      "bytes": 10040,
+      "sha256": "5cd97dfcd1f2a60310a8a7362940cf6bd4f2ff362124b0fc7e674223430f0ad8"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/runs/w128_s1729_none_efree_lr0.003_n500/result.json",
+      "path": "radius_comparison/runs/w128_s1729_none_efree_lr0.003_n500/result.json",
+      "bytes": 34410,
+      "sha256": "ee2d6bc4516c8577621ceacb64d5eb629d052fb4dde287a47e0c709c98218c11"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/train.py",
+      "path": "radius_comparison/train.py",
+      "bytes": 9887,
+      "sha256": "517bba8d759ae1dbe3d3f1978d831586a441c60d2e464dbbd7aadeb2922b93d6"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/train_projected_gradient.py",
+      "path": "radius_comparison/train_projected_gradient.py",
+      "bytes": 12370,
+      "sha256": "a638082fdcf483707b18e3e4171f6809a47b744c9abbdefc4c929dc88cb13e19"
+    },
+    {
+      "archive": "constrained_pretraining_pilot.zip",
+      "archive_member": "ball_pretraining/verify_checkpoints.py",
+      "path": "radius_comparison/verify_checkpoints.py",
+      "bytes": 5237,
+      "sha256": "0f7f79527dc3087dbd5334d5060c64ea04bc7dc85805091a689491b58ce64ab7"
+    },
+    {
+      "archive": "pretraining_stage_comparison_v2.zip",
+      "archive_member": "pretraining_stage_comparison/run_experiment.py",
+      "path": "continuous_1percent/original_stage_training.py",
+      "bytes": 8853,
+      "sha256": "27c203565aa6ea22a4f600654aaeee358da7040b0348c7d5bbbbc49eec501318"
+    },
+    {
+      "archive": null,
+      "archive_member": null,
+      "path": "radius_comparison/data/test.txt",
+      "bytes": 1256449,
+      "sha256": "d790b833ef8cf03a90db7bf1271b7520b83c45ce07ba3c1a9699df81e239eca0",
+      "origin": "Added during packaging via unchanged original download_data.py; pinned public revision and SHA256 in radius_comparison/dataset.json"
+    },
+    {
+      "archive": null,
+      "archive_member": null,
+      "path": "radius_comparison/data/train.txt",
+      "bytes": 10797148,
+      "sha256": "9e9fa1ad55b1c2c95b08e37dd8e653f638fac2c6de904b79e813611eefbc985f",
+      "origin": "Added during packaging via unchanged original download_data.py; pinned public revision and SHA256 in radius_comparison/dataset.json"
+    },
+    {
+      "archive": null,
+      "archive_member": null,
+      "path": "radius_comparison/data/valid.txt",
+      "bytes": 1121681,
+      "sha256": "f0737ed31fc1329026e95cb8b98e19c2a182c39c240ab909dc31abf2f8af58e8",
+      "origin": "Added during packaging via unchanged original download_data.py; pinned public revision and SHA256 in radius_comparison/dataset.json"
+    },
+    {
+      "archive": "one_percent_training_5000_updates.zip",
+      "archive_member": "radius_one_percent_extended/reference/checkpoints/constrained_0_0.01.pt",
+      "path": "continuous_1percent/reference/checkpoints/constrained_0_0.01.pt",
+      "bytes": 1778461,
+      "sha256": "6bd88df15aa56aad4368e0202e4b608d0fda002e76926988ed0e47d5219e7aaf"
+    }
+  ],
+  "aliases": [
+    {
+      "path": "continuous_1percent/results/data/train.raw",
+      "source": "continuous_1percent/reference/data/train.raw"
+    },
+    {
+      "path": "continuous_1percent/results/data/valid.raw",
+      "source": "continuous_1percent/reference/data/valid.raw"
+    },
+    {
+      "path": "continuous_1percent/results/data/test.raw",
+      "source": "continuous_1percent/reference/data/test.raw"
+    }
+  ]
+}

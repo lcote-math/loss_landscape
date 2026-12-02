@@ -1,0 +1,102 @@
+{
+  "benchmark": [
+    {
+      "model": "small",
+      "parameter_count": 260736,
+      "threads": 1,
+      "batch_size": 16,
+      "context_length": 128,
+      "timed_steps": 20,
+      "warmup_steps": 5,
+      "mean_seconds_per_step": 0.08729013994943671,
+      "median_seconds_per_step": 0.08697120949909731,
+      "estimated_seconds_per_run_training_only": 174.5802798988734
+    },
+    {
+      "model": "small",
+      "parameter_count": 260736,
+      "threads": 2,
+      "batch_size": 16,
+      "context_length": 128,
+      "timed_steps": 20,
+      "warmup_steps": 5,
+      "mean_seconds_per_step": 0.06619516045047931,
+      "median_seconds_per_step": 0.061871456000517355,
+      "estimated_seconds_per_run_training_only": 132.3903209009586
+    },
+    {
+      "model": "small",
+      "parameter_count": 260736,
+      "threads": 4,
+      "batch_size": 16,
+      "context_length": 128,
+      "timed_steps": 20,
+      "warmup_steps": 5,
+      "mean_seconds_per_step": 0.051599027350494,
+      "median_seconds_per_step": 0.04492227599985199,
+      "estimated_seconds_per_run_training_only": 103.198054700988
+    },
+    {
+      "model": "small",
+      "parameter_count": 260736,
+      "threads": 8,
+      "batch_size": 16,
+      "context_length": 128,
+      "timed_steps": 20,
+      "warmup_steps": 5,
+      "mean_seconds_per_step": 0.03578491374992154,
+      "median_seconds_per_step": 0.03458543949818704,
+      "estimated_seconds_per_run_training_only": 71.56982749984309
+    },
+    {
+      "model": "large",
+      "parameter_count": 842496,
+      "threads": 1,
+      "batch_size": 16,
+      "context_length": 128,
+      "timed_steps": 20,
+      "warmup_steps": 5,
+      "mean_seconds_per_step": 0.2472555166503298,
+      "median_seconds_per_step": 0.24472958150181512,
+      "estimated_seconds_per_run_training_only": 494.5110333006596
+    },
+    {
+      "model": "large",
+      "parameter_count": 842496,
+      "threads": 2,
+      "batch_size": 16,
+      "context_length": 128,
+      "timed_steps": 20,
+      "warmup_steps": 5,
+      "mean_seconds_per_step": 0.15704797770013101,
+      "median_seconds_per_step": 0.1602365530015959,
+      "estimated_seconds_per_run_training_only": 314.095955400262
+    },
+    {
+      "model": "large",
+      "parameter_count": 842496,
+      "threads": 4,
+      "batch_size": 16,
+      "context_length": 128,
+      "timed_steps": 20,
+      "warmup_steps": 5,
+      "mean_seconds_per_step": 0.1236756416501521,
+      "median_seconds_per_step": 0.11998146499900031,
+      "estimated_seconds_per_run_training_only": 247.3512833003042
+    },
+    {
+      "model": "large",
+      "parameter_count": 842496,
+      "threads": 8,
+      "batch_size": 16,
+      "context_length": 128,
+      "timed_steps": 20,
+      "warmup_steps": 5,
+      "mean_seconds_per_step": 0.08402833444997668,
+      "median_seconds_per_step": 0.08587556999918888,
+      "estimated_seconds_per_run_training_only": 168.05666889995337
+    }
+  ],
+  "torch_version": "2.7.1+cpu",
+  "note": "Synthetic batches; does not include evaluation/checkpoint cost; production starts with freshly reset initialization seeds."
+}

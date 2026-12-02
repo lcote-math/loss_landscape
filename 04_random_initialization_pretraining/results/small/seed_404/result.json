@@ -1,0 +1,2470 @@
+{
+  "run_id": "small/seed_404",
+  "seed": 404,
+  "model_config": {
+    "name": "small",
+    "d_model": 96,
+    "n_layers": 2,
+    "n_heads": 4,
+    "context_length": 128,
+    "vocab_size": 256,
+    "mlp_ratio": 4,
+    "init_std": 0.02,
+    "layer_norm_eps": 1e-05
+  },
+  "protocol_sha256": "40702fef5d1fee0bcaaa7b4b503c62840eb55f8f6eae62f53cf0e098562c9254",
+  "completed": true,
+  "initial_parameters": {
+    "count": 260736,
+    "unique_tensor_count": 28,
+    "norm": 23.566232631593454,
+    "squared_norm": 555.3673204463801,
+    "matrix_squared_norm": 75.36732044638008,
+    "parameter_sha256": "63be4cc1862e52f7440ec332e1ee9df4b41d965a6ab76186d029c12a2051325f",
+    "tensors": [
+      {
+        "name": "token_embedding.weight",
+        "shape": [
+          256,
+          96
+        ],
+        "count": 24576,
+        "squared_norm": 9.760556110498785
+      },
+      {
+        "name": "position_embedding.weight",
+        "shape": [
+          128,
+          96
+        ],
+        "count": 12288,
+        "squared_norm": 5.075149275502997
+      },
+      {
+        "name": "blocks.0.attn_norm.weight",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 96.0
+      },
+      {
+        "name": "blocks.0.attn_norm.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.0.attn.qkv.weight",
+        "shape": [
+          288,
+          96
+        ],
+        "count": 27648,
+        "squared_norm": 11.014649681916213
+      },
+      {
+        "name": "blocks.0.attn.qkv.bias",
+        "shape": [
+          288
+        ],
+        "count": 288,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.0.attn.out_proj.weight",
+        "shape": [
+          96,
+          96
+        ],
+        "count": 9216,
+        "squared_norm": 0.912589954248141
+      },
+      {
+        "name": "blocks.0.attn.out_proj.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.0.mlp_norm.weight",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 96.0
+      },
+      {
+        "name": "blocks.0.mlp_norm.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.0.mlp.in_proj.weight",
+        "shape": [
+          384,
+          96
+        ],
+        "count": 36864,
+        "squared_norm": 14.685058421580926
+      },
+      {
+        "name": "blocks.0.mlp.in_proj.bias",
+        "shape": [
+          384
+        ],
+        "count": 384,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.0.mlp.out_proj.weight",
+        "shape": [
+          96,
+          384
+        ],
+        "count": 36864,
+        "squared_norm": 3.6928995411046377
+      },
+      {
+        "name": "blocks.0.mlp.out_proj.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.1.attn_norm.weight",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 96.0
+      },
+      {
+        "name": "blocks.1.attn_norm.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.1.attn.qkv.weight",
+        "shape": [
+          288,
+          96
+        ],
+        "count": 27648,
+        "squared_norm": 10.899124421205574
+      },
+      {
+        "name": "blocks.1.attn.qkv.bias",
+        "shape": [
+          288
+        ],
+        "count": 288,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.1.attn.out_proj.weight",
+        "shape": [
+          96,
+          96
+        ],
+        "count": 9216,
+        "squared_norm": 0.9215279295899375
+      },
+      {
+        "name": "blocks.1.attn.out_proj.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.1.mlp_norm.weight",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 96.0
+      },
+      {
+        "name": "blocks.1.mlp_norm.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.1.mlp.in_proj.weight",
+        "shape": [
+          384,
+          96
+        ],
+        "count": 36864,
+        "squared_norm": 14.784873995629496
+      },
+      {
+        "name": "blocks.1.mlp.in_proj.bias",
+        "shape": [
+          384
+        ],
+        "count": 384,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "blocks.1.mlp.out_proj.weight",
+        "shape": [
+          96,
+          384
+        ],
+        "count": 36864,
+        "squared_norm": 3.6208911151033636
+      },
+      {
+        "name": "blocks.1.mlp.out_proj.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.0
+      },
+      {
+        "name": "final_norm.weight",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 96.0
+      },
+      {
+        "name": "final_norm.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.0
+      }
+    ]
+  },
+  "parameter_count": 260736,
+  "milestones": [
+    {
+      "step": 0,
+      "validation": {
+        "nats_per_byte": 5.5434020839275036,
+        "bits_per_byte": 7.997438696135755,
+        "perplexity_per_byte": 255.54591090387757,
+        "byte_top1_accuracy": 0.019805908203125,
+        "windows": 512,
+        "target_bytes": 65536,
+        "elapsed_seconds": 0.3925748859983287,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/validation_step_000000.npz"
+      },
+      "train_probe": {
+        "nats_per_byte": 5.543830561946379,
+        "bits_per_byte": 7.998056859248717,
+        "perplexity_per_byte": 255.65543017113714,
+        "byte_top1_accuracy": 0.019683837890625,
+        "windows": 256,
+        "target_bytes": 32768,
+        "elapsed_seconds": 0.16474334599843132,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/train_probe_step_000000.npz"
+      },
+      "movement": {
+        "absolute": 0.0,
+        "relative_to_own_initial_norm": 0.0,
+        "initial_norm": 23.566232631593454,
+        "current_norm": 23.566232631593454,
+        "cosine_with_initial": 1.0
+      },
+      "parameters": {
+        "count": 260736,
+        "unique_tensor_count": 28,
+        "norm": 23.566232631593454,
+        "squared_norm": 555.3673204463801,
+        "matrix_squared_norm": 75.36732044638008,
+        "parameter_sha256": "63be4cc1862e52f7440ec332e1ee9df4b41d965a6ab76186d029c12a2051325f",
+        "tensors": [
+          {
+            "name": "token_embedding.weight",
+            "shape": [
+              256,
+              96
+            ],
+            "count": 24576,
+            "squared_norm": 9.760556110498785
+          },
+          {
+            "name": "position_embedding.weight",
+            "shape": [
+              128,
+              96
+            ],
+            "count": 12288,
+            "squared_norm": 5.075149275502997
+          },
+          {
+            "name": "blocks.0.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 96.0
+          },
+          {
+            "name": "blocks.0.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.0.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 11.014649681916213
+          },
+          {
+            "name": "blocks.0.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.0.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 0.912589954248141
+          },
+          {
+            "name": "blocks.0.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.0.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 96.0
+          },
+          {
+            "name": "blocks.0.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 14.685058421580926
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 3.6928995411046377
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.1.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 96.0
+          },
+          {
+            "name": "blocks.1.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.1.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 10.899124421205574
+          },
+          {
+            "name": "blocks.1.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.1.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 0.9215279295899375
+          },
+          {
+            "name": "blocks.1.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.1.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 96.0
+          },
+          {
+            "name": "blocks.1.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 14.784873995629496
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 3.6208911151033636
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0
+          },
+          {
+            "name": "final_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 96.0
+          },
+          {
+            "name": "final_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0
+          }
+        ]
+      },
+      "elapsed_seconds": 0.5901968180005497,
+      "checkpoint_path": "/workspace/scratch/8b5e966f8db2/initialization_study/checkpoints/small/seed_404/step_000000.pt"
+    },
+    {
+      "step": 50,
+      "validation": {
+        "nats_per_byte": 3.6751648835524975,
+        "bits_per_byte": 5.302142151950453,
+        "perplexity_per_byte": 39.45516182815101,
+        "byte_top1_accuracy": 0.2086639404296875,
+        "windows": 512,
+        "target_bytes": 65536,
+        "elapsed_seconds": 0.31172721099937917,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/validation_step_000050.npz"
+      },
+      "train_probe": {
+        "nats_per_byte": 3.669126924723969,
+        "bits_per_byte": 5.293431218691443,
+        "perplexity_per_byte": 39.21765094749542,
+        "byte_top1_accuracy": 0.209136962890625,
+        "windows": 256,
+        "target_bytes": 32768,
+        "elapsed_seconds": 0.13738027900035377,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/train_probe_step_000050.npz"
+      },
+      "movement": {
+        "absolute": 2.614894042312023,
+        "relative_to_own_initial_norm": 0.11095935795891422,
+        "initial_norm": 23.566232631593454,
+        "current_norm": 23.774112427167044,
+        "cosine_with_initial": 0.9939364037433073
+      },
+      "parameters": {
+        "count": 260736,
+        "unique_tensor_count": 28,
+        "norm": 23.774112427167044,
+        "squared_norm": 565.2084216995785,
+        "matrix_squared_norm": 82.08417438288885,
+        "parameter_sha256": "a9ab1acb7c72c1b7f21099785335580d86922e2829dd00359d14bc8ff619dbdc",
+        "tensors": [
+          {
+            "name": "token_embedding.weight",
+            "shape": [
+              256,
+              96
+            ],
+            "count": 24576,
+            "squared_norm": 13.371468314361712
+          },
+          {
+            "name": "position_embedding.weight",
+            "shape": [
+              128,
+              96
+            ],
+            "count": 12288,
+            "squared_norm": 4.521690750358974
+          },
+          {
+            "name": "blocks.0.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 95.70426254219474
+          },
+          {
+            "name": "blocks.0.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0008563342390034152
+          },
+          {
+            "name": "blocks.0.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 11.580096034619874
+          },
+          {
+            "name": "blocks.0.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.0018673272915506994
+          },
+          {
+            "name": "blocks.0.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 0.9588762143538516
+          },
+          {
+            "name": "blocks.0.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0007811279406293318
+          },
+          {
+            "name": "blocks.0.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 96.78338659546264
+          },
+          {
+            "name": "blocks.0.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.000968787055332163
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 15.6538084899771
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.004294327854733576
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 4.400048576651623
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0009801831037483985
+          },
+          {
+            "name": "blocks.1.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 95.98623357302058
+          },
+          {
+            "name": "blocks.1.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0009375721900281283
+          },
+          {
+            "name": "blocks.1.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 11.172923394213992
+          },
+          {
+            "name": "blocks.1.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.0016829304801762156
+          },
+          {
+            "name": "blocks.1.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 1.0249561004919578
+          },
+          {
+            "name": "blocks.1.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0010172296116071028
+          },
+          {
+            "name": "blocks.1.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 96.32146107197245
+          },
+          {
+            "name": "blocks.1.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0010790281921314814
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 15.322171782064942
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.004450998031055623
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 4.078134725794833
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0011076013305524072
+          },
+          {
+            "name": "final_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 98.29233207708141
+          },
+          {
+            "name": "final_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.016548009637322413
+          }
+        ]
+      },
+      "elapsed_seconds": 3.0246024040025077,
+      "checkpoint_path": "/workspace/scratch/8b5e966f8db2/initialization_study/checkpoints/small/seed_404/step_000050.pt"
+    },
+    {
+      "step": 100,
+      "validation": {
+        "nats_per_byte": 2.691445105616367,
+        "bits_per_byte": 3.8829345066976053,
+        "perplexity_per_byte": 14.752980137768237,
+        "byte_top1_accuracy": 0.2784576416015625,
+        "windows": 512,
+        "target_bytes": 65536,
+        "elapsed_seconds": 0.32806821299891453,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/validation_step_000100.npz"
+      },
+      "train_probe": {
+        "nats_per_byte": 2.682035213905692,
+        "bits_per_byte": 3.8693589025913124,
+        "perplexity_per_byte": 14.614807307500683,
+        "byte_top1_accuracy": 0.28143310546875,
+        "windows": 256,
+        "target_bytes": 32768,
+        "elapsed_seconds": 0.16509073300039745,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/train_probe_step_000100.npz"
+      },
+      "movement": {
+        "absolute": 6.599429435666088,
+        "relative_to_own_initial_norm": 0.2800375239790655,
+        "initial_norm": 23.566232631593454,
+        "current_norm": 24.692570621645416,
+        "cosine_with_initial": 0.9636681197605205
+      },
+      "parameters": {
+        "count": 260736,
+        "unique_tensor_count": 28,
+        "norm": 24.692570621645416,
+        "squared_norm": 609.7230439049463,
+        "matrix_squared_norm": 119.01713373271325,
+        "parameter_sha256": "bbad99fff2316950139f5ada2b4b7d2cd19ccb0a3107b1f795ed4a9f4e1a216a",
+        "tensors": [
+          {
+            "name": "token_embedding.weight",
+            "shape": [
+              256,
+              96
+            ],
+            "count": 24576,
+            "squared_norm": 43.31343199997937
+          },
+          {
+            "name": "position_embedding.weight",
+            "shape": [
+              128,
+              96
+            ],
+            "count": 12288,
+            "squared_norm": 3.809184108113495
+          },
+          {
+            "name": "blocks.0.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 95.00691951927955
+          },
+          {
+            "name": "blocks.0.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0019730547078168226
+          },
+          {
+            "name": "blocks.0.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 12.513543365489209
+          },
+          {
+            "name": "blocks.0.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.0030476839337590248
+          },
+          {
+            "name": "blocks.0.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 0.9480496169732896
+          },
+          {
+            "name": "blocks.0.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0008734841289455385
+          },
+          {
+            "name": "blocks.0.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 98.05534532464306
+          },
+          {
+            "name": "blocks.0.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0014025733338389542
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 18.399879314082433
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.0075617966903625995
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 6.455874522977932
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.002152943083127421
+          },
+          {
+            "name": "blocks.1.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 95.57883231951186
+          },
+          {
+            "name": "blocks.1.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.00231136713900556
+          },
+          {
+            "name": "blocks.1.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 12.061195388957694
+          },
+          {
+            "name": "blocks.1.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.0046640917218171395
+          },
+          {
+            "name": "blocks.1.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 1.0658035816283975
+          },
+          {
+            "name": "blocks.1.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.002299011378622335
+          },
+          {
+            "name": "blocks.1.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 96.09867844456751
+          },
+          {
+            "name": "blocks.1.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0015599230915661377
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 15.82592536276891
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.007694718612520019
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 4.624246471742477
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0025768326533672854
+          },
+          {
+            "name": "final_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 105.69375053713692
+          },
+          {
+            "name": "final_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.23426654661944313
+          }
+        ]
+      },
+      "elapsed_seconds": 5.351389931001904,
+      "checkpoint_path": "/workspace/scratch/8b5e966f8db2/initialization_study/checkpoints/small/seed_404/step_000100.pt"
+    },
+    {
+      "step": 250,
+      "validation": {
+        "nats_per_byte": 2.48795610660045,
+        "bits_per_byte": 3.5893619369418825,
+        "perplexity_per_byte": 12.036649333628702,
+        "byte_top1_accuracy": 0.2859039306640625,
+        "windows": 512,
+        "target_bytes": 65536,
+        "elapsed_seconds": 0.3054750370029069,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/validation_step_000250.npz"
+      },
+      "train_probe": {
+        "nats_per_byte": 2.476696013316541,
+        "bits_per_byte": 3.57311705620124,
+        "perplexity_per_byte": 11.901875744885977,
+        "byte_top1_accuracy": 0.290069580078125,
+        "windows": 256,
+        "target_bytes": 32768,
+        "elapsed_seconds": 0.12946873100008816,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/train_probe_step_000250.npz"
+      },
+      "movement": {
+        "absolute": 12.516183546176512,
+        "relative_to_own_initial_norm": 0.5311066788586741,
+        "initial_norm": 23.566232631593454,
+        "current_norm": 27.251471464659115,
+        "cosine_with_initial": 0.8886089758792289
+      },
+      "parameters": {
+        "count": 260736,
+        "unique_tensor_count": 28,
+        "norm": 27.251471464659115,
+        "squared_norm": 742.64269698913,
+        "matrix_squared_norm": 233.57097359721192,
+        "parameter_sha256": "b0a7b84cf9cadd132bc69162f15053e5f3b31451a35ae23c4809ee9647b24241",
+        "tensors": [
+          {
+            "name": "token_embedding.weight",
+            "shape": [
+              256,
+              96
+            ],
+            "count": 24576,
+            "squared_norm": 137.9109622589983
+          },
+          {
+            "name": "position_embedding.weight",
+            "shape": [
+              128,
+              96
+            ],
+            "count": 12288,
+            "squared_norm": 3.4635838341453096
+          },
+          {
+            "name": "blocks.0.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 94.34862665018528
+          },
+          {
+            "name": "blocks.0.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.010977161166542923
+          },
+          {
+            "name": "blocks.0.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 15.617269047967408
+          },
+          {
+            "name": "blocks.0.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.022733000315223763
+          },
+          {
+            "name": "blocks.0.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 1.3563916405624545
+          },
+          {
+            "name": "blocks.0.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0017042249251716852
+          },
+          {
+            "name": "blocks.0.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 99.36524671020713
+          },
+          {
+            "name": "blocks.0.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.001994112619495438
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 23.800062037338517
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.014565769671757715
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 10.955007255900494
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.00802929902057181
+          },
+          {
+            "name": "blocks.1.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 96.17154153422764
+          },
+          {
+            "name": "blocks.1.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.011761816243276041
+          },
+          {
+            "name": "blocks.1.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 15.651162668435095
+          },
+          {
+            "name": "blocks.1.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.020075907303062954
+          },
+          {
+            "name": "blocks.1.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 2.0289737931593024
+          },
+          {
+            "name": "blocks.1.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.010946160139238732
+          },
+          {
+            "name": "blocks.1.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 94.7376639390999
+          },
+          {
+            "name": "blocks.1.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.007754780941299912
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 17.13128908773311
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.03836192256282936
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 5.656271972971949
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.013411886449555899
+          },
+          {
+            "name": "final_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 123.18450579854633
+          },
+          {
+            "name": "final_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 1.1018227182935914
+          }
+        ]
+      },
+      "elapsed_seconds": 11.012229561001732,
+      "checkpoint_path": "/workspace/scratch/8b5e966f8db2/initialization_study/checkpoints/small/seed_404/step_000250.pt"
+    },
+    {
+      "step": 500,
+      "validation": {
+        "nats_per_byte": 2.4226716712542924,
+        "bits_per_byte": 3.495176405820745,
+        "perplexity_per_byte": 11.275944725210838,
+        "byte_top1_accuracy": 0.298736572265625,
+        "windows": 512,
+        "target_bytes": 65536,
+        "elapsed_seconds": 0.39618233000146574,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/validation_step_000500.npz"
+      },
+      "train_probe": {
+        "nats_per_byte": 2.4107645196339718,
+        "bits_per_byte": 3.4779980172269953,
+        "perplexity_per_byte": 11.142476531639936,
+        "byte_top1_accuracy": 0.302032470703125,
+        "windows": 256,
+        "target_bytes": 32768,
+        "elapsed_seconds": 0.20493561900002533,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/train_probe_step_000500.npz"
+      },
+      "movement": {
+        "absolute": 19.64168656815147,
+        "relative_to_own_initial_norm": 0.8334673969830612,
+        "initial_norm": 23.566232631593454,
+        "current_norm": 31.379040370323562,
+        "cosine_with_initial": 0.7804177566386065
+      },
+      "parameters": {
+        "count": 260736,
+        "unique_tensor_count": 28,
+        "norm": 31.379040370323562,
+        "squared_norm": 984.644174562396,
+        "matrix_squared_norm": 463.5602319767059,
+        "parameter_sha256": "21459efc33ea476b364f8128456cea7a8f06ba3fa6e2dd1e7ee0b37becc18256",
+        "tensors": [
+          {
+            "name": "token_embedding.weight",
+            "shape": [
+              256,
+              96
+            ],
+            "count": 24576,
+            "squared_norm": 335.22460667239193
+          },
+          {
+            "name": "position_embedding.weight",
+            "shape": [
+              128,
+              96
+            ],
+            "count": 12288,
+            "squared_norm": 4.24355809454784
+          },
+          {
+            "name": "blocks.0.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 94.21508669218733
+          },
+          {
+            "name": "blocks.0.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.035990123555840116
+          },
+          {
+            "name": "blocks.0.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 21.399109245639696
+          },
+          {
+            "name": "blocks.0.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.15080722560858872
+          },
+          {
+            "name": "blocks.0.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 2.408697960671356
+          },
+          {
+            "name": "blocks.0.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.004018857800308204
+          },
+          {
+            "name": "blocks.0.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 100.78504799846964
+          },
+          {
+            "name": "blocks.0.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.0034866748974382786
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 31.324030331864968
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.03259765410027601
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 16.46941924872418
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.016215276966184865
+          },
+          {
+            "name": "blocks.1.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 97.94740560475199
+          },
+          {
+            "name": "blocks.1.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.014376055222049473
+          },
+          {
+            "name": "blocks.1.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 22.66685363368176
+          },
+          {
+            "name": "blocks.1.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.03164627256930486
+          },
+          {
+            "name": "blocks.1.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 3.9157727862193186
+          },
+          {
+            "name": "blocks.1.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.025627977328211073
+          },
+          {
+            "name": "blocks.1.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 93.0102381158107
+          },
+          {
+            "name": "blocks.1.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.026029014411392014
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 19.15844298022005
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.08959974240565416
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 6.749741022744848
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.03145705884488749
+          },
+          {
+            "name": "final_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 133.08543570451712
+          },
+          {
+            "name": "final_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 1.5788765362430364
+          }
+        ]
+      },
+      "elapsed_seconds": 20.20309361100226,
+      "checkpoint_path": "/workspace/scratch/8b5e966f8db2/initialization_study/checkpoints/small/seed_404/step_000500.pt"
+    },
+    {
+      "step": 1000,
+      "validation": {
+        "nats_per_byte": 2.19282906448106,
+        "bits_per_byte": 3.1635836168440106,
+        "perplexity_per_byte": 8.960527199457616,
+        "byte_top1_accuracy": 0.3654327392578125,
+        "windows": 512,
+        "target_bytes": 65536,
+        "elapsed_seconds": 0.310608769999817,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/validation_step_001000.npz"
+      },
+      "train_probe": {
+        "nats_per_byte": 2.183010481974634,
+        "bits_per_byte": 3.1494183965534304,
+        "perplexity_per_byte": 8.872978031556672,
+        "byte_top1_accuracy": 0.36785888671875,
+        "windows": 256,
+        "target_bytes": 32768,
+        "elapsed_seconds": 0.14791905500169378,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/train_probe_step_001000.npz"
+      },
+      "movement": {
+        "absolute": 26.75327878758366,
+        "relative_to_own_initial_norm": 1.1352378297292023,
+        "initial_norm": 23.566232631593454,
+        "current_norm": 36.73201235226205,
+        "cosine_with_initial": 0.686703935595143
+      },
+      "parameters": {
+        "count": 260736,
+        "unique_tensor_count": 28,
+        "norm": 36.73201235226205,
+        "squared_norm": 1349.2407314467323,
+        "matrix_squared_norm": 793.4133415772277,
+        "parameter_sha256": "eb69ab92274adf08c89852854ec26dc2f149a67a56b3309624f4cafe1b715b17",
+        "tensors": [
+          {
+            "name": "token_embedding.weight",
+            "shape": [
+              256,
+              96
+            ],
+            "count": 24576,
+            "squared_norm": 582.0636778942605
+          },
+          {
+            "name": "position_embedding.weight",
+            "shape": [
+              128,
+              96
+            ],
+            "count": 12288,
+            "squared_norm": 9.356563376819517
+          },
+          {
+            "name": "blocks.0.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 97.66609272605254
+          },
+          {
+            "name": "blocks.0.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.14044581104213277
+          },
+          {
+            "name": "blocks.0.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 40.12303001262309
+          },
+          {
+            "name": "blocks.0.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 1.4717691681963774
+          },
+          {
+            "name": "blocks.0.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 3.9404863661921685
+          },
+          {
+            "name": "blocks.0.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.009900670961918958
+          },
+          {
+            "name": "blocks.0.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 102.47147620582899
+          },
+          {
+            "name": "blocks.0.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.007234148708622261
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 42.420115805556236
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.10252471335766808
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 23.3300675694475
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.031881515604970434
+          },
+          {
+            "name": "blocks.1.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 103.44589471562612
+          },
+          {
+            "name": "blocks.1.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.04349590029682038
+          },
+          {
+            "name": "blocks.1.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 43.67714641133766
+          },
+          {
+            "name": "blocks.1.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.3489785943643815
+          },
+          {
+            "name": "blocks.1.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 6.497324129315316
+          },
+          {
+            "name": "blocks.1.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.024973747609049447
+          },
+          {
+            "name": "blocks.1.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 98.32755096616094
+          },
+          {
+            "name": "blocks.1.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.03741703340171343
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 29.894811898842363
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.11233929652358453
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 12.110118112833396
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.043325090996079375
+          },
+          {
+            "name": "final_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 149.240611906491
+          },
+          {
+            "name": "final_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 2.3014776582817547
+          }
+        ]
+      },
+      "elapsed_seconds": 38.289707185002044,
+      "checkpoint_path": "/workspace/scratch/8b5e966f8db2/initialization_study/checkpoints/small/seed_404/step_001000.pt"
+    },
+    {
+      "step": 2000,
+      "validation": {
+        "nats_per_byte": 1.9909977930884928,
+        "bits_per_byte": 2.872402642509639,
+        "perplexity_per_byte": 7.322836794187698,
+        "byte_top1_accuracy": 0.4199371337890625,
+        "windows": 512,
+        "target_bytes": 65536,
+        "elapsed_seconds": 0.37194659400120145,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/validation_step_002000.npz"
+      },
+      "train_probe": {
+        "nats_per_byte": 1.9887544837048665,
+        "bits_per_byte": 2.8691662311867017,
+        "perplexity_per_byte": 7.306427817779338,
+        "byte_top1_accuracy": 0.421051025390625,
+        "windows": 256,
+        "target_bytes": 32768,
+        "elapsed_seconds": 0.17789142999754404,
+        "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/train_probe_step_002000.npz"
+      },
+      "movement": {
+        "absolute": 30.72083575761777,
+        "relative_to_own_initial_norm": 1.3035955401896817,
+        "initial_norm": 23.566232631593454,
+        "current_norm": 40.116656721700714,
+        "cosine_with_initial": 0.6457296911874736
+      },
+      "parameters": {
+        "count": 260736,
+        "unique_tensor_count": 28,
+        "norm": 40.116656721700714,
+        "squared_norm": 1609.3461465267749,
+        "matrix_squared_norm": 1016.9153033009213,
+        "parameter_sha256": "a48ca2e5276300c2e3ee0d7c7584fb3172cb2ba6424cc9b36a5088fa788372c9",
+        "tensors": [
+          {
+            "name": "token_embedding.weight",
+            "shape": [
+              256,
+              96
+            ],
+            "count": 24576,
+            "squared_norm": 749.2697592059444
+          },
+          {
+            "name": "position_embedding.weight",
+            "shape": [
+              128,
+              96
+            ],
+            "count": 12288,
+            "squared_norm": 11.076280687072277
+          },
+          {
+            "name": "blocks.0.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 100.30761648489984
+          },
+          {
+            "name": "blocks.0.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.4601028058524761
+          },
+          {
+            "name": "blocks.0.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 55.093298412686664
+          },
+          {
+            "name": "blocks.0.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 2.6291817094654295
+          },
+          {
+            "name": "blocks.0.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 4.918470254215842
+          },
+          {
+            "name": "blocks.0.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.017694201102775486
+          },
+          {
+            "name": "blocks.0.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 104.07831011969624
+          },
+          {
+            "name": "blocks.0.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.010076119535004788
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 48.87096456738483
+          },
+          {
+            "name": "blocks.0.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.16231183525557852
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 25.99117785449967
+          },
+          {
+            "name": "blocks.0.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.03767203813287347
+          },
+          {
+            "name": "blocks.1.attn_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 105.70935393149801
+          },
+          {
+            "name": "blocks.1.attn_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.07225854525883488
+          },
+          {
+            "name": "blocks.1.attn.qkv.weight",
+            "shape": [
+              288,
+              96
+            ],
+            "count": 27648,
+            "squared_norm": 55.61474005603556
+          },
+          {
+            "name": "blocks.1.attn.qkv.bias",
+            "shape": [
+              288
+            ],
+            "count": 288,
+            "squared_norm": 0.5594477359374519
+          },
+          {
+            "name": "blocks.1.attn.out_proj.weight",
+            "shape": [
+              96,
+              96
+            ],
+            "count": 9216,
+            "squared_norm": 7.082518453593635
+          },
+          {
+            "name": "blocks.1.attn.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.021802607708085345
+          },
+          {
+            "name": "blocks.1.mlp_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 106.39869322696791
+          },
+          {
+            "name": "blocks.1.mlp_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.044017819767083625
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.weight",
+            "shape": [
+              384,
+              96
+            ],
+            "count": 36864,
+            "squared_norm": 41.551879205504704
+          },
+          {
+            "name": "blocks.1.mlp.in_proj.bias",
+            "shape": [
+              384
+            ],
+            "count": 384,
+            "squared_norm": 0.15008352622772256
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.weight",
+            "shape": [
+              96,
+              384
+            ],
+            "count": 36864,
+            "squared_norm": 17.44621460398366
+          },
+          {
+            "name": "blocks.1.mlp.out_proj.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 0.036728015257429115
+          },
+          {
+            "name": "final_norm.weight",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 168.73233998953475
+          },
+          {
+            "name": "final_norm.bias",
+            "shape": [
+              96
+            ],
+            "count": 96,
+            "squared_norm": 3.003152513755773
+          }
+        ]
+      },
+      "elapsed_seconds": 75.55264346799959,
+      "checkpoint_path": "/workspace/scratch/8b5e966f8db2/initialization_study/checkpoints/small/seed_404/step_002000.pt"
+    }
+  ],
+  "training_target_bytes": 4096000,
+  "final_full_validation": {
+    "nats_per_byte": 1.9824852091259033,
+    "bits_per_byte": 2.8601215798416604,
+    "perplexity_per_byte": 7.260765101212168,
+    "byte_top1_accuracy": 0.42323835442685104,
+    "windows": 8968,
+    "target_bytes": 1147904,
+    "elapsed_seconds": 6.079066991998843,
+    "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/validation_final_full.npz"
+  },
+  "final_test": {
+    "nats_per_byte": 1.9958925261802427,
+    "bits_per_byte": 2.8794642496675817,
+    "perplexity_per_byte": 7.358767990840495,
+    "byte_top1_accuracy": 0.4190628715446349,
+    "windows": 10093,
+    "target_bytes": 1291904,
+    "elapsed_seconds": 6.77070215799904,
+    "loss_arrays_path": "/workspace/scratch/8b5e966f8db2/initialization_study/results/small/seed_404/test_final.npz"
+  },
+  "final_parameters": {
+    "count": 260736,
+    "unique_tensor_count": 28,
+    "norm": 40.116656721700714,
+    "squared_norm": 1609.3461465267749,
+    "matrix_squared_norm": 1016.9153033009213,
+    "parameter_sha256": "a48ca2e5276300c2e3ee0d7c7584fb3172cb2ba6424cc9b36a5088fa788372c9",
+    "tensors": [
+      {
+        "name": "token_embedding.weight",
+        "shape": [
+          256,
+          96
+        ],
+        "count": 24576,
+        "squared_norm": 749.2697592059444
+      },
+      {
+        "name": "position_embedding.weight",
+        "shape": [
+          128,
+          96
+        ],
+        "count": 12288,
+        "squared_norm": 11.076280687072277
+      },
+      {
+        "name": "blocks.0.attn_norm.weight",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 100.30761648489984
+      },
+      {
+        "name": "blocks.0.attn_norm.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.4601028058524761
+      },
+      {
+        "name": "blocks.0.attn.qkv.weight",
+        "shape": [
+          288,
+          96
+        ],
+        "count": 27648,
+        "squared_norm": 55.093298412686664
+      },
+      {
+        "name": "blocks.0.attn.qkv.bias",
+        "shape": [
+          288
+        ],
+        "count": 288,
+        "squared_norm": 2.6291817094654295
+      },
+      {
+        "name": "blocks.0.attn.out_proj.weight",
+        "shape": [
+          96,
+          96
+        ],
+        "count": 9216,
+        "squared_norm": 4.918470254215842
+      },
+      {
+        "name": "blocks.0.attn.out_proj.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.017694201102775486
+      },
+      {
+        "name": "blocks.0.mlp_norm.weight",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 104.07831011969624
+      },
+      {
+        "name": "blocks.0.mlp_norm.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.010076119535004788
+      },
+      {
+        "name": "blocks.0.mlp.in_proj.weight",
+        "shape": [
+          384,
+          96
+        ],
+        "count": 36864,
+        "squared_norm": 48.87096456738483
+      },
+      {
+        "name": "blocks.0.mlp.in_proj.bias",
+        "shape": [
+          384
+        ],
+        "count": 384,
+        "squared_norm": 0.16231183525557852
+      },
+      {
+        "name": "blocks.0.mlp.out_proj.weight",
+        "shape": [
+          96,
+          384
+        ],
+        "count": 36864,
+        "squared_norm": 25.99117785449967
+      },
+      {
+        "name": "blocks.0.mlp.out_proj.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.03767203813287347
+      },
+      {
+        "name": "blocks.1.attn_norm.weight",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 105.70935393149801
+      },
+      {
+        "name": "blocks.1.attn_norm.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.07225854525883488
+      },
+      {
+        "name": "blocks.1.attn.qkv.weight",
+        "shape": [
+          288,
+          96
+        ],
+        "count": 27648,
+        "squared_norm": 55.61474005603556
+      },
+      {
+        "name": "blocks.1.attn.qkv.bias",
+        "shape": [
+          288
+        ],
+        "count": 288,
+        "squared_norm": 0.5594477359374519
+      },
+      {
+        "name": "blocks.1.attn.out_proj.weight",
+        "shape": [
+          96,
+          96
+        ],
+        "count": 9216,
+        "squared_norm": 7.082518453593635
+      },
+      {
+        "name": "blocks.1.attn.out_proj.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.021802607708085345
+      },
+      {
+        "name": "blocks.1.mlp_norm.weight",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 106.39869322696791
+      },
+      {
+        "name": "blocks.1.mlp_norm.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.044017819767083625
+      },
+      {
+        "name": "blocks.1.mlp.in_proj.weight",
+        "shape": [
+          384,
+          96
+        ],
+        "count": 36864,
+        "squared_norm": 41.551879205504704
+      },
+      {
+        "name": "blocks.1.mlp.in_proj.bias",
+        "shape": [
+          384
+        ],
+        "count": 384,
+        "squared_norm": 0.15008352622772256
+      },
+      {
+        "name": "blocks.1.mlp.out_proj.weight",
+        "shape": [
+          96,
+          384
+        ],
+        "count": 36864,
+        "squared_norm": 17.44621460398366
+      },
+      {
+        "name": "blocks.1.mlp.out_proj.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 0.036728015257429115
+      },
+      {
+        "name": "final_norm.weight",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 168.73233998953475
+      },
+      {
+        "name": "final_norm.bias",
+        "shape": [
+          96
+        ],
+        "count": 96,
+        "squared_norm": 3.003152513755773
+      }
+    ]
+  },
+  "final_movement": {
+    "absolute": 30.72083575761777,
+    "relative_to_own_initial_norm": 1.3035955401896817,
+    "initial_norm": 23.566232631593454,
+    "current_norm": 40.116656721700714,
+    "cosine_with_initial": 0.6457296911874736
+  },
+  "training_seconds": 71.52101204203063,
+  "elapsed_seconds": 88.98007632600275
+}

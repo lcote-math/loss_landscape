@@ -1,0 +1,617 @@
+[
+  {
+    "prompt_id": "morning",
+    "prompt": "Good morning, what are you",
+    "top5": [
+      {
+        "id": 3730,
+        "token": " doing",
+        "logit": 23.502586364746094,
+        "log_probability": -0.6368839751368366,
+        "probability": 0.5289380429096499
+      },
+      {
+        "id": 705,
+        "token": " up",
+        "logit": 21.960861206054688,
+        "log_probability": -2.178609133828243,
+        "probability": 0.11319886567204401
+      },
+      {
+        "id": 3238,
+        "token": " working",
+        "logit": 21.265928268432617,
+        "log_probability": -2.8735420714503133,
+        "probability": 0.05649845019119392
+      },
+      {
+        "id": 3330,
+        "token": " looking",
+        "logit": 20.566869735717773,
+        "log_probability": -3.572600604165157,
+        "probability": 0.028082726578482427
+      },
+      {
+        "id": 8580,
+        "token": " waiting",
+        "logit": 20.30035400390625,
+        "log_probability": -3.8391163359766804,
+        "probability": 0.021512602861571938
+      }
+    ],
+    "top1_id": 3730,
+    "top1_top2_logit_margin": 1.5417251586914062,
+    "baseline_top5_scored_here": [
+      {
+        "id": 3730,
+        "token": " doing",
+        "logit": 23.502586364746094,
+        "log_probability": -0.6368839751368366,
+        "probability": 0.5289380429096499
+      },
+      {
+        "id": 705,
+        "token": " up",
+        "logit": 21.960861206054688,
+        "log_probability": -2.178609133828243,
+        "probability": 0.11319886567204401
+      },
+      {
+        "id": 3238,
+        "token": " working",
+        "logit": 21.265928268432617,
+        "log_probability": -2.8735420714503133,
+        "probability": 0.05649845019119392
+      },
+      {
+        "id": 3330,
+        "token": " looking",
+        "logit": 20.566869735717773,
+        "log_probability": -3.572600604165157,
+        "probability": 0.028082726578482427
+      },
+      {
+        "id": 8580,
+        "token": " waiting",
+        "logit": 20.30035400390625,
+        "log_probability": -3.8391163359766804,
+        "probability": 0.021512602861571938
+      }
+    ],
+    "baseline_top1_id": 3730,
+    "top1_changed": false,
+    "top5_overlap_count": 5,
+    "total_variation": 0.005185773289218994,
+    "forward_kl": 0.0001399464723021652,
+    "max_absolute_change_baseline_top5_probability": 0.002920723441391715,
+    "baseline_top5_probability_changes": [
+      {
+        "id": 3730,
+        "token": " doing",
+        "before": 0.5260173194682581,
+        "after": 0.5289380429096499,
+        "difference": 0.002920723441391715
+      },
+      {
+        "id": 705,
+        "token": " up",
+        "before": 0.11336976419858909,
+        "after": 0.11319886567204401,
+        "difference": -0.0001708985265450741
+      },
+      {
+        "id": 3238,
+        "token": " working",
+        "before": 0.056423274756371704,
+        "after": 0.05649845019119392,
+        "difference": 7.517543482221667e-05
+      },
+      {
+        "id": 3330,
+        "token": " looking",
+        "before": 0.028360745793255183,
+        "after": 0.028082726578482427,
+        "difference": -0.000278019214772756
+      },
+      {
+        "id": 8580,
+        "token": " waiting",
+        "before": 0.02243378443171279,
+        "after": 0.021512602861571938,
+        "difference": -0.0009211815701408513
+      }
+    ]
+  },
+  {
+    "prompt_id": "village",
+    "prompt": "Once upon a time, in a small village",
+    "top5": [
+      {
+        "id": 88677,
+        "token": " nestled",
+        "logit": 23.269227981567383,
+        "log_probability": -1.0502529159589442,
+        "probability": 0.34984925546096807
+      },
+      {
+        "id": 11,
+        "token": ",",
+        "logit": 22.911209106445312,
+        "log_probability": -1.4082717910810145,
+        "probability": 0.24456557855512706
+      },
+      {
+        "id": 304,
+        "token": " in",
+        "logit": 22.282377243041992,
+        "log_probability": -2.037103654484335,
+        "probability": 0.1304058648725699
+      },
+      {
+        "id": 389,
+        "token": " on",
+        "logit": 21.35265350341797,
+        "log_probability": -2.9668273941083583,
+        "probability": 0.05146633398469765
+      },
+      {
+        "id": 315,
+        "token": " of",
+        "logit": 20.772296905517578,
+        "log_probability": -3.547183992008749,
+        "probability": 0.028805642467808052
+      }
+    ],
+    "top1_id": 88677,
+    "top1_top2_logit_margin": 0.3580188751220703,
+    "baseline_top5_scored_here": [
+      {
+        "id": 88677,
+        "token": " nestled",
+        "logit": 23.269227981567383,
+        "log_probability": -1.0502529159589442,
+        "probability": 0.34984925546096807
+      },
+      {
+        "id": 11,
+        "token": ",",
+        "logit": 22.911209106445312,
+        "log_probability": -1.4082717910810145,
+        "probability": 0.24456557855512706
+      },
+      {
+        "id": 304,
+        "token": " in",
+        "logit": 22.282377243041992,
+        "log_probability": -2.037103654484335,
+        "probability": 0.1304058648725699
+      },
+      {
+        "id": 389,
+        "token": " on",
+        "logit": 21.35265350341797,
+        "log_probability": -2.9668273941083583,
+        "probability": 0.05146633398469765
+      },
+      {
+        "id": 315,
+        "token": " of",
+        "logit": 20.772296905517578,
+        "log_probability": -3.547183992008749,
+        "probability": 0.028805642467808052
+      }
+    ],
+    "baseline_top1_id": 88677,
+    "top1_changed": false,
+    "top5_overlap_count": 5,
+    "total_variation": 0.01187193076753281,
+    "forward_kl": 0.0003503275312781021,
+    "max_absolute_change_baseline_top5_probability": 0.010482266268084073,
+    "baseline_top5_probability_changes": [
+      {
+        "id": 88677,
+        "token": " nestled",
+        "before": 0.36033152172905214,
+        "after": 0.34984925546096807,
+        "difference": -0.010482266268084073
+      },
+      {
+        "id": 11,
+        "token": ",",
+        "before": 0.23855512456061315,
+        "after": 0.24456557855512706,
+        "difference": 0.006010453994513915
+      },
+      {
+        "id": 304,
+        "token": " in",
+        "before": 0.12978232884618698,
+        "after": 0.1304058648725699,
+        "difference": 0.0006235360263829037
+      },
+      {
+        "id": 389,
+        "token": " on",
+        "before": 0.051182355970755954,
+        "after": 0.05146633398469765,
+        "difference": 0.0002839780139416992
+      },
+      {
+        "id": 315,
+        "token": " of",
+        "before": 0.02769778872551995,
+        "after": 0.028805642467808052,
+        "difference": 0.0011078537422881014
+      }
+    ]
+  },
+  {
+    "prompt_id": "mathematics",
+    "prompt": "The best way to learn mathematics is",
+    "top5": [
+      {
+        "id": 311,
+        "token": " to",
+        "logit": 23.310911178588867,
+        "log_probability": -0.5998016102853072,
+        "probability": 0.5489205254788411
+      },
+      {
+        "id": 1526,
+        "token": " through",
+        "logit": 22.025222778320312,
+        "log_probability": -1.885490010553862,
+        "probability": 0.1517546798128141
+      },
+      {
+        "id": 553,
+        "token": " by",
+        "logit": 21.779754638671875,
+        "log_probability": -2.130958150202299,
+        "probability": 0.11872348440724263
+      },
+      {
+        "id": 537,
+        "token": " not",
+        "logit": 21.352916717529297,
+        "log_probability": -2.5577960713448773,
+        "probability": 0.07747530246015852
+      },
+      {
+        "id": 448,
+        "token": " with",
+        "logit": 18.986982345581055,
+        "log_probability": -4.9237304432931195,
+        "probability": 0.0072719525780888675
+      }
+    ],
+    "top1_id": 311,
+    "top1_top2_logit_margin": 1.2856884002685547,
+    "baseline_top5_scored_here": [
+      {
+        "id": 311,
+        "token": " to",
+        "logit": 23.310911178588867,
+        "log_probability": -0.5998016102853072,
+        "probability": 0.5489205254788411
+      },
+      {
+        "id": 1526,
+        "token": " through",
+        "logit": 22.025222778320312,
+        "log_probability": -1.885490010553862,
+        "probability": 0.1517546798128141
+      },
+      {
+        "id": 553,
+        "token": " by",
+        "logit": 21.779754638671875,
+        "log_probability": -2.130958150202299,
+        "probability": 0.11872348440724263
+      },
+      {
+        "id": 537,
+        "token": " not",
+        "logit": 21.352916717529297,
+        "log_probability": -2.5577960713448773,
+        "probability": 0.07747530246015852
+      },
+      {
+        "id": 448,
+        "token": " with",
+        "logit": 18.986982345581055,
+        "log_probability": -4.9237304432931195,
+        "probability": 0.0072719525780888675
+      }
+    ],
+    "baseline_top1_id": 311,
+    "top1_changed": false,
+    "top5_overlap_count": 5,
+    "total_variation": 0.0026812485132950126,
+    "forward_kl": 2.9649802148854156e-05,
+    "max_absolute_change_baseline_top5_probability": 0.0015428693020445028,
+    "baseline_top5_probability_changes": [
+      {
+        "id": 311,
+        "token": " to",
+        "before": 0.5473776561767966,
+        "after": 0.5489205254788411,
+        "difference": 0.0015428693020445028
+      },
+      {
+        "id": 1526,
+        "token": " through",
+        "before": 0.1513575815393797,
+        "after": 0.1517546798128141,
+        "difference": 0.00039709827343439863
+      },
+      {
+        "id": 553,
+        "token": " by",
+        "before": 0.11977938551393269,
+        "after": 0.11872348440724263,
+        "difference": -0.0010559011066900575
+      },
+      {
+        "id": 537,
+        "token": " not",
+        "before": 0.07827908288698147,
+        "after": 0.07747530246015852,
+        "difference": -0.0008037804268229559
+      },
+      {
+        "id": 448,
+        "token": " with",
+        "before": 0.007311161894683568,
+        "after": 0.0072719525780888675,
+        "difference": -3.920931659470023e-05
+      }
+    ]
+  },
+  {
+    "prompt_id": "ocean",
+    "prompt": "A curious fact about the ocean is",
+    "top5": [
+      {
+        "id": 429,
+        "token": " that",
+        "logit": 26.48795509338379,
+        "log_probability": -0.08793430660458972,
+        "probability": 0.9158210381407837
+      },
+      {
+        "id": 279,
+        "token": " the",
+        "logit": 22.82529067993164,
+        "log_probability": -3.7505987200567383,
+        "probability": 0.023503669524187424
+      },
+      {
+        "id": 1181,
+        "token": " its",
+        "logit": 22.550859451293945,
+        "log_probability": -4.025029948694433,
+        "probability": 0.017862889175093533
+      },
+      {
+        "id": 419,
+        "token": " this",
+        "logit": 22.042247772216797,
+        "log_probability": -4.533641627771582,
+        "probability": 0.01074148826038033
+      },
+      {
+        "id": 1246,
+        "token": " how",
+        "logit": 20.986583709716797,
+        "log_probability": -5.589305690271582,
+        "probability": 0.0037376220313437934
+      }
+    ],
+    "top1_id": 429,
+    "top1_top2_logit_margin": 3.6626644134521484,
+    "baseline_top5_scored_here": [
+      {
+        "id": 429,
+        "token": " that",
+        "logit": 26.48795509338379,
+        "log_probability": -0.08793430660458972,
+        "probability": 0.9158210381407837
+      },
+      {
+        "id": 279,
+        "token": " the",
+        "logit": 22.82529067993164,
+        "log_probability": -3.7505987200567383,
+        "probability": 0.023503669524187424
+      },
+      {
+        "id": 1181,
+        "token": " its",
+        "logit": 22.550859451293945,
+        "log_probability": -4.025029948694433,
+        "probability": 0.017862889175093533
+      },
+      {
+        "id": 419,
+        "token": " this",
+        "logit": 22.042247772216797,
+        "log_probability": -4.533641627771582,
+        "probability": 0.01074148826038033
+      },
+      {
+        "id": 1246,
+        "token": " how",
+        "logit": 20.986583709716797,
+        "log_probability": -5.589305690271582,
+        "probability": 0.0037376220313437934
+      }
+    ],
+    "baseline_top1_id": 429,
+    "top1_changed": false,
+    "top5_overlap_count": 5,
+    "total_variation": 0.0007129685854524801,
+    "forward_kl": 2.381797541079708e-05,
+    "max_absolute_change_baseline_top5_probability": 0.00029983156406675725,
+    "baseline_top5_probability_changes": [
+      {
+        "id": 429,
+        "token": " that",
+        "before": 0.91559782588452,
+        "after": 0.9158210381407837,
+        "difference": 0.00022321225626376062
+      },
+      {
+        "id": 279,
+        "token": " the",
+        "before": 0.02352197613779838,
+        "after": 0.023503669524187424,
+        "difference": -1.8306613610956368e-05
+      },
+      {
+        "id": 1181,
+        "token": " its",
+        "before": 0.017850396397770446,
+        "after": 0.017862889175093533,
+        "difference": 1.2492777323087206e-05
+      },
+      {
+        "id": 419,
+        "token": " this",
+        "before": 0.010441656696313573,
+        "after": 0.01074148826038033,
+        "difference": 0.00029983156406675725
+      },
+      {
+        "id": 1246,
+        "token": " how",
+        "before": 0.003752345143205117,
+        "after": 0.0037376220313437934,
+        "difference": -1.4723111861323496e-05
+      }
+    ]
+  },
+  {
+    "prompt_id": "door",
+    "prompt": "I opened the door and saw",
+    "top5": [
+      {
+        "id": 264,
+        "token": " a",
+        "logit": 22.213634490966797,
+        "log_probability": -1.3435511257483936,
+        "probability": 0.2609174707335809
+      },
+      {
+        "id": 279,
+        "token": " the",
+        "logit": 21.238187789916992,
+        "log_probability": -2.3189978267981983,
+        "probability": 0.09837212212538246
+      },
+      {
+        "id": 429,
+        "token": " that",
+        "logit": 21.120319366455078,
+        "log_probability": -2.4368662502601124,
+        "probability": 0.08743442018165151
+      },
+      {
+        "id": 847,
+        "token": " my",
+        "logit": 20.76015853881836,
+        "log_probability": -2.797027077896831,
+        "probability": 0.060991115198741175
+      },
+      {
+        "id": 1059,
+        "token": " her",
+        "logit": 20.18502426147461,
+        "log_probability": -3.372161355240581,
+        "probability": 0.03431538938758683
+      }
+    ],
+    "top1_id": 264,
+    "top1_top2_logit_margin": 0.9754467010498047,
+    "baseline_top5_scored_here": [
+      {
+        "id": 264,
+        "token": " a",
+        "logit": 22.213634490966797,
+        "log_probability": -1.3435511257483936,
+        "probability": 0.2609174707335809
+      },
+      {
+        "id": 279,
+        "token": " the",
+        "logit": 21.238187789916992,
+        "log_probability": -2.3189978267981983,
+        "probability": 0.09837212212538246
+      },
+      {
+        "id": 429,
+        "token": " that",
+        "logit": 21.120319366455078,
+        "log_probability": -2.4368662502601124,
+        "probability": 0.08743442018165151
+      },
+      {
+        "id": 847,
+        "token": " my",
+        "logit": 20.76015853881836,
+        "log_probability": -2.797027077896831,
+        "probability": 0.060991115198741175
+      },
+      {
+        "id": 1059,
+        "token": " her",
+        "logit": 20.18502426147461,
+        "log_probability": -3.372161355240581,
+        "probability": 0.03431538938758683
+      }
+    ],
+    "baseline_top1_id": 264,
+    "top1_changed": false,
+    "top5_overlap_count": 5,
+    "total_variation": 0.004575526416188984,
+    "forward_kl": 8.553193305435526e-05,
+    "max_absolute_change_baseline_top5_probability": 0.0014631764688748938,
+    "baseline_top5_probability_changes": [
+      {
+        "id": 264,
+        "token": " a",
+        "before": 0.2623806472024558,
+        "after": 0.2609174707335809,
+        "difference": -0.0014631764688748938
+      },
+      {
+        "id": 279,
+        "token": " the",
+        "before": 0.09868425008985428,
+        "after": 0.09837212212538246,
+        "difference": -0.00031212796447181723
+      },
+      {
+        "id": 429,
+        "token": " that",
+        "before": 0.08704835612547036,
+        "after": 0.08743442018165151,
+        "difference": 0.0003860640561811485
+      },
+      {
+        "id": 847,
+        "token": " my",
+        "before": 0.0607027038538734,
+        "after": 0.060991115198741175,
+        "difference": 0.00028841134486777553
+      },
+      {
+        "id": 1059,
+        "token": " her",
+        "before": 0.03434150763677776,
+        "after": 0.03431538938758683,
+        "difference": -2.6118249190930365e-05
+      }
+    ]
+  }
+]

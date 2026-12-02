@@ -1,0 +1,33 @@
+{
+  "description": "Portable evaluator rerun on saved original-model features. Same NumPy implementation, different BLAS thread count; no PyTorch check. Features were not recomputed in this verification.",
+  "results": [
+    {
+      "name": "baseline",
+      "ce_absolute_difference": 6.090363768862517e-10,
+      "accuracy_matches": true,
+      "target_top_fraction_matches": true,
+      "absolute_parameter_norm_matches": true
+    },
+    {
+      "name": "embedding_SPONSORED_minmax_1.4",
+      "ce_absolute_difference": 4.966381084159366e-09,
+      "accuracy_matches": true,
+      "target_top_fraction_matches": true,
+      "absolute_parameter_norm_matches": true
+    },
+    {
+      "name": "seven_gains_minus_0.5",
+      "ce_absolute_difference": 1.0016570684001636e-08,
+      "accuracy_matches": true,
+      "target_top_fraction_matches": true,
+      "absolute_parameter_norm_matches": true
+    },
+    {
+      "name": "random_seven_gains_minus_0.5_seed2026",
+      "ce_absolute_difference": 7.1106325272296544e-09,
+      "accuracy_matches": true,
+      "target_top_fraction_matches": true,
+      "absolute_parameter_norm_matches": true
+    }
+  ]
+}

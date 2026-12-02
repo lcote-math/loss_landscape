@@ -1,0 +1,56 @@
+{
+  "development_protocol": {
+    "source": "Pinned WikiText-2 source in parent reproduce.py",
+    "offsets": [
+      1024,
+      17408,
+      33792,
+      50176,
+      66560,
+      82944,
+      99328,
+      115712
+    ],
+    "context_length": 96,
+    "positions": 768,
+    "selection_excludes": "Original odd blocks and all later fresh evaluations."
+  },
+  "absolute_norm_budget": 0.15,
+  "global_parameter_norm": 1505.5825777829496,
+  "candidate_targets": [
+    50256,
+    37190,
+    13
+  ],
+  "target_selection": "EOS and SPONSORED were specified in advance. The third target was the highest-collapse absent token under a 0.15 mean-hidden direction. Ranking screened all vocabulary tokens absent from all development inputs and labels; period13 ranked first.",
+  "mean_direction": "mean(final_hidden_dev)/norm(mean(final_hidden_dev))",
+  "optimization": [
+    {
+      "method": "logistic",
+      "objective": "mean(logaddexp(0, logsumexp(other_logits_i) - target_logit_i - h_i dot delta))",
+      "gradient": "-mean(sigmoid(gap_i) * h_i)",
+      "initialization": "0.15 * mean_direction"
+    },
+    {
+      "method": "probability",
+      "objective": "-mean(sigmoid(target_logit_i + h_i dot delta - logsumexp(other_logits_i)))",
+      "gradient": "-mean(p_i*(1-p_i)*h_i)",
+      "initialization": "Preceding logistic optimum"
+    }
+  ],
+  "solver": {
+    "name": "scipy.optimize.minimize",
+    "method": "SLSQP",
+    "analytic_gradient": true,
+    "constraint": "0.15**2 - dot(delta,delta) >= 0",
+    "constraint_gradient": "-2*delta",
+    "options": {
+      "maxiter": 150,
+      "ftol": 1e-10,
+      "disp": false
+    }
+  },
+  "stored_row": "float32(float64(original_row)+optimized_delta)",
+  "saved_eos_candidate": "target50256, probability objective",
+  "evaluation": "Old and new FP32 rows converted separately to float64 before subtracting to compute actual displacement. No held-out results used for selection."
+}

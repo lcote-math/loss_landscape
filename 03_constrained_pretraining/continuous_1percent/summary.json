@@ -1,0 +1,111 @@
+{
+  "experiment": "Fixed global 1% radius from random initialization",
+  "parameter_count": 443008,
+  "epsilon": 0.01,
+  "initial_norm": 27.70639840442734,
+  "loss_unit": "nats per byte",
+  "rows": [
+    {
+      "step": 0,
+      "targets_seen": 0,
+      "distinct_windows_seen": 0,
+      "relative_displacement": 0.0,
+      "checkpoint_sha256": "d7bc423d6386362247d9836688245edcaf83e7bfd32884046fbcbb5add50aec7",
+      "valid": {
+        "loss": 5.564163435635693,
+        "windows": 8899,
+        "positions": 1139072
+      },
+      "test": {
+        "loss": 5.565798692665012,
+        "windows": 10015,
+        "positions": 1281920
+      },
+      "elapsed_seconds": 17.846223017999932
+    },
+    {
+      "step": 300,
+      "targets_seen": 614400,
+      "distinct_windows_seen": 4800,
+      "relative_displacement": 0.009999900244046102,
+      "checkpoint_sha256": "f0069f327520d0cc9e76ddd3552af56ae7033dd8648d5c480cb2f5572a70d569",
+      "valid": {
+        "loss": 4.530777543919449,
+        "windows": 8899,
+        "positions": 1139072
+      },
+      "test": {
+        "loss": 4.529193158520351,
+        "windows": 10015,
+        "positions": 1281920
+      },
+      "elapsed_seconds": 52.47468342399998
+    },
+    {
+      "step": 1000,
+      "targets_seen": 2048000,
+      "distinct_windows_seen": 16000,
+      "relative_displacement": 0.009999900143242032,
+      "checkpoint_sha256": "8c11a7544f94927af7ae05e22c234cad621a5d455ca81a836ebf2e151f070b14",
+      "valid": {
+        "loss": 4.530666549569457,
+        "windows": 8899,
+        "positions": 1139072
+      },
+      "test": {
+        "loss": 4.529059353490973,
+        "windows": 10015,
+        "positions": 1281920
+      },
+      "elapsed_seconds": 103.94747891199995
+    },
+    {
+      "step": 2000,
+      "targets_seen": 4096000,
+      "distinct_windows_seen": 32000,
+      "relative_displacement": 0.00999990022920896,
+      "checkpoint_sha256": "683e8647eaf1adb7d37a6f31b9c591d1a5e82bf83665383daf9e290452d2f036",
+      "valid": {
+        "loss": 4.530581235829301,
+        "windows": 8899,
+        "positions": 1139072
+      },
+      "test": {
+        "loss": 4.5290002538803344,
+        "windows": 10015,
+        "positions": 1281920
+      },
+      "elapsed_seconds": 173.87272264800004
+    },
+    {
+      "step": 5000,
+      "targets_seen": 10240000,
+      "distinct_windows_seen": 80000,
+      "relative_displacement": 0.00999990028378642,
+      "checkpoint_sha256": "0921f5ddca3870daec2c902ad437446429cacf4c20c474c2a1c46121dac6c4b5",
+      "valid": {
+        "loss": 4.530572847456301,
+        "windows": 8899,
+        "positions": 1139072
+      },
+      "test": {
+        "loss": 4.5290113258908775,
+        "windows": 10015,
+        "positions": 1281920
+      },
+      "elapsed_seconds": 339.7837261320001
+    }
+  ],
+  "test_gain_initial_to_5000": 1.036787366774134,
+  "test_gain_300_to_5000": 0.0001818326294733552,
+  "test_gain_1000_to_5000": 4.802760009514628e-05,
+  "unrestricted_5000_reference_test_loss": 1.8147852941036213,
+  "fraction_of_unrestricted_5000_improvement_recovered": 0.27640193638651583,
+  "maximum_relative_displacement": 0.009999900612400733,
+  "constraint_violations": 0,
+  "independent_audits_passed": [
+    1000,
+    2000,
+    5000
+  ]
+}

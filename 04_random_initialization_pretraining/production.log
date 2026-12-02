@@ -1,0 +1,281 @@
+{"event": "milestone", "run_id": "small/seed_101", "step": 0, "steps": 2000, "validation_loss": 5.545552535331808, "elapsed_seconds": 0.6740368819992}
+{"event": "milestone", "run_id": "small/seed_101", "step": 50, "steps": 2000, "validation_loss": 3.6743945318521583, "elapsed_seconds": 2.8520477679994656}
+{"event": "progress", "run_id": "small/seed_101", "step": 100, "steps": 2000, "last_100_training_loss": 3.874993269443512, "training_seconds": 3.3700023500168754, "elapsed_seconds": 4.561037481998937}
+{"event": "milestone", "run_id": "small/seed_101", "step": 100, "steps": 2000, "validation_loss": 2.696356784263571, "elapsed_seconds": 5.066226676000952}
+{"event": "progress", "run_id": "small/seed_101", "step": 200, "steps": 2000, "last_100_training_loss": 2.553442678451538, "training_seconds": 6.66589933099749, "elapsed_seconds": 8.371321823000471}
+{"event": "milestone", "run_id": "small/seed_101", "step": 250, "steps": 2000, "validation_loss": 2.485265719646293, "elapsed_seconds": 10.813105379998888}
+{"event": "progress", "run_id": "small/seed_101", "step": 300, "steps": 2000, "last_100_training_loss": 2.4752020192146302, "training_seconds": 10.417620720985724, "elapsed_seconds": 12.630867315001524}
+{"event": "progress", "run_id": "small/seed_101", "step": 400, "steps": 2000, "last_100_training_loss": 2.4483379912376404, "training_seconds": 13.826760515989008, "elapsed_seconds": 16.049793698999565}
+{"event": "progress", "run_id": "small/seed_101", "step": 500, "steps": 2000, "last_100_training_loss": 2.425552589893341, "training_seconds": 17.00936326698502, "elapsed_seconds": 19.24168626900064}
+{"event": "milestone", "run_id": "small/seed_101", "step": 500, "steps": 2000, "validation_loss": 2.423107226849055, "elapsed_seconds": 19.678840157001105}
+{"event": "progress", "run_id": "small/seed_101", "step": 600, "steps": 2000, "last_100_training_loss": 2.390185377597809, "training_seconds": 20.420947476977744, "elapsed_seconds": 23.099644691999856}
+{"event": "progress", "run_id": "small/seed_101", "step": 700, "steps": 2000, "last_100_training_loss": 2.3292255449295043, "training_seconds": 23.82577837401186, "elapsed_seconds": 26.514133472999674}
+{"event": "progress", "run_id": "small/seed_101", "step": 800, "steps": 2000, "last_100_training_loss": 2.2794077968597413, "training_seconds": 27.64779354800703, "elapsed_seconds": 30.34607665099975}
+{"event": "progress", "run_id": "small/seed_101", "step": 900, "steps": 2000, "last_100_training_loss": 2.2248637509346008, "training_seconds": 31.580367700986244, "elapsed_seconds": 34.2900000869995}
+{"event": "progress", "run_id": "small/seed_101", "step": 1000, "steps": 2000, "last_100_training_loss": 2.181558623313904, "training_seconds": 35.18749092601138, "elapsed_seconds": 37.9066022520019}
+{"event": "milestone", "run_id": "small/seed_101", "step": 1000, "steps": 2000, "validation_loss": 2.160287825591226, "elapsed_seconds": 38.54893384699972}
+{"event": "progress", "run_id": "small/seed_101", "step": 1100, "steps": 2000, "last_100_training_loss": 2.1429532241821287, "training_seconds": 38.53474893002567, "elapsed_seconds": 41.90517629000169}
+{"event": "progress", "run_id": "small/seed_101", "step": 1200, "steps": 2000, "last_100_training_loss": 2.097680535316467, "training_seconds": 42.015079973036336, "elapsed_seconds": 45.395672629998444}
+{"event": "progress", "run_id": "small/seed_101", "step": 1300, "steps": 2000, "last_100_training_loss": 2.0765413963794708, "training_seconds": 45.700128684038646, "elapsed_seconds": 49.091298979001294}
+{"event": "progress", "run_id": "small/seed_101", "step": 1400, "steps": 2000, "last_100_training_loss": 2.0546536016464234, "training_seconds": 49.626174704011646, "elapsed_seconds": 53.028249773000425}
+{"event": "progress", "run_id": "small/seed_101", "step": 1500, "steps": 2000, "last_100_training_loss": 2.0267880034446715, "training_seconds": 53.398054254983435, "elapsed_seconds": 56.80985775700174}
+{"event": "progress", "run_id": "small/seed_101", "step": 1600, "steps": 2000, "last_100_training_loss": 2.0124225997924805, "training_seconds": 57.02314755596308, "elapsed_seconds": 60.44532275099846}
+{"event": "progress", "run_id": "small/seed_101", "step": 1700, "steps": 2000, "last_100_training_loss": 1.9883332705497743, "training_seconds": 60.46578842695453, "elapsed_seconds": 63.89796478200151}
+{"event": "progress", "run_id": "small/seed_101", "step": 1800, "steps": 2000, "last_100_training_loss": 1.9826957738399507, "training_seconds": 63.75805023997964, "elapsed_seconds": 67.20025771899964}
+{"event": "progress", "run_id": "small/seed_101", "step": 1900, "steps": 2000, "last_100_training_loss": 1.970732409954071, "training_seconds": 67.08049073497023, "elapsed_seconds": 70.53274997799963}
+{"event": "progress", "run_id": "small/seed_101", "step": 2000, "steps": 2000, "last_100_training_loss": 1.9638393425941467, "training_seconds": 70.80516847395484, "elapsed_seconds": 74.26835919199948}
+{"event": "milestone", "run_id": "small/seed_101", "step": 2000, "steps": 2000, "validation_loss": 1.9657033032749176, "elapsed_seconds": 74.88063274600063}
+{"event": "run_complete", "run_id": "small/seed_101", "final_validation_loss": 1.9657033032749176, "final_test_loss": 1.9690917601933953, "elapsed_seconds": 90.18763050000052}
+{"event": "milestone", "run_id": "small/seed_202", "step": 0, "steps": 2000, "validation_loss": 5.567131369178242, "elapsed_seconds": 0.6892452600004617}
+{"event": "milestone", "run_id": "small/seed_202", "step": 50, "steps": 2000, "validation_loss": 3.6546333895421412, "elapsed_seconds": 3.118906831001368}
+{"event": "progress", "run_id": "small/seed_202", "step": 100, "steps": 2000, "last_100_training_loss": 3.866259262561798, "training_seconds": 3.713514323007985, "elapsed_seconds": 4.961693836998165}
+{"event": "milestone", "run_id": "small/seed_202", "step": 100, "steps": 2000, "validation_loss": 2.7061574773656503, "elapsed_seconds": 5.481689934000315}
+{"event": "progress", "run_id": "small/seed_202", "step": 200, "steps": 2000, "last_100_training_loss": 2.5536677265167236, "training_seconds": 7.749716948004789, "elapsed_seconds": 9.528288508001424}
+{"event": "milestone", "run_id": "small/seed_202", "step": 250, "steps": 2000, "validation_loss": 2.4854515490648907, "elapsed_seconds": 11.938980163999076}
+{"event": "progress", "run_id": "small/seed_202", "step": 300, "steps": 2000, "last_100_training_loss": 2.475717785358429, "training_seconds": 11.532420878003904, "elapsed_seconds": 13.8469335209993}
+{"event": "progress", "run_id": "small/seed_202", "step": 400, "steps": 2000, "last_100_training_loss": 2.449024250507355, "training_seconds": 15.295378163009445, "elapsed_seconds": 17.619134384000063}
+{"event": "progress", "run_id": "small/seed_202", "step": 500, "steps": 2000, "last_100_training_loss": 2.430214207172394, "training_seconds": 19.50815447896457, "elapsed_seconds": 21.841701163000835}
+{"event": "milestone", "run_id": "small/seed_202", "step": 500, "steps": 2000, "validation_loss": 2.4244132918075536, "elapsed_seconds": 22.493577779998304}
+{"event": "progress", "run_id": "small/seed_202", "step": 600, "steps": 2000, "last_100_training_loss": 2.3968825221061705, "training_seconds": 23.19448693695449, "elapsed_seconds": 26.18968675799988}
+{"event": "progress", "run_id": "small/seed_202", "step": 700, "steps": 2000, "last_100_training_loss": 2.3531904363632203, "training_seconds": 26.958347224939644, "elapsed_seconds": 29.964318641999853}
+{"event": "progress", "run_id": "small/seed_202", "step": 800, "steps": 2000, "last_100_training_loss": 2.30594758272171, "training_seconds": 30.964825253951858, "elapsed_seconds": 33.981015350000234}
+{"event": "progress", "run_id": "small/seed_202", "step": 900, "steps": 2000, "last_100_training_loss": 2.252037720680237, "training_seconds": 34.67347301395057, "elapsed_seconds": 37.70003839600031}
+{"event": "progress", "run_id": "small/seed_202", "step": 1000, "steps": 2000, "last_100_training_loss": 2.207641832828522, "training_seconds": 38.268145532951166, "elapsed_seconds": 41.304463078999106}
+{"event": "milestone", "run_id": "small/seed_202", "step": 1000, "steps": 2000, "validation_loss": 2.1840463349808985, "elapsed_seconds": 41.942395906000456}
+{"event": "progress", "run_id": "small/seed_202", "step": 1100, "steps": 2000, "last_100_training_loss": 2.163646776676178, "training_seconds": 42.060447353924246, "elapsed_seconds": 45.7444568389983}
+{"event": "progress", "run_id": "small/seed_202", "step": 1200, "steps": 2000, "last_100_training_loss": 2.1214658498764036, "training_seconds": 45.720609929965576, "elapsed_seconds": 49.41546074099824}
+{"event": "progress", "run_id": "small/seed_202", "step": 1300, "steps": 2000, "last_100_training_loss": 2.097499277591705, "training_seconds": 49.77713666697673, "elapsed_seconds": 53.482986578001146}
+{"event": "progress", "run_id": "small/seed_202", "step": 1400, "steps": 2000, "last_100_training_loss": 2.0757305490970612, "training_seconds": 53.47715308597617, "elapsed_seconds": 57.19355075299973}
+{"event": "progress", "run_id": "small/seed_202", "step": 1500, "steps": 2000, "last_100_training_loss": 2.047824456691742, "training_seconds": 57.23481724696103, "elapsed_seconds": 60.96128740399945}
+{"event": "progress", "run_id": "small/seed_202", "step": 1600, "steps": 2000, "last_100_training_loss": 2.031617422103882, "training_seconds": 60.99830680494779, "elapsed_seconds": 64.73541375900095}
+{"event": "progress", "run_id": "small/seed_202", "step": 1700, "steps": 2000, "last_100_training_loss": 2.0063166296482087, "training_seconds": 64.81793414394633, "elapsed_seconds": 68.56563222600016}
+{"event": "progress", "run_id": "small/seed_202", "step": 1800, "steps": 2000, "last_100_training_loss": 2.0010829877853396, "training_seconds": 68.68221206196904, "elapsed_seconds": 72.44011072899957}
+{"event": "progress", "run_id": "small/seed_202", "step": 1900, "steps": 2000, "last_100_training_loss": 1.9906140124797822, "training_seconds": 72.24341229397396, "elapsed_seconds": 76.01040391399874}
+{"event": "progress", "run_id": "small/seed_202", "step": 2000, "steps": 2000, "last_100_training_loss": 1.9845363509654999, "training_seconds": 75.77564487899144, "elapsed_seconds": 79.5529829449988}
+{"event": "milestone", "run_id": "small/seed_202", "step": 2000, "steps": 2000, "validation_loss": 1.9842001402012386, "elapsed_seconds": 80.21326061999935}
+{"event": "run_complete", "run_id": "small/seed_202", "final_validation_loss": 1.9842001402012386, "final_test_loss": 1.9890295456512561, "elapsed_seconds": 94.31555758700051}
+{"event": "milestone", "run_id": "small/seed_303", "step": 0, "steps": 2000, "validation_loss": 5.557290683063911, "elapsed_seconds": 0.6031022919996758}
+{"event": "milestone", "run_id": "small/seed_303", "step": 50, "steps": 2000, "validation_loss": 3.649216112571594, "elapsed_seconds": 2.8336607759993058}
+{"event": "progress", "run_id": "small/seed_303", "step": 100, "steps": 2000, "last_100_training_loss": 3.855247061252594, "training_seconds": 3.5016086509967863, "elapsed_seconds": 4.626141020999057}
+{"event": "milestone", "run_id": "small/seed_303", "step": 100, "steps": 2000, "validation_loss": 2.6926162144714, "elapsed_seconds": 5.122875274999387}
+{"event": "progress", "run_id": "small/seed_303", "step": 200, "steps": 2000, "last_100_training_loss": 2.552860758304596, "training_seconds": 7.0722730059897, "elapsed_seconds": 8.70292273999803}
+{"event": "milestone", "run_id": "small/seed_303", "step": 250, "steps": 2000, "validation_loss": 2.48654588083366, "elapsed_seconds": 11.340082634000282}
+{"event": "progress", "run_id": "small/seed_303", "step": 300, "steps": 2000, "last_100_training_loss": 2.4749643135070802, "training_seconds": 10.707921061006346, "elapsed_seconds": 13.06938292400082}
+{"event": "progress", "run_id": "small/seed_303", "step": 400, "steps": 2000, "last_100_training_loss": 2.4473621678352355, "training_seconds": 14.308198689021083, "elapsed_seconds": 16.67988666800011}
+{"event": "progress", "run_id": "small/seed_303", "step": 500, "steps": 2000, "last_100_training_loss": 2.424525456428528, "training_seconds": 17.949525936022837, "elapsed_seconds": 20.330800809999346}
+{"event": "milestone", "run_id": "small/seed_303", "step": 500, "steps": 2000, "validation_loss": 2.417492359803802, "elapsed_seconds": 20.875581019998208}
+{"event": "progress", "run_id": "small/seed_303", "step": 600, "steps": 2000, "last_100_training_loss": 2.3812028765678406, "training_seconds": 21.572158476010372, "elapsed_seconds": 24.506999137000093}
+{"event": "progress", "run_id": "small/seed_303", "step": 700, "steps": 2000, "last_100_training_loss": 2.325185673236847, "training_seconds": 25.089584137014754, "elapsed_seconds": 28.033879749000334}
+{"event": "progress", "run_id": "small/seed_303", "step": 800, "steps": 2000, "last_100_training_loss": 2.278469407558441, "training_seconds": 28.796568191035476, "elapsed_seconds": 31.750038491998566}
+{"event": "progress", "run_id": "small/seed_303", "step": 900, "steps": 2000, "last_100_training_loss": 2.227284731864929, "training_seconds": 32.387574179032526, "elapsed_seconds": 35.35175401699962}
+{"event": "progress", "run_id": "small/seed_303", "step": 1000, "steps": 2000, "last_100_training_loss": 2.188644208908081, "training_seconds": 35.82204655602618, "elapsed_seconds": 38.79657643899918}
+{"event": "milestone", "run_id": "small/seed_303", "step": 1000, "steps": 2000, "validation_loss": 2.1706454504757033, "elapsed_seconds": 39.28530867600057}
+{"event": "progress", "run_id": "small/seed_303", "step": 1100, "steps": 2000, "last_100_training_loss": 2.1497453808784486, "training_seconds": 39.15054534302544, "elapsed_seconds": 42.62272921899785}
+{"event": "progress", "run_id": "small/seed_303", "step": 1200, "steps": 2000, "last_100_training_loss": 2.1091958439350127, "training_seconds": 42.84764245502811, "elapsed_seconds": 46.33000531400103}
+{"event": "progress", "run_id": "small/seed_303", "step": 1300, "steps": 2000, "last_100_training_loss": 2.0840101873874666, "training_seconds": 47.72431320101896, "elapsed_seconds": 51.21882647700113}
+{"event": "progress", "run_id": "small/seed_303", "step": 1400, "steps": 2000, "last_100_training_loss": 2.063712341785431, "training_seconds": 51.574477778012806, "elapsed_seconds": 55.07900156300093}
+{"event": "progress", "run_id": "small/seed_303", "step": 1500, "steps": 2000, "last_100_training_loss": 2.034463586807251, "training_seconds": 55.486178563020076, "elapsed_seconds": 59.000401588000386}
+{"event": "progress", "run_id": "small/seed_303", "step": 1600, "steps": 2000, "last_100_training_loss": 2.0204308807849882, "training_seconds": 59.05965666501652, "elapsed_seconds": 62.58485173000008}
+{"event": "progress", "run_id": "small/seed_303", "step": 1700, "steps": 2000, "last_100_training_loss": 1.9952204310894013, "training_seconds": 62.903934596008185, "elapsed_seconds": 66.43940912499966}
+{"event": "progress", "run_id": "small/seed_303", "step": 1800, "steps": 2000, "last_100_training_loss": 1.9908166432380676, "training_seconds": 66.64168335099748, "elapsed_seconds": 70.18705083500026}
+{"event": "progress", "run_id": "small/seed_303", "step": 1900, "steps": 2000, "last_100_training_loss": 1.9785156083106994, "training_seconds": 69.86356400397563, "elapsed_seconds": 73.41806907700084}
+{"event": "progress", "run_id": "small/seed_303", "step": 2000, "steps": 2000, "last_100_training_loss": 1.9732763016223906, "training_seconds": 73.3452233169919, "elapsed_seconds": 76.90951142799895}
+{"event": "milestone", "run_id": "small/seed_303", "step": 2000, "steps": 2000, "validation_loss": 1.9738731312383244, "elapsed_seconds": 77.56922371199835}
+{"event": "run_complete", "run_id": "small/seed_303", "final_validation_loss": 1.9738731312383244, "final_test_loss": 1.976461470736131, "elapsed_seconds": 92.82800950700039}
+{"event": "milestone", "run_id": "small/seed_404", "step": 0, "steps": 2000, "validation_loss": 5.5434020839275036, "elapsed_seconds": 0.6439841720020922}
+{"event": "milestone", "run_id": "small/seed_404", "step": 50, "steps": 2000, "validation_loss": 3.6751648835524975, "elapsed_seconds": 3.0309727090025262}
+{"event": "progress", "run_id": "small/seed_404", "step": 100, "steps": 2000, "last_100_training_loss": 3.871047520637512, "training_seconds": 3.69022955199398, "elapsed_seconds": 4.829925209000066}
+{"event": "milestone", "run_id": "small/seed_404", "step": 100, "steps": 2000, "validation_loss": 2.691445105616367, "elapsed_seconds": 5.359025150999514}
+{"event": "progress", "run_id": "small/seed_404", "step": 200, "steps": 2000, "last_100_training_loss": 2.552718908786774, "training_seconds": 7.29205074699712, "elapsed_seconds": 8.970778983002674}
+{"event": "milestone", "run_id": "small/seed_404", "step": 250, "steps": 2000, "validation_loss": 2.48795610660045, "elapsed_seconds": 11.01977065200117}
+{"event": "progress", "run_id": "small/seed_404", "step": 300, "steps": 2000, "last_100_training_loss": 2.4753159570693968, "training_seconds": 10.456372017011745, "elapsed_seconds": 12.61363585700019}
+{"event": "progress", "run_id": "small/seed_404", "step": 400, "steps": 2000, "last_100_training_loss": 2.449749035835266, "training_seconds": 13.881232064009964, "elapsed_seconds": 16.04804054499982}
+{"event": "progress", "run_id": "small/seed_404", "step": 500, "steps": 2000, "last_100_training_loss": 2.4295271468162536, "training_seconds": 17.39954039602162, "elapsed_seconds": 19.575501823001105}
+{"event": "milestone", "run_id": "small/seed_404", "step": 500, "steps": 2000, "validation_loss": 2.4226716712542924, "elapsed_seconds": 20.20997250000073}
+{"event": "progress", "run_id": "small/seed_404", "step": 600, "steps": 2000, "last_100_training_loss": 2.3976188349723815, "training_seconds": 21.058801758023037, "elapsed_seconds": 23.878808288001892}
+{"event": "progress", "run_id": "small/seed_404", "step": 700, "steps": 2000, "last_100_training_loss": 2.351550426483154, "training_seconds": 24.511752261005313, "elapsed_seconds": 27.34251554200091}
+{"event": "progress", "run_id": "small/seed_404", "step": 800, "steps": 2000, "last_100_training_loss": 2.3052177095413207, "training_seconds": 27.865520330033178, "elapsed_seconds": 30.70688291800252}
+{"event": "progress", "run_id": "small/seed_404", "step": 900, "steps": 2000, "last_100_training_loss": 2.258361887931824, "training_seconds": 31.458120102022804, "elapsed_seconds": 34.30886862000261}
+{"event": "progress", "run_id": "small/seed_404", "step": 1000, "steps": 2000, "last_100_training_loss": 2.2176917695999148, "training_seconds": 34.946543043028214, "elapsed_seconds": 37.8060079220013}
+{"event": "milestone", "run_id": "small/seed_404", "step": 1000, "steps": 2000, "validation_loss": 2.19282906448106, "elapsed_seconds": 38.29682767200211}
+{"event": "progress", "run_id": "small/seed_404", "step": 1100, "steps": 2000, "last_100_training_loss": 2.1760224223136904, "training_seconds": 38.364343000997906, "elapsed_seconds": 41.72311141400132}
+{"event": "progress", "run_id": "small/seed_404", "step": 1200, "steps": 2000, "last_100_training_loss": 2.131694438457489, "training_seconds": 41.8427011820022, "elapsed_seconds": 45.21162051899955}
+{"event": "progress", "run_id": "small/seed_404", "step": 1300, "steps": 2000, "last_100_training_loss": 2.106720869541168, "training_seconds": 45.424103196011856, "elapsed_seconds": 48.80559830399943}
+{"event": "progress", "run_id": "small/seed_404", "step": 1400, "steps": 2000, "last_100_training_loss": 2.0832703828811647, "training_seconds": 49.11088391003068, "elapsed_seconds": 52.50235152700043}
+{"event": "progress", "run_id": "small/seed_404", "step": 1500, "steps": 2000, "last_100_training_loss": 2.0546028566360475, "training_seconds": 52.94191374901857, "elapsed_seconds": 56.34351297200192}
+{"event": "progress", "run_id": "small/seed_404", "step": 1600, "steps": 2000, "last_100_training_loss": 2.03746088385582, "training_seconds": 56.551996524027345, "elapsed_seconds": 59.96328331400218}
+{"event": "progress", "run_id": "small/seed_404", "step": 1700, "steps": 2000, "last_100_training_loss": 2.0144775927066805, "training_seconds": 60.238316948045394, "elapsed_seconds": 63.65944970500277}
+{"event": "progress", "run_id": "small/seed_404", "step": 1800, "steps": 2000, "last_100_training_loss": 2.0087316918373106, "training_seconds": 64.13412328704362, "elapsed_seconds": 67.56574737100163}
+{"event": "progress", "run_id": "small/seed_404", "step": 1900, "steps": 2000, "last_100_training_loss": 1.9965480005741119, "training_seconds": 67.82863593704315, "elapsed_seconds": 71.27410706400042}
+{"event": "progress", "run_id": "small/seed_404", "step": 2000, "steps": 2000, "last_100_training_loss": 1.9917169952392577, "training_seconds": 71.52101204203063, "elapsed_seconds": 74.97577290400295}
+{"event": "milestone", "run_id": "small/seed_404", "step": 2000, "steps": 2000, "validation_loss": 1.9909977930884928, "elapsed_seconds": 75.60926248500255}
+{"event": "run_complete", "run_id": "small/seed_404", "final_validation_loss": 1.9909977930884928, "final_test_loss": 1.9958925261802427, "elapsed_seconds": 88.98007632600275}
+{"event": "milestone", "run_id": "small/seed_505", "step": 0, "steps": 2000, "validation_loss": 5.558178726241749, "elapsed_seconds": 0.6050304389973462}
+{"event": "milestone", "run_id": "small/seed_505", "step": 50, "steps": 2000, "validation_loss": 3.6731550906370103, "elapsed_seconds": 2.9785713229975954}
+{"event": "progress", "run_id": "small/seed_505", "step": 100, "steps": 2000, "last_100_training_loss": 3.8776811289787294, "training_seconds": 3.5824277750070905, "elapsed_seconds": 4.802945502997318}
+{"event": "milestone", "run_id": "small/seed_505", "step": 100, "steps": 2000, "validation_loss": 2.700100520554315, "elapsed_seconds": 5.373220292000042}
+{"event": "progress", "run_id": "small/seed_505", "step": 200, "steps": 2000, "last_100_training_loss": 2.554785294532776, "training_seconds": 7.246730753016891, "elapsed_seconds": 9.04728726599933}
+{"event": "milestone", "run_id": "small/seed_505", "step": 250, "steps": 2000, "validation_loss": 2.4852387304040633, "elapsed_seconds": 11.264497151998512}
+{"event": "progress", "run_id": "small/seed_505", "step": 300, "steps": 2000, "last_100_training_loss": 2.4740013813972475, "training_seconds": 10.765486752010474, "elapsed_seconds": 13.025986308999563}
+{"event": "progress", "run_id": "small/seed_505", "step": 400, "steps": 2000, "last_100_training_loss": 2.445603313446045, "training_seconds": 14.469681651036808, "elapsed_seconds": 16.73999442299828}
+{"event": "progress", "run_id": "small/seed_505", "step": 500, "steps": 2000, "last_100_training_loss": 2.4216954946517943, "training_seconds": 18.43563000902941, "elapsed_seconds": 20.716032543998153}
+{"event": "milestone", "run_id": "small/seed_505", "step": 500, "steps": 2000, "validation_loss": 2.4117991409933808, "elapsed_seconds": 21.242928557996493}
+{"event": "progress", "run_id": "small/seed_505", "step": 600, "steps": 2000, "last_100_training_loss": 2.372581408023834, "training_seconds": 22.207533752021845, "elapsed_seconds": 25.02465349999693}
+{"event": "progress", "run_id": "small/seed_505", "step": 700, "steps": 2000, "last_100_training_loss": 2.302779960632324, "training_seconds": 26.11764076399413, "elapsed_seconds": 28.94453603999864}
+{"event": "progress", "run_id": "small/seed_505", "step": 800, "steps": 2000, "last_100_training_loss": 2.252065846920013, "training_seconds": 29.789883353980258, "elapsed_seconds": 32.62659657199765}
+{"event": "progress", "run_id": "small/seed_505", "step": 900, "steps": 2000, "last_100_training_loss": 2.2061732840538024, "training_seconds": 33.34775895096391, "elapsed_seconds": 36.19475765899915}
+{"event": "progress", "run_id": "small/seed_505", "step": 1000, "steps": 2000, "last_100_training_loss": 2.1640054845809935, "training_seconds": 37.02332665197173, "elapsed_seconds": 39.88066660699769}
+{"event": "milestone", "run_id": "small/seed_505", "step": 1000, "steps": 2000, "validation_loss": 2.1449282456828414, "elapsed_seconds": 40.49735352999778}
+{"event": "progress", "run_id": "small/seed_505", "step": 1100, "steps": 2000, "last_100_training_loss": 2.127726528644562, "training_seconds": 41.07870519996868, "elapsed_seconds": 44.565597272998275}
+{"event": "progress", "run_id": "small/seed_505", "step": 1200, "steps": 2000, "last_100_training_loss": 2.089841032028198, "training_seconds": 45.22021047199087, "elapsed_seconds": 48.7184597389969}
+{"event": "progress", "run_id": "small/seed_505", "step": 1300, "steps": 2000, "last_100_training_loss": 2.06635418176651, "training_seconds": 49.1066632130096, "elapsed_seconds": 52.615350248997856}
+{"event": "progress", "run_id": "small/seed_505", "step": 1400, "steps": 2000, "last_100_training_loss": 2.0453148698806762, "training_seconds": 52.82250270802615, "elapsed_seconds": 56.34116540600007}
+{"event": "progress", "run_id": "small/seed_505", "step": 1500, "steps": 2000, "last_100_training_loss": 2.0170818793773653, "training_seconds": 56.579246034027165, "elapsed_seconds": 60.10695067899724}
+{"event": "progress", "run_id": "small/seed_505", "step": 1600, "steps": 2000, "last_100_training_loss": 2.0029426085948945, "training_seconds": 60.28919407801732, "elapsed_seconds": 63.82696829299675}
+{"event": "progress", "run_id": "small/seed_505", "step": 1700, "steps": 2000, "last_100_training_loss": 1.9794323825836182, "training_seconds": 64.02254651501062, "elapsed_seconds": 67.57049780199668}
+{"event": "progress", "run_id": "small/seed_505", "step": 1800, "steps": 2000, "last_100_training_loss": 1.9756520593166351, "training_seconds": 67.77726286799225, "elapsed_seconds": 71.33491538399903}
+{"event": "progress", "run_id": "small/seed_505", "step": 1900, "steps": 2000, "last_100_training_loss": 1.9633352375030517, "training_seconds": 71.58335121299024, "elapsed_seconds": 75.15074625699708}
+{"event": "progress", "run_id": "small/seed_505", "step": 2000, "steps": 2000, "last_100_training_loss": 1.9579670238494873, "training_seconds": 75.37378251100017, "elapsed_seconds": 78.95227472799888}
+{"event": "milestone", "run_id": "small/seed_505", "step": 2000, "steps": 2000, "validation_loss": 1.9538981798647512, "elapsed_seconds": 79.63962788299978}
+{"event": "run_complete", "run_id": "small/seed_505", "final_validation_loss": 1.9538981798647512, "final_test_loss": 1.961193965083105, "elapsed_seconds": 95.11011393799708}
+{"event": "milestone", "run_id": "large/seed_101", "step": 0, "steps": 2000, "validation_loss": 5.566963642952032, "elapsed_seconds": 1.58633327699863}
+{"event": "milestone", "run_id": "large/seed_101", "step": 50, "steps": 2000, "validation_loss": 3.2849609553777555, "elapsed_seconds": 6.962803923997853}
+{"event": "progress", "run_id": "large/seed_101", "step": 100, "steps": 2000, "last_100_training_loss": 3.608702185153961, "training_seconds": 8.333980657978827, "elapsed_seconds": 11.134463312999287}
+{"event": "milestone", "run_id": "large/seed_101", "step": 100, "steps": 2000, "validation_loss": 2.6022060279997277, "elapsed_seconds": 12.406325788000686}
+{"event": "progress", "run_id": "large/seed_101", "step": 200, "steps": 2000, "last_100_training_loss": 2.5208053541183473, "training_seconds": 16.85805425799481, "elapsed_seconds": 20.94027079299849}
+{"event": "milestone", "run_id": "large/seed_101", "step": 250, "steps": 2000, "validation_loss": 2.4667172368628627, "elapsed_seconds": 26.64968558200053}
+{"event": "progress", "run_id": "large/seed_101", "step": 300, "steps": 2000, "last_100_training_loss": 2.457104017734528, "training_seconds": 25.329701443020895, "elapsed_seconds": 30.674385431997507}
+{"event": "progress", "run_id": "large/seed_101", "step": 400, "steps": 2000, "last_100_training_loss": 2.4244181656837465, "training_seconds": 34.04969411002821, "elapsed_seconds": 39.40595248699901}
+{"event": "progress", "run_id": "large/seed_101", "step": 500, "steps": 2000, "last_100_training_loss": 2.384864635467529, "training_seconds": 42.56363200304986, "elapsed_seconds": 47.93101673899946}
+{"event": "milestone", "run_id": "large/seed_101", "step": 500, "steps": 2000, "validation_loss": 2.358078473119633, "elapsed_seconds": 49.20765999899959}
+{"event": "progress", "run_id": "large/seed_101", "step": 600, "steps": 2000, "last_100_training_loss": 2.3047088503837587, "training_seconds": 51.15267204905831, "elapsed_seconds": 57.81005690999882}
+{"event": "progress", "run_id": "large/seed_101", "step": 700, "steps": 2000, "last_100_training_loss": 2.2331422710418702, "training_seconds": 60.091765043085616, "elapsed_seconds": 66.76007413199841}
+{"event": "progress", "run_id": "large/seed_101", "step": 800, "steps": 2000, "last_100_training_loss": 2.1823636412620546, "training_seconds": 70.87279101909371, "elapsed_seconds": 77.5516702629975}
+{"event": "progress", "run_id": "large/seed_101", "step": 900, "steps": 2000, "last_100_training_loss": 2.135167050361633, "training_seconds": 79.5745326030883, "elapsed_seconds": 86.26548424800058}
+{"event": "progress", "run_id": "large/seed_101", "step": 1000, "steps": 2000, "last_100_training_loss": 2.0941574251651764, "training_seconds": 88.0039855660907, "elapsed_seconds": 94.7089734029978}
+{"event": "milestone", "run_id": "large/seed_101", "step": 1000, "steps": 2000, "validation_loss": 2.061225839412714, "elapsed_seconds": 96.13140014599776}
+{"event": "progress", "run_id": "large/seed_101", "step": 1100, "steps": 2000, "last_100_training_loss": 2.055693202018738, "training_seconds": 96.45468034607256, "elapsed_seconds": 104.5929250879999}
+{"event": "progress", "run_id": "large/seed_101", "step": 1200, "steps": 2000, "last_100_training_loss": 2.0096755635738375, "training_seconds": 104.86521140104014, "elapsed_seconds": 113.01404402799744}
+{"event": "progress", "run_id": "large/seed_101", "step": 1300, "steps": 2000, "last_100_training_loss": 1.9838032662868499, "training_seconds": 112.9635594720421, "elapsed_seconds": 121.12210585299908}
+{"event": "progress", "run_id": "large/seed_101", "step": 1400, "steps": 2000, "last_100_training_loss": 1.9574138689041138, "training_seconds": 120.29108257602275, "elapsed_seconds": 128.4605650329977}
+{"event": "progress", "run_id": "large/seed_101", "step": 1500, "steps": 2000, "last_100_training_loss": 1.9273334300518037, "training_seconds": 128.2402211609915, "elapsed_seconds": 136.4208453249994}
+{"event": "progress", "run_id": "large/seed_101", "step": 1600, "steps": 2000, "last_100_training_loss": 1.91110396027565, "training_seconds": 135.83437313697505, "elapsed_seconds": 144.02612798299742}
+{"event": "progress", "run_id": "large/seed_101", "step": 1700, "steps": 2000, "last_100_training_loss": 1.8804407906532288, "training_seconds": 143.78649481798857, "elapsed_seconds": 151.98953242599964}
+{"event": "progress", "run_id": "large/seed_101", "step": 1800, "steps": 2000, "last_100_training_loss": 1.873770899772644, "training_seconds": 152.35310175696213, "elapsed_seconds": 160.56708268999864}
+{"event": "progress", "run_id": "large/seed_101", "step": 1900, "steps": 2000, "last_100_training_loss": 1.8603576588630677, "training_seconds": 161.27613259295686, "elapsed_seconds": 169.50170715299828}
+{"event": "progress", "run_id": "large/seed_101", "step": 2000, "steps": 2000, "last_100_training_loss": 1.851461443901062, "training_seconds": 169.67234901493066, "elapsed_seconds": 177.90922958199735}
+{"event": "milestone", "run_id": "large/seed_101", "step": 2000, "steps": 2000, "validation_loss": 1.8489759632717568, "elapsed_seconds": 179.2753578189986}
+{"event": "run_complete", "run_id": "large/seed_101", "final_validation_loss": 1.8489759632717568, "final_test_loss": 1.8568191362135016, "elapsed_seconds": 212.542195531998}
+{"event": "milestone", "run_id": "large/seed_202", "step": 0, "steps": 2000, "validation_loss": 5.55539660794966, "elapsed_seconds": 1.497488170996803}
+{"event": "milestone", "run_id": "large/seed_202", "step": 50, "steps": 2000, "validation_loss": 3.2446084657331085, "elapsed_seconds": 7.015531645996816}
+{"event": "progress", "run_id": "large/seed_202", "step": 100, "steps": 2000, "last_100_training_loss": 3.5903378105163575, "training_seconds": 7.952971600981982, "elapsed_seconds": 10.933955865999451}
+{"event": "milestone", "run_id": "large/seed_202", "step": 100, "steps": 2000, "validation_loss": 2.5982379488352763, "elapsed_seconds": 12.140570359999401}
+{"event": "progress", "run_id": "large/seed_202", "step": 200, "steps": 2000, "last_100_training_loss": 2.5234990549087524, "training_seconds": 16.128521212969645, "elapsed_seconds": 20.326466815997264}
+{"event": "milestone", "run_id": "large/seed_202", "step": 250, "steps": 2000, "validation_loss": 2.4683693101861905, "elapsed_seconds": 25.1187669739993}
+{"event": "progress", "run_id": "large/seed_202", "step": 300, "steps": 2000, "last_100_training_loss": 2.457973473072052, "training_seconds": 23.64696556896888, "elapsed_seconds": 29.06089400399651}
+{"event": "progress", "run_id": "large/seed_202", "step": 400, "steps": 2000, "last_100_training_loss": 2.417589683532715, "training_seconds": 31.591063472977112, "elapsed_seconds": 37.01529082399793}
+{"event": "progress", "run_id": "large/seed_202", "step": 500, "steps": 2000, "last_100_training_loss": 2.360709934234619, "training_seconds": 40.10460221298126, "elapsed_seconds": 45.53925353299928}
+{"event": "milestone", "run_id": "large/seed_202", "step": 500, "steps": 2000, "validation_loss": 2.329690936645733, "elapsed_seconds": 46.83917385299719}
+{"event": "progress", "run_id": "large/seed_202", "step": 600, "steps": 2000, "last_100_training_loss": 2.2778867411613466, "training_seconds": 48.22845616599443, "elapsed_seconds": 54.97300579399962}
+{"event": "progress", "run_id": "large/seed_202", "step": 700, "steps": 2000, "last_100_training_loss": 2.212523109912872, "training_seconds": 56.29444032397441, "elapsed_seconds": 63.04975333499897}
+{"event": "progress", "run_id": "large/seed_202", "step": 800, "steps": 2000, "last_100_training_loss": 2.1627891397476198, "training_seconds": 64.8486549379777, "elapsed_seconds": 71.61594177000006}
+{"event": "progress", "run_id": "large/seed_202", "step": 900, "steps": 2000, "last_100_training_loss": 2.1163484120368956, "training_seconds": 72.97099841997624, "elapsed_seconds": 79.74849199399978}
+{"event": "progress", "run_id": "large/seed_202", "step": 1000, "steps": 2000, "last_100_training_loss": 2.077639399766922, "training_seconds": 81.53758628197829, "elapsed_seconds": 88.32648289699864}
+{"event": "milestone", "run_id": "large/seed_202", "step": 1000, "steps": 2000, "validation_loss": 2.046429148209203, "elapsed_seconds": 89.5778321009966}
+{"event": "progress", "run_id": "large/seed_202", "step": 1100, "steps": 2000, "last_100_training_loss": 2.0384956443309785, "training_seconds": 89.96444075597537, "elapsed_seconds": 98.01430164099656}
+{"event": "progress", "run_id": "large/seed_202", "step": 1200, "steps": 2000, "last_100_training_loss": 1.9933765733242035, "training_seconds": 97.7609679579873, "elapsed_seconds": 105.82049446599922}
+{"event": "progress", "run_id": "large/seed_202", "step": 1300, "steps": 2000, "last_100_training_loss": 1.9675969398021698, "training_seconds": 105.53190563898897, "elapsed_seconds": 113.6021144059996}
+{"event": "progress", "run_id": "large/seed_202", "step": 1400, "steps": 2000, "last_100_training_loss": 1.9407352471351624, "training_seconds": 113.43503574399074, "elapsed_seconds": 121.51648704799663}
+{"event": "progress", "run_id": "large/seed_202", "step": 1500, "steps": 2000, "last_100_training_loss": 1.911163637638092, "training_seconds": 121.10836836800445, "elapsed_seconds": 129.20122863899815}
+{"event": "progress", "run_id": "large/seed_202", "step": 1600, "steps": 2000, "last_100_training_loss": 1.8941465044021606, "training_seconds": 128.440823713001, "elapsed_seconds": 136.54355058299916}
+{"event": "progress", "run_id": "large/seed_202", "step": 1700, "steps": 2000, "last_100_training_loss": 1.8638427972793579, "training_seconds": 135.59346025001287, "elapsed_seconds": 143.7065094449972}
+{"event": "progress", "run_id": "large/seed_202", "step": 1800, "steps": 2000, "last_100_training_loss": 1.855427930355072, "training_seconds": 143.08873157900962, "elapsed_seconds": 151.21148499099945}
+{"event": "progress", "run_id": "large/seed_202", "step": 1900, "steps": 2000, "last_100_training_loss": 1.8425604224205017, "training_seconds": 150.8082979960236, "elapsed_seconds": 158.94123715499882}
+{"event": "progress", "run_id": "large/seed_202", "step": 2000, "steps": 2000, "last_100_training_loss": 1.8337279522418977, "training_seconds": 158.47044250203544, "elapsed_seconds": 166.61399281599734}
+{"event": "milestone", "run_id": "large/seed_202", "step": 2000, "steps": 2000, "validation_loss": 1.835730953673492, "elapsed_seconds": 168.138820786}
+{"event": "run_complete", "run_id": "large/seed_202", "final_validation_loss": 1.835730953673492, "final_test_loss": 1.8429294510659207, "elapsed_seconds": 198.57294368599833}
+{"event": "milestone", "run_id": "large/seed_303", "step": 0, "steps": 2000, "validation_loss": 5.549398656901758, "elapsed_seconds": 1.4860756460002449}
+{"event": "milestone", "run_id": "large/seed_303", "step": 50, "steps": 2000, "validation_loss": 3.2615889967582916, "elapsed_seconds": 7.222977461999108}
+{"event": "progress", "run_id": "large/seed_303", "step": 100, "steps": 2000, "last_100_training_loss": 3.592337098121643, "training_seconds": 8.137534350989881, "elapsed_seconds": 10.976661134998722}
+{"event": "milestone", "run_id": "large/seed_303", "step": 100, "steps": 2000, "validation_loss": 2.602116049788947, "elapsed_seconds": 12.278593898998224}
+{"event": "progress", "run_id": "large/seed_303", "step": 200, "steps": 2000, "last_100_training_loss": 2.5203704929351805, "training_seconds": 15.484375270963938, "elapsed_seconds": 19.63555715199982}
+{"event": "milestone", "run_id": "large/seed_303", "step": 250, "steps": 2000, "validation_loss": 2.4668969371764433, "elapsed_seconds": 25.044310117998975}
+{"event": "progress", "run_id": "large/seed_303", "step": 300, "steps": 2000, "last_100_training_loss": 2.4562751030921937, "training_seconds": 23.726190750956448, "elapsed_seconds": 29.16728638099812}
+{"event": "progress", "run_id": "large/seed_303", "step": 400, "steps": 2000, "last_100_training_loss": 2.4224898624420166, "training_seconds": 31.02872751695395, "elapsed_seconds": 36.47952135199739}
+{"event": "progress", "run_id": "large/seed_303", "step": 500, "steps": 2000, "last_100_training_loss": 2.3761733555793763, "training_seconds": 38.463403617926815, "elapsed_seconds": 43.923877868997806}
+{"event": "milestone", "run_id": "large/seed_303", "step": 500, "steps": 2000, "validation_loss": 2.3385433636480286, "elapsed_seconds": 45.07438342099704}
+{"event": "progress", "run_id": "large/seed_303", "step": 600, "steps": 2000, "last_100_training_loss": 2.28863579750061, "training_seconds": 46.392600961957214, "elapsed_seconds": 53.01335700299751}
+{"event": "progress", "run_id": "large/seed_303", "step": 700, "steps": 2000, "last_100_training_loss": 2.221325523853302, "training_seconds": 55.067108785959135, "elapsed_seconds": 61.69989754099879}
+{"event": "progress", "run_id": "large/seed_303", "step": 800, "steps": 2000, "last_100_training_loss": 2.169862208366394, "training_seconds": 63.14870994892772, "elapsed_seconds": 69.79357976699976}
+{"event": "progress", "run_id": "large/seed_303", "step": 900, "steps": 2000, "last_100_training_loss": 2.124865701198578, "training_seconds": 70.72105556193128, "elapsed_seconds": 77.3766470039991}
+{"event": "progress", "run_id": "large/seed_303", "step": 1000, "steps": 2000, "last_100_training_loss": 2.084488322734833, "training_seconds": 78.39610902093773, "elapsed_seconds": 85.06340360199829}
+{"event": "milestone", "run_id": "large/seed_303", "step": 1000, "steps": 2000, "validation_loss": 2.0564045701997884, "elapsed_seconds": 86.52896643299755}
+{"event": "progress", "run_id": "large/seed_303", "step": 1100, "steps": 2000, "last_100_training_loss": 2.044723565578461, "training_seconds": 86.9504201669406, "elapsed_seconds": 95.09436368299794}
+{"event": "progress", "run_id": "large/seed_303", "step": 1200, "steps": 2000, "last_100_training_loss": 2.00037887096405, "training_seconds": 95.04137984993577, "elapsed_seconds": 103.1975872059993}
+{"event": "progress", "run_id": "large/seed_303", "step": 1300, "steps": 2000, "last_100_training_loss": 1.9761138021945954, "training_seconds": 102.48955759292585, "elapsed_seconds": 110.65771064199726}
+{"event": "progress", "run_id": "large/seed_303", "step": 1400, "steps": 2000, "last_100_training_loss": 1.9500676369667054, "training_seconds": 110.52083899992795, "elapsed_seconds": 118.70102060600038}
+{"event": "progress", "run_id": "large/seed_303", "step": 1500, "steps": 2000, "last_100_training_loss": 1.9202938544750214, "training_seconds": 118.76334377292005, "elapsed_seconds": 126.95620343599876}
+{"event": "progress", "run_id": "large/seed_303", "step": 1600, "steps": 2000, "last_100_training_loss": 1.9019064128398895, "training_seconds": 126.78509641291384, "elapsed_seconds": 134.9920422929972}
+{"event": "progress", "run_id": "large/seed_303", "step": 1700, "steps": 2000, "last_100_training_loss": 1.8733575022220612, "training_seconds": 135.15196795992233, "elapsed_seconds": 143.37179165699854}
+{"event": "progress", "run_id": "large/seed_303", "step": 1800, "steps": 2000, "last_100_training_loss": 1.8671386384963988, "training_seconds": 142.98488506592548, "elapsed_seconds": 151.21548654599974}
+{"event": "progress", "run_id": "large/seed_303", "step": 1900, "steps": 2000, "last_100_training_loss": 1.8552428793907165, "training_seconds": 150.86706984492048, "elapsed_seconds": 159.10831371200038}
+{"event": "progress", "run_id": "large/seed_303", "step": 2000, "steps": 2000, "last_100_training_loss": 1.8450919103622436, "training_seconds": 159.17613455491664, "elapsed_seconds": 167.42755860299803}
+{"event": "milestone", "run_id": "large/seed_303", "step": 2000, "steps": 2000, "validation_loss": 1.8442533618421688, "elapsed_seconds": 168.87498740599767}
+{"event": "run_complete", "run_id": "large/seed_303", "final_validation_loss": 1.8442533618421688, "final_test_loss": 1.848746269983175, "elapsed_seconds": 200.5596207790004}
+{"event": "milestone", "run_id": "large/seed_404", "step": 0, "steps": 2000, "validation_loss": 5.531487749762164, "elapsed_seconds": 1.7203063369997835}
+{"event": "milestone", "run_id": "large/seed_404", "step": 50, "steps": 2000, "validation_loss": 3.2638301627412147, "elapsed_seconds": 7.672332760997961}
+{"event": "progress", "run_id": "large/seed_404", "step": 100, "steps": 2000, "last_100_training_loss": 3.596163728237152, "training_seconds": 8.935716707979736, "elapsed_seconds": 12.062708670997381}
+{"event": "milestone", "run_id": "large/seed_404", "step": 100, "steps": 2000, "validation_loss": 2.613754935435736, "elapsed_seconds": 13.57766115800041}
+{"event": "progress", "run_id": "large/seed_404", "step": 200, "steps": 2000, "last_100_training_loss": 2.5213649320602416, "training_seconds": 17.331499880987394, "elapsed_seconds": 21.983074536998174}
+{"event": "milestone", "run_id": "large/seed_404", "step": 250, "steps": 2000, "validation_loss": 2.4630769453392247, "elapsed_seconds": 27.096954599997844}
+{"event": "progress", "run_id": "large/seed_404", "step": 300, "steps": 2000, "last_100_training_loss": 2.4564401841163637, "training_seconds": 25.702059417981218, "elapsed_seconds": 31.568662713998492}
+{"event": "progress", "run_id": "large/seed_404", "step": 400, "steps": 2000, "last_100_training_loss": 2.419935550689697, "training_seconds": 33.73430783897129, "elapsed_seconds": 39.61127480999858}
+{"event": "progress", "run_id": "large/seed_404", "step": 500, "steps": 2000, "last_100_training_loss": 2.358254060745239, "training_seconds": 41.82087627299552, "elapsed_seconds": 47.70923707700058}
+{"event": "milestone", "run_id": "large/seed_404", "step": 500, "steps": 2000, "validation_loss": 2.324965555622427, "elapsed_seconds": 49.06378159999804}
+{"event": "progress", "run_id": "large/seed_404", "step": 600, "steps": 2000, "last_100_training_loss": 2.2812377643585204, "training_seconds": 50.194247979990905, "elapsed_seconds": 57.44717274899813}
+{"event": "progress", "run_id": "large/seed_404", "step": 700, "steps": 2000, "last_100_training_loss": 2.220370008945465, "training_seconds": 58.33845245897464, "elapsed_seconds": 65.60322478699891}
+{"event": "progress", "run_id": "large/seed_404", "step": 800, "steps": 2000, "last_100_training_loss": 2.1735595583915712, "training_seconds": 65.76734166697133, "elapsed_seconds": 73.04308256500008}
+{"event": "progress", "run_id": "large/seed_404", "step": 900, "steps": 2000, "last_100_training_loss": 2.12804536819458, "training_seconds": 75.10679399798028, "elapsed_seconds": 82.39436324499911}
+{"event": "progress", "run_id": "large/seed_404", "step": 1000, "steps": 2000, "last_100_training_loss": 2.090784651041031, "training_seconds": 83.5495022719806, "elapsed_seconds": 90.84729900199818}
+{"event": "milestone", "run_id": "large/seed_404", "step": 1000, "steps": 2000, "validation_loss": 2.0762727012441715, "elapsed_seconds": 92.53178754499822}
+{"event": "progress", "run_id": "large/seed_404", "step": 1100, "steps": 2000, "last_100_training_loss": 2.0500656580924987, "training_seconds": 91.77330731097754, "elapsed_seconds": 100.76616608899712}
+{"event": "progress", "run_id": "large/seed_404", "step": 1200, "steps": 2000, "last_100_training_loss": 2.007203243970871, "training_seconds": 101.18791762296678, "elapsed_seconds": 110.19351207900036}
+{"event": "progress", "run_id": "large/seed_404", "step": 1300, "steps": 2000, "last_100_training_loss": 1.9800686073303222, "training_seconds": 109.1149685999626, "elapsed_seconds": 118.1312362489989}
+{"event": "progress", "run_id": "large/seed_404", "step": 1400, "steps": 2000, "last_100_training_loss": 1.9531066501140595, "training_seconds": 117.0014864589939, "elapsed_seconds": 126.0282451819985}
+{"event": "progress", "run_id": "large/seed_404", "step": 1500, "steps": 2000, "last_100_training_loss": 1.9245884752273559, "training_seconds": 124.86723232099757, "elapsed_seconds": 133.90665929500028}
+{"event": "progress", "run_id": "large/seed_404", "step": 1600, "steps": 2000, "last_100_training_loss": 1.9057568633556365, "training_seconds": 132.49690045198804, "elapsed_seconds": 141.54773928699797}
+{"event": "progress", "run_id": "large/seed_404", "step": 1700, "steps": 2000, "last_100_training_loss": 1.8772297394275665, "training_seconds": 140.09299064998777, "elapsed_seconds": 149.15444859799754}
+{"event": "progress", "run_id": "large/seed_404", "step": 1800, "steps": 2000, "last_100_training_loss": 1.8725898373126983, "training_seconds": 148.02233719399374, "elapsed_seconds": 157.09453084999768}
+{"event": "progress", "run_id": "large/seed_404", "step": 1900, "steps": 2000, "last_100_training_loss": 1.8563089895248412, "training_seconds": 155.84849850699902, "elapsed_seconds": 164.93077233099757}
+{"event": "progress", "run_id": "large/seed_404", "step": 2000, "steps": 2000, "last_100_training_loss": 1.8505209696292877, "training_seconds": 163.0989050970129, "elapsed_seconds": 172.19198950399732}
+{"event": "milestone", "run_id": "large/seed_404", "step": 2000, "steps": 2000, "validation_loss": 1.84718128564149, "elapsed_seconds": 173.6057631099975}
+{"event": "run_complete", "run_id": "large/seed_404", "final_validation_loss": 1.84718128564149, "final_test_loss": 1.8545499710884437, "elapsed_seconds": 206.9633530229985}
+{"event": "milestone", "run_id": "large/seed_505", "step": 0, "steps": 2000, "validation_loss": 5.575783079133544, "elapsed_seconds": 2.189863776002312}
+{"event": "milestone", "run_id": "large/seed_505", "step": 50, "steps": 2000, "validation_loss": 3.282111356218593, "elapsed_seconds": 7.52904338100052}
+{"event": "progress", "run_id": "large/seed_505", "step": 100, "steps": 2000, "last_100_training_loss": 3.61822229385376, "training_seconds": 7.908718375023454, "elapsed_seconds": 11.314622802001395}
+{"event": "milestone", "run_id": "large/seed_505", "step": 100, "steps": 2000, "validation_loss": 2.6021306168499905, "elapsed_seconds": 12.553400501001306}
+{"event": "progress", "run_id": "large/seed_505", "step": 200, "steps": 2000, "last_100_training_loss": 2.5223534083366395, "training_seconds": 15.337475007014291, "elapsed_seconds": 19.992304891999083}
+{"event": "milestone", "run_id": "large/seed_505", "step": 250, "steps": 2000, "validation_loss": 2.468761221887604, "elapsed_seconds": 25.396047753001767}
+{"event": "progress", "run_id": "large/seed_505", "step": 300, "steps": 2000, "last_100_training_loss": 2.4581514406204223, "training_seconds": 23.41348939301315, "elapsed_seconds": 29.514707119000377}
+{"event": "progress", "run_id": "large/seed_505", "step": 400, "steps": 2000, "last_100_training_loss": 2.422086064815521, "training_seconds": 31.74671649402444, "elapsed_seconds": 37.86045294900032}
+{"event": "progress", "run_id": "large/seed_505", "step": 500, "steps": 2000, "last_100_training_loss": 2.369889087677002, "training_seconds": 40.19275322802423, "elapsed_seconds": 46.31889283700002}
+{"event": "milestone", "run_id": "large/seed_505", "step": 500, "steps": 2000, "validation_loss": 2.3391346912648743, "elapsed_seconds": 47.4444247499996}
+{"event": "progress", "run_id": "large/seed_505", "step": 600, "steps": 2000, "last_100_training_loss": 2.286960597038269, "training_seconds": 47.59436058101346, "elapsed_seconds": 54.85794628900112}
+{"event": "progress", "run_id": "large/seed_505", "step": 700, "steps": 2000, "last_100_training_loss": 2.225248246192932, "training_seconds": 55.98541875002411, "elapsed_seconds": 63.258755804999964}
+{"event": "progress", "run_id": "large/seed_505", "step": 800, "steps": 2000, "last_100_training_loss": 2.179670882225037, "training_seconds": 64.64867581500948, "elapsed_seconds": 71.93255436400068}
+{"event": "progress", "run_id": "large/seed_505", "step": 900, "steps": 2000, "last_100_training_loss": 2.1359186601638793, "training_seconds": 72.97513370698289, "elapsed_seconds": 80.27000312599921}
+{"event": "progress", "run_id": "large/seed_505", "step": 1000, "steps": 2000, "last_100_training_loss": 2.0999241852760315, "training_seconds": 81.17336299999442, "elapsed_seconds": 88.48296355300045}
+{"event": "milestone", "run_id": "large/seed_505", "step": 1000, "steps": 2000, "validation_loss": 2.0723106310106054, "elapsed_seconds": 90.36649735500032}
+{"event": "progress", "run_id": "large/seed_505", "step": 1100, "steps": 2000, "last_100_training_loss": 2.0607141411304473, "training_seconds": 97.10217272201407, "elapsed_seconds": 106.30668385999888}
+{"event": "progress", "run_id": "large/seed_505", "step": 1200, "steps": 2000, "last_100_training_loss": 2.014615297317505, "training_seconds": 105.44847915799983, "elapsed_seconds": 114.66566670400061}
+{"event": "progress", "run_id": "large/seed_505", "step": 1300, "steps": 2000, "last_100_training_loss": 1.9888232135772705, "training_seconds": 114.82939692000582, "elapsed_seconds": 124.05989793100161}
+{"event": "progress", "run_id": "large/seed_505", "step": 1400, "steps": 2000, "last_100_training_loss": 1.9610372602939605, "training_seconds": 124.99127127998145, "elapsed_seconds": 134.23674424300043}
+{"event": "progress", "run_id": "large/seed_505", "step": 1500, "steps": 2000, "last_100_training_loss": 1.9347727978229523, "training_seconds": 133.72797220097345, "elapsed_seconds": 142.98552927000128}
+{"event": "progress", "run_id": "large/seed_505", "step": 1600, "steps": 2000, "last_100_training_loss": 1.9163428962230682, "training_seconds": 142.24002107295382, "elapsed_seconds": 151.50827769600073}
+{"event": "progress", "run_id": "large/seed_505", "step": 1700, "steps": 2000, "last_100_training_loss": 1.889093599319458, "training_seconds": 151.06512379394917, "elapsed_seconds": 160.34369871200033}
+{"event": "progress", "run_id": "large/seed_505", "step": 1800, "steps": 2000, "last_100_training_loss": 1.8831581330299378, "training_seconds": 160.18844474794605, "elapsed_seconds": 169.47898893100137}
+{"event": "progress", "run_id": "large/seed_505", "step": 1900, "steps": 2000, "last_100_training_loss": 1.86977276802063, "training_seconds": 168.54981706294348, "elapsed_seconds": 177.85322646699933}
+{"event": "progress", "run_id": "large/seed_505", "step": 2000, "steps": 2000, "last_100_training_loss": 1.8611017501354217, "training_seconds": 176.88228296491798, "elapsed_seconds": 186.19634759399923}
+{"event": "milestone", "run_id": "large/seed_505", "step": 2000, "steps": 2000, "validation_loss": 1.8624576387723515, "elapsed_seconds": 187.60226335600237}
+{"event": "run_complete", "run_id": "large/seed_505", "final_validation_loss": 1.8624576387723515, "final_test_loss": 1.8655372031817572, "elapsed_seconds": 218.47222955600228}
+{"event": "mode_complete", "mode": "train", "summary_output": null}

@@ -1,0 +1,31 @@
+{
+  "purpose": "Exploratory natural-generation follow-up after the harder suite teacher-forced screen; preserve full outputs, including failures.",
+  "selected_case_ids": [
+    "hard_bakery_00",
+    "hard_bakery_06",
+    "hard_bakery_07",
+    "hard_bakery_09"
+  ],
+  "selection_information_available": "Canonical before/after scores had been inspected. This is not a blind or randomly sampled evaluation.",
+  "selection_reasons": {
+    "hard_bakery_00": "Originally plausible arithmetic-error candidate; included despite later canonical score regression.",
+    "hard_bakery_06": "Large correct-next-digit probability increase at multiplication prefix.",
+    "hard_bakery_07": "Large correct-next-digit probability increase at multiplication prefix.",
+    "hard_bakery_09": "Only case with positive combined conditional-on-digit score in the harder suite."
+  },
+  "suite_sha256": "e6047856f80032134ece177efe85e577af32dfcb4526ad5d8b1fb9a95660ccb3",
+  "generator_sha256": "689466266b8cee0dff6f727e73a598b1cbed2a6aa11ac08032a0bd5ab2bc42b8",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 400,
+    "batch_size": 4,
+    "before_threads": 2,
+    "end_of_sequence_ids": [
+      151645,
+      151643
+    ]
+  },
+  "prompt": "Exact user_prompt from frozen hard_suite.json; existing shared nonthinking chat template.",
+  "interpretation": "Actual free generations can establish answer changes. Teacher-forced digit changes alone do not establish end-to-end correctness or an isolated composition mechanism.",
+  "recorded_at_utc": "2026-12-02T11:48:02.029956+00:00"
+}

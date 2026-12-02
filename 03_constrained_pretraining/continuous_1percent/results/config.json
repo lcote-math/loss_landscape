@@ -1,0 +1,67 @@
+{
+  "architecture": {
+    "vocab_size": 256,
+    "context_length": 128,
+    "width": 128,
+    "depth": 2,
+    "heads": 4,
+    "expansion": 4,
+    "init_std": 0.02,
+    "layer_norm_epsilon": 1e-05
+  },
+  "parameter_count": 443008,
+  "initialization_seed": 1729,
+  "training_seed": 8729,
+  "initial_checkpoint_sha256": "9d8a2ed87b6e23bf625cc83d8858d15eabf22812791e8dc1784b59403bc2eed7",
+  "initial_parameter_digest": "96560f7ff95be85856608b9e627f1e285148fdadb51dacfd75ff2ae0c57d9db3",
+  "initial_global_norm": 27.70639840442734,
+  "epsilon": 0.01,
+  "norm": "Euclidean norm of all independent parameters concatenated; tied embedding once",
+  "constraint_center": "The exact original random initialization for all steps",
+  "projection_radius_absolute": 0.27706121340443296,
+  "rounding_guard": 1e-05,
+  "optimizer": "Normalized EMA gradient with Euclidean projection after each update",
+  "momentum": 0.9,
+  "step_fraction": 0.1,
+  "proposal_norm": "step_fraction * epsilon * initial_global_norm * s(t)",
+  "schedule": "s(t)=t/25 for t<=25; sqrt(25/t) otherwise; no restarts",
+  "batch_size": 16,
+  "steps": 5000,
+  "checkpoints": [
+    0,
+    300,
+    1000,
+    2000,
+    5000
+  ],
+  "test_based_selection": false,
+  "eval_protocol": "All fixed, non-overlapping 129-byte spans; all 128 targets; context reset each span; FP64 cross entropy of FP32 logits",
+  "dataset": {
+    "train": {
+      "sha256": "0ca7d3e74dbe44564ea5942b85232f1bbcb525c9cd481cd5d28a87ee90e7e9b4",
+      "bytes": 10951563,
+      "windows": 84895,
+      "positions": 10866560
+    },
+    "valid": {
+      "sha256": "a42356f6a8ff1d25daf25ec9db49e10a537c265581b61c74604bb63231dee719",
+      "bytes": 1148008,
+      "windows": 8899,
+      "positions": 1139072
+    },
+    "test": {
+      "sha256": "bfe9eb16ab9987fb88bde4ea9a30a00f2a45db01dfc14bad78d05325789c4f12",
+      "bytes": 1292014,
+      "windows": 10015,
+      "positions": 1281920
+    }
+  },
+  "torch": "2.7.1+cpu",
+  "numpy": "2.3.5",
+  "python": "3.12.14",
+  "threads": 6,
+  "source_hashes": {
+    "train.py": "a0714b69f0c729711987ece32d88d4c792f7b17fe2e35964d07fb31968c6a18e",
+    "model.py": "d915cf5cc9b597fcbc3d8bbd329120443c9216440118c6a041384c6ea5b4278a"
+  }
+}

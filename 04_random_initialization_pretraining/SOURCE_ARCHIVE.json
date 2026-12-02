@@ -1,0 +1,7 @@
+{
+  "original_archive": "initialization_study_experiment.zip",
+  "sha256": "324b44dee2d17845b89a0256c388c5dba221b686b14a892c6d06bada3dd9f6f5",
+  "library_file_id": "libfile_edcd9fb3c06c8191b4f44c731ae3ad79",
+  "member_count": 284,
+  "packaging_change": "Removed original top-level initialization_study/ directory so this experiment is directly contained in its named blog folder. Original file contents unchanged."
+}

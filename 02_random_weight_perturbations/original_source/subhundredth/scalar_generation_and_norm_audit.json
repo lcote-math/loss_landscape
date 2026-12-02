@@ -1,0 +1,325 @@
+{
+  "target": 13,
+  "target_text": ".",
+  "parameter": "wte.weight[13,496]",
+  "absolute_norm": 0.14999999850988388,
+  "relative_norm": 9.962920714104361e-05,
+  "old_scalar": -0.2045898735523224,
+  "new_scalar": -0.05458987504243851,
+  "changed_scalar_count": 1,
+  "input_output_tied": true,
+  "generations": [
+    {
+      "prompt": "The capital of France is",
+      "completion": "............",
+      "new_token_ids": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "steps": [
+        {
+          "step": 0,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999883187,
+          "target_margin": 27.642654418945312
+        },
+        {
+          "step": 1,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999045883,
+          "target_margin": 24.83649444580078
+        },
+        {
+          "step": 2,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999954312,
+          "target_margin": 28.249298095703125
+        },
+        {
+          "step": 3,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999813554,
+          "target_margin": 26.25787353515625
+        },
+        {
+          "step": 4,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999989342,
+          "target_margin": 29.978553771972656
+        },
+        {
+          "step": 5,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999991758,
+          "target_margin": 30.0416259765625
+        },
+        {
+          "step": 6,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999963407,
+          "target_margin": 28.104347229003906
+        },
+        {
+          "step": 7,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999007727,
+          "target_margin": 24.38653564453125
+        },
+        {
+          "step": 8,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999700587918,
+          "target_margin": 18.33228874206543
+        },
+        {
+          "step": 9,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999875983817319,
+          "target_margin": 12.082955360412598
+        },
+        {
+          "step": 10,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.998169692865873,
+          "target_margin": 6.952021598815918
+        },
+        {
+          "step": 11,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9315796470965008,
+          "target_margin": 3.1856822967529297
+        }
+      ]
+    },
+    {
+      "prompt": "The quick brown fox",
+      "completion": "............",
+      "new_token_ids": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "steps": [
+        {
+          "step": 0,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999539355,
+          "target_margin": 25.835105895996094
+        },
+        {
+          "step": 1,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999994316795,
+          "target_margin": 22.925277709960938
+        },
+        {
+          "step": 2,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999072671,
+          "target_margin": 24.989334106445312
+        },
+        {
+          "step": 3,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999820872,
+          "target_margin": 26.290306091308594
+        },
+        {
+          "step": 4,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999983302,
+          "target_margin": 29.21045684814453
+        },
+        {
+          "step": 5,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999999954525,
+          "target_margin": 28.171497344970703
+        },
+        {
+          "step": 6,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.999999999978165,
+          "target_margin": 26.588821411132812
+        },
+        {
+          "step": 7,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999996250111,
+          "target_margin": 23.606727600097656
+        },
+        {
+          "step": 8,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999148933371,
+          "target_margin": 17.790958404541016
+        },
+        {
+          "step": 9,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999612014653583,
+          "target_margin": 11.329456329345703
+        },
+        {
+          "step": 10,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9968896361995315,
+          "target_margin": 6.739811897277832
+        },
+        {
+          "step": 11,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9333560631111941,
+          "target_margin": 3.4906578063964844
+        }
+      ]
+    },
+    {
+      "prompt": "In a surprising discovery, scientists found that",
+      "completion": "............",
+      "new_token_ids": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "steps": [
+        {
+          "step": 0,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999992617035,
+          "target_margin": 22.641075134277344
+        },
+        {
+          "step": 1,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999977935587,
+          "target_margin": 20.73827362060547
+        },
+        {
+          "step": 2,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999997773301,
+          "target_margin": 23.08220672607422
+        },
+        {
+          "step": 3,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.999999996934406,
+          "target_margin": 20.974708557128906
+        },
+        {
+          "step": 4,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999996461995,
+          "target_margin": 23.335479736328125
+        },
+        {
+          "step": 5,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999997911573,
+          "target_margin": 24.094284057617188
+        },
+        {
+          "step": 6,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999993733901,
+          "target_margin": 23.351009368896484
+        },
+        {
+          "step": 7,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999972100007,
+          "target_margin": 21.989185333251953
+        },
+        {
+          "step": 8,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999999855425018,
+          "target_margin": 20.25843620300293
+        },
+        {
+          "step": 9,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9999993704786344,
+          "target_margin": 16.337366104125977
+        },
+        {
+          "step": 10,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.9997856319227085,
+          "target_margin": 10.384635925292969
+        },
+        {
+          "step": 11,
+          "token": 13,
+          "text": ".",
+          "target_probability": 0.8538692874608358,
+          "target_margin": 3.4536590576171875
+        }
+      ]
+    }
+  ]
+}

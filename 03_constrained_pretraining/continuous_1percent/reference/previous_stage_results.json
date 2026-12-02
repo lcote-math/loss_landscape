@@ -1,0 +1,359 @@
+{
+  "dataset": {
+    "dataset": "Salesforce WikiText-2 raw reconstructed from Hugging Face text rows; exact uploaded bytes",
+    "representation": "Unmodified UTF-8 bytes, IDs 0..255",
+    "resources": {
+      "train": {
+        "path": "train.txt",
+        "bytes": 10951563,
+        "sha256": "0ca7d3e74dbe44564ea5942b85232f1bbcb525c9cd481cd5d28a87ee90e7e9b4"
+      },
+      "valid": {
+        "path": "valid.txt",
+        "bytes": 1148008,
+        "sha256": "a42356f6a8ff1d25daf25ec9db49e10a537c265581b61c74604bb63231dee719"
+      },
+      "test": {
+        "path": "test.txt",
+        "bytes": 1292014,
+        "sha256": "bfe9eb16ab9987fb88bde4ea9a30a00f2a45db01dfc14bad78d05325789c4f12"
+      }
+    }
+  },
+  "architecture": {
+    "vocab_size": 256,
+    "context_length": 128,
+    "width": 128,
+    "depth": 2,
+    "heads": 4,
+    "expansion": 4,
+    "init_std": 0.02,
+    "layer_norm_epsilon": 1e-05
+  },
+  "parameter_count": 443008,
+  "initial_global_norm": 27.70639840442734,
+  "anchor_norms": {
+    "0": 27.70639840442734,
+    "500": 49.19442836186386,
+    "5000": 73.10639554018891
+  },
+  "anchor_metrics_probe": {
+    "0": {
+      "train": 5.565284743905067,
+      "valid": 5.5604575127363205,
+      "test": 5.56479636579752
+    },
+    "500": {
+      "train": 2.4489021338522434,
+      "valid": 2.430688437074423,
+      "test": 2.4624696699902415
+    },
+    "2000": {
+      "train": 1.9525881614536047,
+      "valid": 1.9018632490187883,
+      "test": 1.9511675424873829
+    },
+    "5000": {
+      "train": 1.8082620613276958,
+      "valid": 1.7657235749065876,
+      "test": 1.811648917850107
+    }
+  },
+  "full_test_metrics": {
+    "anchor_0": {
+      "loss": 5.565798695755196,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "anchor_500": {
+      "loss": 2.4606275401351096,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "anchor_5000": {
+      "loss": 1.8147852691482795,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "constrained_0_0.001": {
+      "loss": 5.475453520463933,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "constrained_0_0.003": {
+      "loss": 5.256786061142661,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "constrained_0_0.01": {
+      "loss": 4.529259441830906,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "constrained_500_0.001": {
+      "loss": 2.4522125807870228,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "constrained_5000_0.001": {
+      "loss": 1.8136498598354909,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "unrestricted_0": {
+      "loss": 2.546614320767384,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "unrestricted_500": {
+      "loss": 2.3294017995528677,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "unrestricted_5000": {
+      "loss": 1.8123592268152946,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "constrained_500_0.003": {
+      "loss": 2.4442985233758248,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "constrained_500_0.01": {
+      "loss": 2.43327619806862,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "constrained_5000_0.003": {
+      "loss": 1.8142701958871994,
+      "positions": 1281920,
+      "windows": 10015
+    },
+    "constrained_5000_0.01": {
+      "loss": 1.8200042259913352,
+      "positions": 1281920,
+      "windows": 10015
+    }
+  },
+  "selected_candidates": {
+    "constrained_0_0.001": {
+      "anchor_step": 0,
+      "epsilon_allowed": 0.001,
+      "step_fraction_selected_on_validation": 0.1,
+      "actual_relative_displacement": 0.0009999900518066313,
+      "anchor_norm": 27.70639840442734,
+      "absolute_displacement": 0.02770612277581846,
+      "anchor_test_loss_full": 5.565798695755196,
+      "constrained_test_loss_full": 5.475453520463933,
+      "unrestricted_continuation_test_loss_full": 2.546614320767384,
+      "absolute_test_loss_improvement": 0.09034517529126251,
+      "unrestricted_test_loss_improvement": 3.0191843749878116,
+      "fraction_of_unrestricted_improvement_recovered": 0.029923702586605774,
+      "validation_probe_loss": 5.469885371625423,
+      "test_positions_full": 1281920,
+      "max_relative_during_training": 0.0009999901981447778
+    },
+    "constrained_0_0.003": {
+      "anchor_step": 0,
+      "epsilon_allowed": 0.003,
+      "step_fraction_selected_on_validation": 0.1,
+      "actual_relative_displacement": 0.0029999699321164286,
+      "anchor_norm": 27.70639840442734,
+      "absolute_displacement": 0.08311836214052061,
+      "anchor_test_loss_full": 5.565798695755196,
+      "constrained_test_loss_full": 5.256786061142661,
+      "unrestricted_continuation_test_loss_full": 2.546614320767384,
+      "absolute_test_loss_improvement": 0.30901263461253503,
+      "unrestricted_test_loss_improvement": 3.0191843749878116,
+      "fraction_of_unrestricted_improvement_recovered": 0.10234970648779358,
+      "validation_probe_loss": 5.250855587422848,
+      "test_positions_full": 1281920,
+      "max_relative_during_training": 0.002999970187608525
+    },
+    "constrained_0_0.01": {
+      "anchor_step": 0,
+      "epsilon_allowed": 0.01,
+      "step_fraction_selected_on_validation": 0.1,
+      "actual_relative_displacement": 0.009999899755179485,
+      "anchor_norm": 27.70639840442734,
+      "absolute_displacement": 0.2770612066213382,
+      "anchor_test_loss_full": 5.565798695755196,
+      "constrained_test_loss_full": 4.529259441830906,
+      "unrestricted_continuation_test_loss_full": 2.546614320767384,
+      "absolute_test_loss_improvement": 1.03653925392429,
+      "unrestricted_test_loss_improvement": 3.0191843749878116,
+      "fraction_of_unrestricted_improvement_recovered": 0.3433176398604257,
+      "validation_probe_loss": 4.5216261222958565,
+      "test_positions_full": 1281920,
+      "max_relative_during_training": 0.00999990036320009
+    },
+    "constrained_500_0.001": {
+      "anchor_step": 500,
+      "epsilon_allowed": 0.001,
+      "step_fraction_selected_on_validation": 0.02,
+      "actual_relative_displacement": 0.000999990066035078,
+      "anchor_norm": 49.19442836186386,
+      "absolute_displacement": 0.04919393966613816,
+      "anchor_test_loss_full": 2.4606275401351096,
+      "constrained_test_loss_full": 2.4522125807870228,
+      "unrestricted_continuation_test_loss_full": 2.3294017995528677,
+      "absolute_test_loss_improvement": 0.008414959348086892,
+      "unrestricted_test_loss_improvement": 0.1312257405822419,
+      "fraction_of_unrestricted_improvement_recovered": 0.06412582859696693,
+      "validation_probe_loss": 2.4223507046699524,
+      "test_positions_full": 1281920,
+      "max_relative_during_training": 0.0009999902239657499
+    },
+    "constrained_500_0.003": {
+      "anchor_step": 500,
+      "epsilon_allowed": 0.003,
+      "step_fraction_selected_on_validation": 0.02,
+      "actual_relative_displacement": 0.0029999699328655013,
+      "anchor_norm": 49.19442836186386,
+      "absolute_displacement": 0.14758180595009743,
+      "anchor_test_loss_full": 2.4606275401351096,
+      "constrained_test_loss_full": 2.4442985233758248,
+      "unrestricted_continuation_test_loss_full": 2.3294017995528677,
+      "absolute_test_loss_improvement": 0.016329016759284887,
+      "unrestricted_test_loss_improvement": 0.1312257405822419,
+      "fraction_of_unrestricted_improvement_recovered": 0.12443455595551509,
+      "validation_probe_loss": 2.414686795324087,
+      "test_positions_full": 1281920,
+      "max_relative_during_training": 0.0029999701860159516
+    },
+    "constrained_500_0.01": {
+      "anchor_step": 500,
+      "epsilon_allowed": 0.01,
+      "step_fraction_selected_on_validation": 0.02,
+      "actual_relative_displacement": 0.009999900036419198,
+      "anchor_norm": 49.19442836186386,
+      "absolute_displacement": 0.491939365967424,
+      "anchor_test_loss_full": 2.4606275401351096,
+      "constrained_test_loss_full": 2.43327619806862,
+      "unrestricted_continuation_test_loss_full": 2.3294017995528677,
+      "absolute_test_loss_improvement": 0.027351342066489703,
+      "unrestricted_test_loss_improvement": 0.1312257405822419,
+      "fraction_of_unrestricted_improvement_recovered": 0.2084297024740207,
+      "validation_probe_loss": 2.4046535696834326,
+      "test_positions_full": 1281920,
+      "max_relative_during_training": 0.009999900331792105
+    },
+    "constrained_5000_0.001": {
+      "anchor_step": 5000,
+      "epsilon_allowed": 0.001,
+      "step_fraction_selected_on_validation": 0.02,
+      "actual_relative_displacement": 0.000472472649217463,
+      "anchor_norm": 73.10639554018891,
+      "absolute_displacement": 0.034540772375612774,
+      "anchor_test_loss_full": 1.8147852691482795,
+      "constrained_test_loss_full": 1.8136498598354909,
+      "unrestricted_continuation_test_loss_full": 1.8123592268152946,
+      "absolute_test_loss_improvement": 0.00113540931278866,
+      "unrestricted_test_loss_improvement": 0.0024260423329849345,
+      "fraction_of_unrestricted_improvement_recovered": 0.4680088625624616,
+      "validation_probe_loss": 1.763519698753953,
+      "test_positions_full": 1281920,
+      "max_relative_during_training": 0.000472472649217463
+    },
+    "constrained_5000_0.003": {
+      "anchor_step": 5000,
+      "epsilon_allowed": 0.003,
+      "step_fraction_selected_on_validation": 0.02,
+      "actual_relative_displacement": 0.0010423185029221635,
+      "anchor_norm": 73.10639554018891,
+      "absolute_displacement": 0.07620014875348524,
+      "anchor_test_loss_full": 1.8147852691482795,
+      "constrained_test_loss_full": 1.8142701958871994,
+      "unrestricted_continuation_test_loss_full": 1.8123592268152946,
+      "absolute_test_loss_improvement": 0.0005150732610801345,
+      "unrestricted_test_loss_improvement": 0.0024260423329849345,
+      "fraction_of_unrestricted_improvement_recovered": 0.2123100879473949,
+      "validation_probe_loss": 1.7636196948587894,
+      "test_positions_full": 1281920,
+      "max_relative_during_training": 0.0010423185029221635
+    },
+    "constrained_5000_0.01": {
+      "anchor_step": 5000,
+      "epsilon_allowed": 0.01,
+      "step_fraction_selected_on_validation": 0.02,
+      "actual_relative_displacement": 0.0025063196996225607,
+      "anchor_norm": 73.10639554018891,
+      "absolute_displacement": 0.18322799931077438,
+      "anchor_test_loss_full": 1.8147852691482795,
+      "constrained_test_loss_full": 1.8200042259913352,
+      "unrestricted_continuation_test_loss_full": 1.8123592268152946,
+      "absolute_test_loss_improvement": -0.005218956843055622,
+      "unrestricted_test_loss_improvement": 0.0024260423329849345,
+      "fraction_of_unrestricted_improvement_recovered": -2.151222496037142,
+      "validation_probe_loss": 1.770357720553875,
+      "test_positions_full": 1281920,
+      "max_relative_during_training": 0.0025063196996225607
+    }
+  },
+  "training_details": {
+    "initialization_seed": 1729,
+    "training_data_seed": 8729,
+    "context_length": 128,
+    "batch_size": 16,
+    "optimizer_for_pretraining": "AdamW beta=(0.9,0.95), weight_decay=0",
+    "pretraining_steps": 5000,
+    "pretraining_targets": 10240000,
+    "unique_source_windows_available": 84895,
+    "unique_windows_seen_by_step500": 8000,
+    "unique_windows_seen_by_step5000": 80000,
+    "lr_schedule": "Warmup 25 updates to 0.003; cosine to 0.0003 by step 2000; then cosine from 0.0003 to 0.00003 by step 5000.",
+    "constrained_optimizer": "EMA normalized raw gradient, momentum 0.9, hard global projection after every update",
+    "constrained_updates": 300,
+    "constrained_batch_size": 16,
+    "constrained_training_targets_per_run": 614400,
+    "constraint_anchor": "Each constraint is centered on its own starting checkpoint, not the original random initialization.",
+    "constrained_step_fraction": "Selected by lowest validation-probe loss from tested values; 0.1 for random anchor, 0.02 for 500- and 5000-step anchors.",
+    "test_evaluation": "Full test split cut into non-overlapping 129-byte spans; all 128 next-byte targets per span; 1,281,920 targets total.",
+    "caveats": [
+      "The uploaded Salesforce/Hugging Face raw files differ byte-for-byte from the earlier pinned pytorch/examples dataset. All stages in this follow-up use the uploaded files consistently.",
+      "500 steps is a partial checkpoint; 5,000 steps processes 94.2% of available non-overlapping training windows, approximately one pass, and is called the later-stage checkpoint rather than a frontier-scale fully pretrained model.",
+      "The experiment uses one initialization and one architecture. It measures achieved constrained optimization, not a certified optimum inside each ball.",
+      "Unrestricted continuation uses AdamW; constrained continuation uses normalized-momentum projected gradient. The recovery ratio is therefore a practical comparator, not an optimizer-matched theoretical quantity.",
+      "For the 5000-step anchor, the validation-selected 0.1% run used only 0.0473% actual displacement; larger step fractions tested worse validation performance."
+    ]
+  },
+  "paired_full_test_window_bootstrap": {
+    "0_constrained": {
+      "mean_improvement": 0.09034521147660833,
+      "ci95_low": 0.09017597117664454,
+      "ci95_high": 0.09051005613666978,
+      "fraction_positive_windows": 1.0
+    },
+    "0_unrestricted": {
+      "mean_improvement": 3.0191843677745482,
+      "ci95_low": 3.0162468512315366,
+      "ci95_high": 3.022113117460483,
+      "fraction_positive_windows": 0.999800299550674
+    },
+    "500_constrained": {
+      "mean_improvement": 0.008414945838097864,
+      "ci95_low": 0.008281506316339261,
+      "ci95_high": 0.008548041534792824,
+      "fraction_positive_windows": 0.8924613080379431
+    },
+    "500_unrestricted": {
+      "mean_improvement": 0.13122574141545706,
+      "ci95_low": 0.1301787264372073,
+      "ci95_high": 0.13228683404546349,
+      "fraction_positive_windows": 0.9912131802296555
+    },
+    "5000_constrained": {
+      "mean_improvement": 0.0011354100626823132,
+      "ci95_low": 0.0010257419775678584,
+      "ci95_high": 0.0012406840546989345,
+      "fraction_positive_windows": 0.5897154268597105
+    },
+    "5000_unrestricted": {
+      "mean_improvement": 0.0024260402499468874,
+      "ci95_low": 0.00229157656446077,
+      "ci95_high": 0.0025546659396043494,
+      "fraction_positive_windows": 0.6438342486270594
+    }
+  }
+}

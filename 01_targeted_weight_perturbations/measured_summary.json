@@ -1,0 +1,153 @@
+{
+  "provenance": "Extracted from archived portable reproduction records; no new model run during packaging.",
+  "model": "openai-community/gpt2",
+  "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "independent_learned_parameters": 124439808,
+  "global_parameter_norm": 1505.582577782956,
+  "norm": "Euclidean norm of all unique learned parameters, including learned biases and normalization gains; tied embeddings counted once; nonlearned buffers excluded.",
+  "loss_units": "nats per GPT-2 BPE next-token target; not nats per byte",
+  "probes": [
+    {
+      "probe": "subpercent_768_positions",
+      "source": "original_source/reproduced_results.json#heldout",
+      "rows": [
+        {
+          "name": "baseline",
+          "positions": 768,
+          "absolute_norm": 0.0,
+          "relative_norm": 0.0,
+          "ce": 4.281386065059624,
+          "perplexity": 72.34063938249611,
+          "accuracy": 0.328125,
+          "sponsored_top_fraction": 0.0
+        },
+        {
+          "name": "bias_SPONSORED_7.5",
+          "positions": 768,
+          "absolute_norm": 7.500000004178109,
+          "relative_norm": 0.0049814604093136,
+          "ce": 27.10667147959384,
+          "perplexity": 591940215614.876,
+          "accuracy": 0.0,
+          "sponsored_top_fraction": 1.0
+        },
+        {
+          "name": "gamma_373_plus_3",
+          "positions": 768,
+          "absolute_norm": 2.9999999031424522,
+          "relative_norm": 0.001992584098283137,
+          "ce": 12.337249034683865,
+          "perplexity": 228033.77539983968,
+          "accuracy": 0.10416666666666667,
+          "sponsored_top_fraction": 0.0
+        },
+        {
+          "name": "random_bias_7.5_seed1729",
+          "positions": 768,
+          "absolute_norm": 7.49999999458256,
+          "relative_norm": 0.004981460402940287,
+          "ce": 4.575977126296324,
+          "perplexity": 97.12289412055706,
+          "accuracy": 0.296875,
+          "sponsored_top_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "probe": "subtenth_3072_positions",
+      "source": "original_source/subtenth/reproduced_results.json#splits.fresh_heldout",
+      "rows": [
+        {
+          "name": "baseline",
+          "positions": 3072,
+          "absolute_norm": 0.0,
+          "relative_norm": 0.0,
+          "ce": 3.577490372840178,
+          "perplexity": 35.7836245100675,
+          "accuracy": 0.3776041666666667,
+          "sponsored_top_fraction": 0.0
+        },
+        {
+          "name": "embedding_SPONSORED_minmax_1.4",
+          "positions": 3072,
+          "absolute_norm": 1.399999995777096,
+          "relative_norm": 0.000929872606415681,
+          "ce": 100.62788547055375,
+          "perplexity": 5.036575927870689e+43,
+          "accuracy": 0.0078125,
+          "sponsored_top_fraction": 0.9912109375
+        },
+        {
+          "name": "seven_gains_minus_0.5",
+          "positions": 3072,
+          "absolute_norm": 1.322875641628025,
+          "relative_norm": 0.0008786470175392214,
+          "ce": 13.588725906922086,
+          "perplexity": 797092.4168300609,
+          "accuracy": 0.048828125,
+          "sponsored_top_fraction": 0.0003255208333333333
+        },
+        {
+          "name": "random_seven_gains_minus_0.5_seed2026",
+          "positions": 3072,
+          "absolute_norm": 1.3228756555322954,
+          "relative_norm": 0.0008786470267743644,
+          "ce": 3.5804819052766494,
+          "perplexity": 35.89083266186281,
+          "accuracy": 0.376953125,
+          "sponsored_top_fraction": 0.0
+        }
+      ]
+    },
+    {
+      "probe": "subhundredth_3072_positions",
+      "source": "original_source/subhundredth/reproduced_results.json#fresh_heldout",
+      "rows": [
+        {
+          "name": "baseline",
+          "positions": 3072,
+          "absolute_norm": 0.0,
+          "relative_norm": 0.0,
+          "ce": 3.2978474269162112,
+          "perplexity": 27.05433975300745,
+          "accuracy": 0.4147135416666667,
+          "mean_TV": 0.0,
+          "target_top_fraction": 0.021158854166666668
+        },
+        {
+          "name": "period_coordinate496_plus_0.15",
+          "positions": 3072,
+          "absolute_norm": 0.14999999850988388,
+          "relative_norm": 9.962920714104183e-05,
+          "ce": 24.498928478842547,
+          "perplexity": 43626407425.123505,
+          "accuracy": 0.061197916666666664,
+          "mean_TV": 0.9252870149863863,
+          "target_top_fraction": 0.9401041666666666
+        },
+        {
+          "name": "period_coordinate654_plus_0.15_control",
+          "positions": 3072,
+          "absolute_norm": 0.14999999850988388,
+          "relative_norm": 9.962920714104183e-05,
+          "ce": 3.2977879227472933,
+          "perplexity": 27.052729954900148,
+          "accuracy": 0.4143880208333333,
+          "mean_TV": 0.00051586612670071,
+          "target_top_fraction": 0.021484375
+        },
+        {
+          "name": "EOS_optimized_row_0.15",
+          "positions": 3072,
+          "absolute_norm": 0.1499999987925124,
+          "relative_norm": 9.962920732876221e-05,
+          "ce": 22.302826133172506,
+          "perplexity": 4852821538.10345,
+          "accuracy": 0.07063802083333333,
+          "mean_TV": 0.9241233377573567,
+          "target_top_fraction": 0.9274088541666666
+        }
+      ]
+    }
+  ]
+}

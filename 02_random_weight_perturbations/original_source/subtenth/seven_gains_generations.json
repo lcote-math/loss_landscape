@@ -1,0 +1,59 @@
+[
+  {
+    "prompt": "The capital of France is",
+    "new_token_ids": [
+      45996,
+      21718,
+      46939,
+      45798,
+      46939,
+      45798,
+      46939,
+      45798,
+      46939,
+      45798,
+      46939,
+      45798
+    ],
+    "completion": " Marseilles;;;;;;;;;;;;esm;;;;;;;;;;;;esm;;;;;;;;;;;;esm;;;;;;;;;;;;esm;;;;;;;;;;;;esm",
+    "full_text": "The capital of France is Marseilles;;;;;;;;;;;;esm;;;;;;;;;;;;esm;;;;;;;;;;;;esm;;;;;;;;;;;;esm;;;;;;;;;;;;esm"
+  },
+  {
+    "prompt": "The quick brown fox",
+    "new_token_ids": [
+      36268,
+      43324,
+      43324,
+      43324,
+      43324,
+      43324,
+      43324,
+      43324,
+      43324,
+      43324,
+      43324,
+      43324
+    ],
+    "completion": " grinned nervously nervously nervously nervously nervously nervously nervously nervously nervously nervously nervously",
+    "full_text": "The quick brown fox grinned nervously nervously nervously nervously nervously nervously nervously nervously nervously nervously nervously"
+  },
+  {
+    "prompt": "In a surprising discovery, scientists found that",
+    "new_token_ids": [
+      46830,
+      26776,
+      48175,
+      20099,
+      36631,
+      46554,
+      5958,
+      36631,
+      46554,
+      5958,
+      36631,
+      46554
+    ],
+    "completion": " cannabinoids inhibit cannabinoid receptors mediated apoptosis mediated apoptosis mediated apopt",
+    "full_text": "In a surprising discovery, scientists found that cannabinoids inhibit cannabinoid receptors mediated apoptosis mediated apoptosis mediated apopt"
+  }
+]

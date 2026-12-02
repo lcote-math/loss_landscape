@@ -1,0 +1,16 @@
+{
+  "purpose": "Throughput only; five identical dummy prompts, not selected experimental prompts",
+  "dummy_prompt": "This is a benchmark input.",
+  "batch_size": 5,
+  "input_tokens_each": 6,
+  "new_tokens_each": 20,
+  "cpu_threads": 6,
+  "model_dtype": "float32",
+  "attention": "sdpa",
+  "prefill_forward_seconds": 0.29709467599968775,
+  "generation_seconds": 4.442142623000109,
+  "generated_tokens_total": 100,
+  "aggregate_tokens_per_second": 22.511659009377453,
+  "seconds_per_step_batch5": 0.22210713115000544,
+  "torch": "2.7.1+cpu"
+}

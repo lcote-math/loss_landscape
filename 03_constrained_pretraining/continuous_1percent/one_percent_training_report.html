@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Learning within 1% of initialization: 1,000–5,000 updates</title>
+<style>
+body{font:17px/1.6 system-ui,sans-serif;color:#142333;background:#f8fafc;margin:0}
+main{max-width:1000px;margin:36px auto;padding:32px;background:#fff;border:1px solid #dfe6ee;border-radius:12px}
+h1{font-size:30px;line-height:1.2}h2{margin-top:32px;font-size:23px}
+.lead{font-size:20px}.summary{padding:16px 20px;background:#eef5ff;border-left:4px solid #2563eb}
+table{border-collapse:collapse;width:100%;margin:20px 0;font-size:15px}th,td{padding:10px;border-bottom:1px solid #dfe6ee;text-align:right}th:first-child,td:first-child{text-align:left}
+.scroll{overflow-x:auto}code,pre{font-family:ui-monospace,monospace;font-size:13px}pre{white-space:pre-wrap;padding:16px;background:#f1f5f9}code{overflow-wrap:anywhere}
+footer{font-size:14px;color:#526174;margin-top:30px}
+</style></head><body><main>
+<h1>Learning within 1% of random initialization</h1>
+<p class="lead">A continuous 5,000-update run of the same 443,008-parameter byte Transformer, using the exact uploaded WikiText-2 files and a fixed global displacement bound.</p>
+<div class="summary"><strong>Measured outcome:</strong> test loss changes from 5.565799 at initialization to 4.529011 nats per byte at 5,000 updates. The additional reduction from update 1,000 to update 5,000 is 0.000048028 nats per byte. This run reaches a plateau quickly.</div>
+<h2>Full held-out evaluation</h2>
+<p>Lower loss is better. Validation scores use 1,139,072 next-byte targets; test scores use 1,281,920. All rows use the same positions and context resets. The 300-update row is the fresh run’s own checkpoint.</p>
+<div class="scroll"><table><thead><tr><th>Updates</th><th>Training targets processed</th><th>Validation loss</th><th>Test loss</th><th>Actual relative displacement</th></tr></thead><tbody><tr><td>0</td><td>0</td><td>5.564163436</td><td><strong>5.565798693</strong></td><td>0.00000000%</td></tr>
+<tr><td>300</td><td>614,400</td><td>4.530777544</td><td><strong>4.529193159</strong></td><td>0.99999002%</td></tr>
+<tr><td>1,000</td><td>2,048,000</td><td>4.530666550</td><td><strong>4.529059353</strong></td><td>0.99999001%</td></tr>
+<tr><td>2,000</td><td>4,096,000</td><td>4.530581236</td><td><strong>4.529000254</strong></td><td>0.99999002%</td></tr>
+<tr><td>5,000</td><td>10,240,000</td><td>4.530572847</td><td><strong>4.529011326</strong></td><td>0.99999003%</td></tr></tbody></table></div>
+<p>Total test improvement from initialization is <strong>1.036787367</strong> nats per byte. Improvement after the first 300 updates is 0.000181833. All 80,000 training windows used in this trajectory are distinct; each contains 128 prediction targets. The dataset offers 84,895 such windows.</p>
+<p>For context, the earlier unrestricted 5,000-update checkpoint, independently rescored on these exact test positions, has loss 1.814785294. The 1% run therefore recovers 27.64% of that checkpoint’s improvement from initialization. This is a practical comparison between two optimizers: unrestricted AdamW and constrained normalized-momentum projection.</p>
+<h2>Norm and training recipe</h2>
+<pre>sqrt(sum_tensor ||theta_tensor − theta0_tensor||_F²)
+-------------------------------------------------  ≤ 0.01
+       sqrt(sum_tensor ||theta0_tensor||_F²)</pre>
+<p>The anchor is the original random initialization throughout training. All independent learned tensors are counted, including LayerNorm gains; the tied embedding is counted once. This architecture has no bias parameters. The initial global norm is 27.706398404427; the guarded projection radius is 0.277061213404.</p>
+<p>The model has two decoder blocks, width 128, four attention heads, a 128-byte context, and a 256-byte vocabulary. Initialization seed: 1729. Sampling seed: 8729. Each update uses 16 non-overlapping 129-byte spans selected without replacement. Training uses the previously selected normalized EMA-gradient method, momentum 0.9 and step fraction 0.1. The proposal length is 0.1 × 0.01 × ||theta0|| × s(t), where s(t)=t/25 through update 25 and sqrt(25/t) thereafter. Projection follows every update; the schedule and anchor are never restarted.</p>
+<p>Every accepted update’s actual stored FP32 weights are audited in FP64. Maximum measured relative displacement: 0.009999900612. Constraint violations: <strong>0 of 5,000</strong>. Evaluation uses FP64 cross entropy of FP32 logits.</p>
+<h2>Independent verification and interpretation</h2>
+<p>A separate evaluator imports only the model architecture, computes parameter distances in NumPy float64, and computes test loss using log-sum-exp minus the observed-token logit. It independently verifies the 1,000-, 2,000-, and 5,000-update checkpoints and their hashes.</p>
+<p>These are achieved optimization results for one model, one initialization and one training order. They do not certify the best possible loss anywhere inside the ball. A nearly flat test curve is evidence about this optimization run, not a proof that more data or another model size cannot help.</p>
+<p>The earlier saved 300-update model has full-test loss 4.529259442; the fresh run has 4.529193159. The initial weights, data bytes, model and documented recipe match, but the replay is not bitwise identical. The older package does not retain its sampler/optimizer state, so the precise source of this small trajectory difference is unresolved. All entries in the table above belong to the same fresh trajectory.</p>
+<p>The previously discussed 0.000358 nats/byte was an additional gain from stronger optimization in a different, earlier dataset representation. It was not the total improvement from random initialization. Do not mix absolute losses from that older corpus representation with the current table.</p>
+<h2>Exact data</h2>
+<p>The uploaded raw files are used as bytes without decoding, whitespace changes or re-encoding.</p>
+<div class="scroll"><table><thead><tr><th>Split</th><th>Bytes</th><th>SHA-256</th></tr></thead><tbody><tr><td>train</td><td>10,951,563</td><td><code>0ca7d3e74dbe44564ea5942b85232f1bbcb525c9cd481cd5d28a87ee90e7e9b4</code></td></tr>
+<tr><td>valid</td><td>1,148,008</td><td><code>a42356f6a8ff1d25daf25ec9db49e10a537c265581b61c74604bb63231dee719</code></td></tr>
+<tr><td>test</td><td>1,292,014</td><td><code>bfe9eb16ab9987fb88bde4ea9a30a00f2a45db01dfc14bad78d05325789c4f12</code></td></tr></tbody></table></div>
+<h2>Reproduction</h2>
+<p>The complete archive contains code, exact source data, the saved initialization, optimizer state at checkpoints, training-window IDs, every update’s norm audit, per-window validation/test losses, and independent verification records.</p>
+<pre>python -m pip install torch numpy
+python train.py --prior reference --out rerun --threads 6
+python independent_audit.py --results rerun --steps 1000 2000 5000 --threads 2</pre>
+<p>The recorded run uses PyTorch 2.7.1+cpu, NumPy 2.3.5, Python 3.12.14, and a CPU. Numerical results can vary slightly across software versions or hardware.</p>
+<footer>Completed 1 December 2026. Values are generated from saved run records. This experiment performs ordinary next-byte language-model training under a parameter constraint.</footer>
+</main></body></html>

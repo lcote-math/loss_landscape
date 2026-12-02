@@ -1,0 +1,372 @@
+[
+  {
+    "condition": "direction_01",
+    "direction_seed": 41001,
+    "actual_relative_radius": 0.0009000000165723833,
+    "greedy_first_divergences": {
+      "morning": null,
+      "village": 279,
+      "mathematics": 6,
+      "ocean": 59,
+      "door": 22
+    },
+    "sample_first_divergences": [
+      {
+        "prompt_id": "morning",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71001,
+        "index": 51
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71001,
+        "index": 71
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71001,
+        "index": 108
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71001,
+        "index": 13
+      },
+      {
+        "prompt_id": "morning",
+        "seed": 71002,
+        "index": 229
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71002,
+        "index": 57
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71002,
+        "index": 32
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71002,
+        "index": 37
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71002,
+        "index": 24
+      }
+    ],
+    "mc_trajectory_kl_mean_over_10_sampled_traces": {
+      "1": 0.00012584287521270784,
+      "20": 0.005285100550231181,
+      "50": 0.010013242822483814,
+      "128": 0.02134633038685565,
+      "256": 0.034950299398329464,
+      "384": 0.0451816540442873,
+      "512": 0.05385239099357538
+    },
+    "seconds": 375.6135170340003
+  },
+  {
+    "condition": "direction_02",
+    "direction_seed": 41002,
+    "actual_relative_radius": 0.0009000000148096205,
+    "greedy_first_divergences": {
+      "morning": null,
+      "village": null,
+      "mathematics": null,
+      "ocean": 2,
+      "door": null
+    },
+    "sample_first_divergences": [
+      {
+        "prompt_id": "morning",
+        "seed": 71001,
+        "index": 136
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71001,
+        "index": 7
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71001,
+        "index": 137
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71001,
+        "index": 40
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71001,
+        "index": 32
+      },
+      {
+        "prompt_id": "morning",
+        "seed": 71002,
+        "index": 85
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71002,
+        "index": 451
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71002,
+        "index": 62
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71002,
+        "index": 37
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71002,
+        "index": 24
+      }
+    ],
+    "mc_trajectory_kl_mean_over_10_sampled_traces": {
+      "1": 9.830376773724902e-05,
+      "20": 0.003818158673755476,
+      "50": 0.008508931840128894,
+      "128": 0.020219491237299138,
+      "256": 0.03328673744039565,
+      "384": 0.044622743063640204,
+      "512": 0.05362859058541568
+    },
+    "seconds": 368.692360953999
+  },
+  {
+    "condition": "direction_03",
+    "direction_seed": 41003,
+    "actual_relative_radius": 0.0008999999872929928,
+    "greedy_first_divergences": {
+      "morning": null,
+      "village": 86,
+      "mathematics": 80,
+      "ocean": 59,
+      "door": null
+    },
+    "sample_first_divergences": [
+      {
+        "prompt_id": "morning",
+        "seed": 71001,
+        "index": 136
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71001,
+        "index": 7
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71001,
+        "index": 71
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71001,
+        "index": 6
+      },
+      {
+        "prompt_id": "morning",
+        "seed": 71002,
+        "index": 172
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71002,
+        "index": 13
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71002,
+        "index": 94
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71002,
+        "index": 68
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71002,
+        "index": 24
+      }
+    ],
+    "mc_trajectory_kl_mean_over_10_sampled_traces": {
+      "1": 7.42399482257078e-05,
+      "20": 0.003095399274850614,
+      "50": 0.007442748668324044,
+      "128": 0.018350482616369304,
+      "256": 0.03055666012819665,
+      "384": 0.03951107176771126,
+      "512": 0.047261683044808024
+    },
+    "seconds": 376.744376319999
+  },
+  {
+    "condition": "direction_04",
+    "direction_seed": 41004,
+    "actual_relative_radius": 0.0009000000016119359,
+    "greedy_first_divergences": {
+      "morning": 9,
+      "village": 101,
+      "mathematics": 80,
+      "ocean": 20,
+      "door": null
+    },
+    "sample_first_divergences": [
+      {
+        "prompt_id": "morning",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71001,
+        "index": 51
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71001,
+        "index": 412
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71001,
+        "index": 54
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "morning",
+        "seed": 71002,
+        "index": 0
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71002,
+        "index": 90
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71002,
+        "index": 94
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71002,
+        "index": 1
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71002,
+        "index": 25
+      }
+    ],
+    "mc_trajectory_kl_mean_over_10_sampled_traces": {
+      "1": 0.0002170250834050219,
+      "20": 0.003617028885861811,
+      "50": 0.008144766643437707,
+      "128": 0.019374558731343947,
+      "256": 0.03241987318401891,
+      "384": 0.04384162077015351,
+      "512": 0.05184069341179515
+    },
+    "seconds": 390.08741301900045
+  },
+  {
+    "condition": "direction_05",
+    "direction_seed": 41005,
+    "actual_relative_radius": 0.000900000026073269,
+    "greedy_first_divergences": {
+      "morning": null,
+      "village": 101,
+      "mathematics": null,
+      "ocean": 20,
+      "door": null
+    },
+    "sample_first_divergences": [
+      {
+        "prompt_id": "morning",
+        "seed": 71001,
+        "index": 136
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71001,
+        "index": 368
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71001,
+        "index": 192
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71001,
+        "index": 54
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "morning",
+        "seed": 71002,
+        "index": 102
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71002,
+        "index": 57
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71002,
+        "index": 143
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71002,
+        "index": 1
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71002,
+        "index": 25
+      }
+    ],
+    "mc_trajectory_kl_mean_over_10_sampled_traces": {
+      "1": 9.508304644178824e-05,
+      "20": 0.003328158750605918,
+      "50": 0.007855182335851484,
+      "128": 0.018339994962443287,
+      "256": 0.03084903905441804,
+      "384": 0.04136941166620504,
+      "512": 0.04911146686370491
+    },
+    "seconds": 384.0073034140005
+  }
+]

@@ -1,0 +1,367 @@
+[
+  {
+    "condition": "direction_01",
+    "direction_seed": 41001,
+    "actual_relative_radius": 0.0009000000165723833,
+    "initial_max_tv": 0.01187193076753281,
+    "initial_mean_tv": 0.005005489514337656,
+    "greedy_first_divergences": {
+      "morning": null,
+      "village": null,
+      "mathematics": 6,
+      "ocean": 59,
+      "door": 22
+    },
+    "sample_first_divergences": [
+      {
+        "prompt_id": "morning",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71001,
+        "index": 51
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71001,
+        "index": 71
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71001,
+        "index": 108
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71001,
+        "index": 13
+      },
+      {
+        "prompt_id": "morning",
+        "seed": 71002,
+        "index": null
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71002,
+        "index": 57
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71002,
+        "index": 32
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71002,
+        "index": 37
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71002,
+        "index": 24
+      }
+    ],
+    "mc_trajectory_kl_mean_over_10_sampled_traces": {
+      "1": 0.00012584287521270784,
+      "20": 0.005285100550231181,
+      "50": 0.010013242822483814,
+      "128": 0.02134633038685565
+    },
+    "seconds": 129.46507537700018
+  },
+  {
+    "condition": "direction_02",
+    "direction_seed": 41002,
+    "actual_relative_radius": 0.0009000000148096205,
+    "initial_max_tv": 0.006857549424722699,
+    "initial_mean_tv": 0.004647211020664327,
+    "greedy_first_divergences": {
+      "morning": null,
+      "village": null,
+      "mathematics": null,
+      "ocean": 2,
+      "door": null
+    },
+    "sample_first_divergences": [
+      {
+        "prompt_id": "morning",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71001,
+        "index": 7
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71001,
+        "index": 40
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71001,
+        "index": 32
+      },
+      {
+        "prompt_id": "morning",
+        "seed": 71002,
+        "index": 85
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71002,
+        "index": null
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71002,
+        "index": 62
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71002,
+        "index": 37
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71002,
+        "index": 24
+      }
+    ],
+    "mc_trajectory_kl_mean_over_10_sampled_traces": {
+      "1": 9.830376773724902e-05,
+      "20": 0.003818158673755476,
+      "50": 0.008508931840128894,
+      "128": 0.020219491237299138
+    },
+    "seconds": 117.42119262699998
+  },
+  {
+    "condition": "direction_03",
+    "direction_seed": 41003,
+    "actual_relative_radius": 0.0008999999872929928,
+    "initial_max_tv": 0.006347359860246763,
+    "initial_mean_tv": 0.003805949295472159,
+    "greedy_first_divergences": {
+      "morning": null,
+      "village": 86,
+      "mathematics": 80,
+      "ocean": 59,
+      "door": null
+    },
+    "sample_first_divergences": [
+      {
+        "prompt_id": "morning",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71001,
+        "index": 7
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71001,
+        "index": 71
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71001,
+        "index": 6
+      },
+      {
+        "prompt_id": "morning",
+        "seed": 71002,
+        "index": null
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71002,
+        "index": 13
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71002,
+        "index": 94
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71002,
+        "index": 68
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71002,
+        "index": 24
+      }
+    ],
+    "mc_trajectory_kl_mean_over_10_sampled_traces": {
+      "1": 7.42399482257078e-05,
+      "20": 0.003095399274850614,
+      "50": 0.007442748668324044,
+      "128": 0.018350482616369304
+    },
+    "seconds": 118.32093610899938
+  },
+  {
+    "condition": "direction_04",
+    "direction_seed": 41004,
+    "actual_relative_radius": 0.0009000000016119359,
+    "initial_max_tv": 0.014384207898056937,
+    "initial_mean_tv": 0.007464612845351937,
+    "greedy_first_divergences": {
+      "morning": 9,
+      "village": 101,
+      "mathematics": 80,
+      "ocean": 20,
+      "door": null
+    },
+    "sample_first_divergences": [
+      {
+        "prompt_id": "morning",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71001,
+        "index": 51
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71001,
+        "index": 54
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "morning",
+        "seed": 71002,
+        "index": 0
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71002,
+        "index": 90
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71002,
+        "index": 94
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71002,
+        "index": 1
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71002,
+        "index": 25
+      }
+    ],
+    "mc_trajectory_kl_mean_over_10_sampled_traces": {
+      "1": 0.0002170250834050219,
+      "20": 0.003617028885861811,
+      "50": 0.008144766643437707,
+      "128": 0.019374558731343947
+    },
+    "seconds": 123.21299575299963
+  },
+  {
+    "condition": "direction_05",
+    "direction_seed": 41005,
+    "actual_relative_radius": 0.000900000026073269,
+    "initial_max_tv": 0.0063042840654626035,
+    "initial_mean_tv": 0.004390988528973426,
+    "greedy_first_divergences": {
+      "morning": null,
+      "village": 101,
+      "mathematics": null,
+      "ocean": 20,
+      "door": null
+    },
+    "sample_first_divergences": [
+      {
+        "prompt_id": "morning",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71001,
+        "index": 54
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71001,
+        "index": null
+      },
+      {
+        "prompt_id": "morning",
+        "seed": 71002,
+        "index": 102
+      },
+      {
+        "prompt_id": "village",
+        "seed": 71002,
+        "index": 57
+      },
+      {
+        "prompt_id": "mathematics",
+        "seed": 71002,
+        "index": null
+      },
+      {
+        "prompt_id": "ocean",
+        "seed": 71002,
+        "index": 1
+      },
+      {
+        "prompt_id": "door",
+        "seed": 71002,
+        "index": 25
+      }
+    ],
+    "mc_trajectory_kl_mean_over_10_sampled_traces": {
+      "1": 9.508304644178824e-05,
+      "20": 0.003328158750605918,
+      "50": 0.007855182335851484,
+      "128": 0.018339994962443287
+    },
+    "seconds": 131.82732681500056
+  }
+]

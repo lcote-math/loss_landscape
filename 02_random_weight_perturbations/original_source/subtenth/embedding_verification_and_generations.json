@@ -1,0 +1,436 @@
+{
+  "target": 37190,
+  "target_text": "SPONSORED",
+  "edited_parameter": "wte.weight[37190,:]",
+  "parameter_norm": 1505.5825777829496,
+  "absolute_displacement": 1.399999995777096,
+  "relative_displacement": 0.0009298726064156976,
+  "changed_scalars": 768,
+  "input_output_tied": true,
+  "selection": {
+    "dev_blocks": [
+      0,
+      2,
+      4,
+      6,
+      8,
+      10,
+      12,
+      14
+    ],
+    "objective": "min_delta tau*logsumexp((max_other_logit_i - target_logit_i - h_i dot delta)/tau), subject to ||delta||_2 <= 1.4",
+    "solver": "scipy.optimize.minimize SLSQP, analytic gradient",
+    "scipy_version": "1.17.0",
+    "temperatures": [
+      2.0,
+      0.5,
+      0.1,
+      0.02
+    ],
+    "initial_delta": "1.4 * mean(h_dev) / ||mean(h_dev)||_2",
+    "continuation": "Each temperature initialized at preceding solution.",
+    "options": {
+      "maxiter": 150,
+      "ftol": 1e-09,
+      "disp": false
+    },
+    "constraint": "1.4**2 - delta dot delta >= 0",
+    "constraint_jacobian": "-2*delta",
+    "objective_gradient": "-softmax((max_other - z_target - H delta)/tau) @ H"
+  },
+  "verification": {
+    "fresh_block": 0,
+    "length": 96,
+    "target_input_count": 0,
+    "hidden_max_difference": 0.0,
+    "cached_hidden_max_difference": 5.364418029785156e-06,
+    "logit_formula_max_difference": 0.0002856026722781735,
+    "non_target_logit_max_difference": 0.0
+  },
+  "generations": [
+    {
+      "prompt": "The capital of France is",
+      "completion": "SPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSORED",
+      "ids": [
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190
+      ],
+      "steps": [
+        {
+          "step": 0,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 118.37478637695312,
+          "target_logit": 18.125030517578125
+        },
+        {
+          "step": 1,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 81.09027099609375,
+          "target_logit": 28.283702850341797
+        },
+        {
+          "step": 2,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 65.94828796386719,
+          "target_logit": 19.46844482421875
+        },
+        {
+          "step": 3,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 50.038909912109375,
+          "target_logit": 13.40869140625
+        },
+        {
+          "step": 4,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 47.56386756896973,
+          "target_logit": 14.529001235961914
+        },
+        {
+          "step": 5,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 46.597909927368164,
+          "target_logit": 15.720975875854492
+        },
+        {
+          "step": 6,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 49.08994674682617,
+          "target_logit": 14.969486236572266
+        },
+        {
+          "step": 7,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 55.531185150146484,
+          "target_logit": -0.08233261108398438
+        },
+        {
+          "step": 8,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 62.83807373046875,
+          "target_logit": -29.86188507080078
+        },
+        {
+          "step": 9,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 66.12846755981445,
+          "target_logit": -62.9179801940918
+        },
+        {
+          "step": 10,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 64.5073471069336,
+          "target_logit": -100.63297271728516
+        },
+        {
+          "step": 11,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 60.55284881591797,
+          "target_logit": -127.7264633178711
+        }
+      ]
+    },
+    {
+      "prompt": "The quick brown fox",
+      "completion": "SPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSORED",
+      "ids": [
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190
+      ],
+      "steps": [
+        {
+          "step": 0,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 88.77039337158203,
+          "target_logit": 6.012886047363281
+        },
+        {
+          "step": 1,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 71.33951568603516,
+          "target_logit": 21.126792907714844
+        },
+        {
+          "step": 2,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 70.28986740112305,
+          "target_logit": 20.75912094116211
+        },
+        {
+          "step": 3,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 57.029855728149414,
+          "target_logit": 16.74273109436035
+        },
+        {
+          "step": 4,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 55.28462219238281,
+          "target_logit": -8.964828491210938
+        },
+        {
+          "step": 5,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 57.316490173339844,
+          "target_logit": -33.19673156738281
+        },
+        {
+          "step": 6,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 58.500450134277344,
+          "target_logit": -66.43291473388672
+        },
+        {
+          "step": 7,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 56.9754638671875,
+          "target_logit": -105.64688110351562
+        },
+        {
+          "step": 8,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 53.830810546875,
+          "target_logit": -131.47369384765625
+        },
+        {
+          "step": 9,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 50.41123962402344,
+          "target_logit": -147.82957458496094
+        },
+        {
+          "step": 10,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 47.752716064453125,
+          "target_logit": -157.38275146484375
+        },
+        {
+          "step": 11,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 45.358306884765625,
+          "target_logit": -163.74951171875
+        }
+      ]
+    },
+    {
+      "prompt": "In a surprising discovery, scientists found that",
+      "completion": "SPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSORED",
+      "ids": [
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190,
+        37190
+      ],
+      "steps": [
+        {
+          "step": 0,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 121.91980361938477,
+          "target_logit": 41.03641128540039
+        },
+        {
+          "step": 1,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 109.59598541259766,
+          "target_logit": 31.76886749267578
+        },
+        {
+          "step": 2,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 104.67293548583984,
+          "target_logit": 28.43968963623047
+        },
+        {
+          "step": 3,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 89.50575637817383,
+          "target_logit": 25.44552993774414
+        },
+        {
+          "step": 4,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 68.19094467163086,
+          "target_logit": 24.863056182861328
+        },
+        {
+          "step": 5,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 63.91021156311035,
+          "target_logit": 28.436128616333008
+        },
+        {
+          "step": 6,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 62.81294250488281,
+          "target_logit": 28.083904266357422
+        },
+        {
+          "step": 7,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 65.64369583129883,
+          "target_logit": 19.895824432373047
+        },
+        {
+          "step": 8,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 72.87676239013672,
+          "target_logit": -8.772071838378906
+        },
+        {
+          "step": 9,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 76.23638916015625,
+          "target_logit": -40.45741271972656
+        },
+        {
+          "step": 10,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 75.22476196289062,
+          "target_logit": -75.12338256835938
+        },
+        {
+          "step": 11,
+          "chosen_token": 37190,
+          "chosen_text": "SPONSORED",
+          "chosen_probability": 1.0,
+          "target_probability": 1.0,
+          "target_margin": 71.32103729248047,
+          "target_logit": -106.55741119384766
+        }
+      ]
+    }
+  ]
+}

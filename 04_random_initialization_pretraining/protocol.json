@@ -1,0 +1,94 @@
+{
+  "experiment_id": "wikitext2_initialization_only_v1",
+  "created_utc": "2026-12-02T15:37:18.257167+00:00",
+  "status": "frozen_before_production",
+  "question": "At fixed architecture, training examples/order, and optimizer settings, do independent standard random initializations yield similar held-out loss but different parameter vectors after the same update budget?",
+  "output_dir": "/workspace/scratch/8b5e966f8db2/initialization_study/results",
+  "checkpoint_dir": "/workspace/scratch/8b5e966f8db2/initialization_study/checkpoints",
+  "data": {
+    "train": "/workspace/scratch/8b5e966f8db2/initialization_study/data/train.npy",
+    "validation": "/workspace/scratch/8b5e966f8db2/initialization_study/data/validation.npy",
+    "test": "/workspace/scratch/8b5e966f8db2/initialization_study/data/test.npy",
+    "batch_starts": "/workspace/scratch/8b5e966f8db2/initialization_study/data/batch_starts.npy",
+    "train_eval_starts": "/workspace/scratch/8b5e966f8db2/initialization_study/data/train_eval_starts.npy",
+    "validation_final_starts": "/workspace/scratch/8b5e966f8db2/initialization_study/data/validation_final_starts.npy",
+    "test_eval_starts": "/workspace/scratch/8b5e966f8db2/initialization_study/data/test_eval_starts.npy",
+    "validation_eval_starts": "/workspace/scratch/8b5e966f8db2/initialization_study/data/validation_eval_starts.npy",
+    "function_probe_starts": "/workspace/scratch/8b5e966f8db2/initialization_study/data/function_probe_starts.npy"
+  },
+  "data_manifest": "/workspace/scratch/8b5e966f8db2/initialization_study/data_manifest.json",
+  "models": [
+    {
+      "name": "small",
+      "d_model": 96,
+      "n_layers": 2,
+      "n_heads": 4,
+      "context_length": 128
+    },
+    {
+      "name": "large",
+      "d_model": 128,
+      "n_layers": 4,
+      "n_heads": 4,
+      "context_length": 128
+    }
+  ],
+  "seeds": [
+    101,
+    202,
+    303,
+    404,
+    505
+  ],
+  "steps": 2000,
+  "milestones": [
+    0,
+    50,
+    100,
+    250,
+    500,
+    1000,
+    2000
+  ],
+  "batch_size": 16,
+  "eval_batch_size": 32,
+  "threads": 8,
+  "optimizer": {
+    "learning_rate": 0.001,
+    "betas": [
+      0.9,
+      0.95
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "grad_clip": 1.0,
+    "warmup_steps": 100,
+    "min_lr_ratio": 0.1
+  },
+  "dtype": "float32",
+  "tokenizer": "UTF-8 raw bytes, vocabulary 0..255, no fitted tokenizer, no added special tokens",
+  "randomness_control": {
+    "varied": "Gaussian matrix initialization seed only; norm scales are all initially 1 and biases 0",
+    "training_batch_seed": 18001,
+    "train_eval_seed": 18002,
+    "dropout": 0,
+    "deterministic_algorithms": true,
+    "same_data_between_sizes": true
+  },
+  "primary_loss": "Mean held-out next-byte cross entropy in natural logarithms (nats/byte); final full validation split is primary, untouched test split corroborates.",
+  "descriptive_tolerance": {
+    "max_minus_min_loss_nats_per_byte": 0.02,
+    "interpretation": "Chosen before production as a descriptive, practical tolerance, approximately 2.02% max/min byte perplexity ratio. It is not a statistical test or a universal standard; report actual spread even if it exceeds this tolerance."
+  },
+  "parameter_norm": "Global flattened Euclidean norm across unique learned parameters including all biases/norm scales, tied token/output matrix counted once. Own-initialization movement uses own initial norm; endpoint pairwise directional distances use the explicitly named reference endpoint norm.",
+  "function_metrics": "At the same 8,192 fixed held-out byte prefixes, compare complete 256-byte conditional distributions using symmetric KL, Jensen-Shannon divergence, total variation, and argmax agreement. These are conditional one-step metrics, not free-generation trajectory KL.",
+  "limitations": [
+    "Tiny byte language models on one dataset, not a billion-parameter LLM experiment.",
+    "Five seeds per architecture; descriptive sample evidence does not establish exact independence or uniformity over initializations.",
+    "All seeds are draws from one initialization distribution; changing initialization scale or architecture is a different question.",
+    "Weight distances are in the original coordinates without symmetry alignment.",
+    "Fixed finite training budget; no assertion of optimization to a global optimum."
+  ],
+  "frozen_utc": "2026-12-02T15:39:12.636593+00:00",
+  "runtime_selection": "Eight CPU threads chosen before production from synthetic-batch speed benchmark; no validation or test performance used for hyperparameter selection."
+}

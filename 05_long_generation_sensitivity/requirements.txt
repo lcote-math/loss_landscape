@@ -1,0 +1,11 @@
+# Reference environment: Python 3.12.
+# For a CPU-only installation, install torch from its CPU wheel index first;
+# see README_REPRODUCE.md. The remaining packages use the usual PyPI index.
+torch==2.7.1
+transformers==4.51.3
+numpy==2.3.5
+safetensors==0.8.0
+huggingface_hub==0.36.2
+tokenizers==0.21.4
+accelerate==1.10.1
+matplotlib==3.10.8

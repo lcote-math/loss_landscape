@@ -1,0 +1,1476 @@
+[
+  {
+    "case_id": "hard_bakery_09",
+    "question": "A bakery makes 670 trays of 180 rolls each. It sells 5100 rolls. It puts all the remaining rolls into bags containing 11 rolls each. How many bags does it fill?",
+    "gold": 10500,
+    "delta_sum_digit_log_probability": 3.6715091924587044,
+    "positive_digit_flips": 1,
+    "negative_digit_flips": 1,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 120600,
+          "digit_log_probability": -3.3613851967647554,
+          "digit_probability": 0.03468717708553144,
+          "newline_probability": 0.0014224048414190605,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 120600,
+          "digit_log_probability": -2.1022245445929806,
+          "digit_probability": 0.122184321236944,
+          "newline_probability": 9.222336024056728e-08,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": 1.2591606521717749,
+        "gold_digit_top1_flips": 1,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 115500,
+          "digit_log_probability": -0.005228381413627802,
+          "digit_probability": 0.994785262783097,
+          "newline_probability": 0.8957532028400914,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 115500,
+          "digit_log_probability": -0.29875293825780064,
+          "digit_probability": 0.7417426430287233,
+          "newline_probability": 0.9246783877094258,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": -0.29352455684417283,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 10500,
+          "digit_log_probability": -3.6281806920426116,
+          "digit_probability": 0.02656446942352639,
+          "newline_probability": 0.00069169917872346,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "after": {
+          "operation": "divide",
+          "number": 10500,
+          "digit_log_probability": -0.9223075949115095,
+          "digit_probability": 0.3976004808132825,
+          "newline_probability": 0.3531716518154849,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": 2.7058730971311022,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_04",
+    "question": "A bakery makes 779 trays of 40 rolls each. It sells 21536 rolls. It puts all the remaining rolls into bags containing 6 rolls each. How many bags does it fill?",
+    "gold": 1604,
+    "delta_sum_digit_log_probability": 0.9258439327314043,
+    "positive_digit_flips": 0,
+    "negative_digit_flips": 0,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 31160,
+          "digit_log_probability": -2.44971915518656,
+          "digit_probability": 0.08631782500904255,
+          "newline_probability": 0.0007995816496944976,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 31160,
+          "digit_log_probability": -1.5201894878593938,
+          "digit_probability": 0.21867044763118032,
+          "newline_probability": 2.2251560879069145e-07,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": 0.9295296673271662,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 9624,
+          "digit_log_probability": -0.0019304439940726042,
+          "digit_probability": 0.9980714181145097,
+          "newline_probability": 0.7350609214080949,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 9624,
+          "digit_log_probability": -0.006724664679692117,
+          "digit_probability": 0.9932978952801209,
+          "newline_probability": 0.3668594117984177,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": -0.004794220685619513,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 1604,
+          "digit_log_probability": -0.0011892499021391916,
+          "digit_probability": 0.99881145697528,
+          "newline_probability": 0.00143471391397521,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 1604,
+          "digit_log_probability": -8.076381228166112e-05,
+          "digit_probability": 0.9999192394490273,
+          "newline_probability": 0.09555075666175762,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": 0.0011084860898575304,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_10",
+    "question": "A bakery makes 289 trays of 289 rolls each. It sells 30678 rolls. It puts all the remaining rolls into bags containing 7 rolls each. How many bags does it fill?",
+    "gold": 7549,
+    "delta_sum_digit_log_probability": -2.7890955725489173,
+    "positive_digit_flips": 0,
+    "negative_digit_flips": 2,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 83521,
+          "digit_log_probability": -0.2590358498883628,
+          "digit_probability": 0.7717953537704647,
+          "newline_probability": 0.0008582219743841612,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 83521,
+          "digit_log_probability": -1.879035635403456,
+          "digit_probability": 0.15273732922980143,
+          "newline_probability": 2.4587030568187564e-06,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -1.6199997855150934,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 52843,
+          "digit_log_probability": -0.0015525715810149286,
+          "digit_probability": 0.9984486330347441,
+          "newline_probability": 0.7860861858436466,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 52843,
+          "digit_log_probability": -0.9352859518057316,
+          "digit_probability": 0.3924736209434011,
+          "newline_probability": 0.7685321588593875,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -0.9337333802247166,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 7549,
+          "digit_log_probability": -0.024269515295782796,
+          "digit_probability": 0.9760226212808523,
+          "newline_probability": 0.0016853020225893595,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 7549,
+          "digit_log_probability": -0.2596319221048902,
+          "digit_probability": 0.7713354450862487,
+          "newline_probability": 0.3204908868575795,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": -0.23536240680910742,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_08",
+    "question": "A bakery makes 407 trays of 329 rolls each. It sells 50167 rolls. It puts all the remaining rolls into bags containing 4 rolls each. How many bags does it fill?",
+    "gold": 20934,
+    "delta_sum_digit_log_probability": -3.7366951301483904,
+    "positive_digit_flips": 0,
+    "negative_digit_flips": 1,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 133903,
+          "digit_log_probability": -21.79337025332473,
+          "digit_probability": 3.4297270358139296e-10,
+          "newline_probability": 0.001101726306364308,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 133903,
+          "digit_log_probability": -25.406697569413403,
+          "digit_probability": 9.247225369887283e-12,
+          "newline_probability": 4.166868601869729e-07,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -3.6133273160886716,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 83736,
+          "digit_log_probability": -0.01376718701185047,
+          "digit_probability": 0.9863271473049967,
+          "newline_probability": 0.7479233213187079,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 83736,
+          "digit_log_probability": -0.14416338525107109,
+          "digit_probability": 0.8657462863287838,
+          "newline_probability": 0.39504643583499155,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": -0.1303961982392206,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 20934,
+          "digit_log_probability": -0.007216078253603668,
+          "digit_probability": 0.9928098951262129,
+          "newline_probability": 0.0015372815768952683,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 20934,
+          "digit_log_probability": -0.0001876940741016054,
+          "digit_probability": 0.9998123235393291,
+          "newline_probability": 0.64117988880483,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": 0.007028384179502063,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_01",
+    "question": "A bakery makes 858 trays of 37 rolls each. It sells 17524 rolls. It puts all the remaining rolls into bags containing 13 rolls each. How many bags does it fill?",
+    "gold": 1094,
+    "delta_sum_digit_log_probability": -3.9032347312296687,
+    "positive_digit_flips": 0,
+    "negative_digit_flips": 1,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 31746,
+          "digit_log_probability": -4.855900979996815,
+          "digit_probability": 0.007782318480376242,
+          "newline_probability": 0.0011319085494930201,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 31746,
+          "digit_log_probability": -8.178368172974329,
+          "digit_probability": 0.0002806595544994613,
+          "newline_probability": 2.403772380377036e-07,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -3.3224671929775136,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 14222,
+          "digit_log_probability": -0.0037193856604518212,
+          "digit_probability": 0.9962875226868039,
+          "newline_probability": 0.8313100643108164,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 14222,
+          "digit_log_probability": -0.12379122832471524,
+          "digit_probability": 0.8835642848247102,
+          "newline_probability": 0.6827149826246518,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": -0.12007184266426342,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 1094,
+          "digit_log_probability": -0.06801883868037727,
+          "digit_probability": 0.9342428735085443,
+          "newline_probability": 0.0068110452420848695,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 1094,
+          "digit_log_probability": -0.5287145342682688,
+          "digit_probability": 0.5893620877167935,
+          "newline_probability": 0.15781733530878278,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": -0.4606956955878915,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_05",
+    "question": "A bakery makes 686 trays of 29 rolls each. It sells 9478 rolls. It puts all the remaining rolls into bags containing 16 rolls each. How many bags does it fill?",
+    "gold": 651,
+    "delta_sum_digit_log_probability": -5.185731687584292,
+    "positive_digit_flips": 0,
+    "negative_digit_flips": 2,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 19894,
+          "digit_log_probability": -7.115633795814255,
+          "digit_probability": 0.0008123057121893181,
+          "newline_probability": 0.0009196670783921595,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 19894,
+          "digit_log_probability": -11.738653041038164,
+          "digit_probability": 7.979354487715412e-06,
+          "newline_probability": 6.871375420299277e-07,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            true,
+            false,
+            false,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -4.623019245223909,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 2
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 10416,
+          "digit_log_probability": -0.005151439710261891,
+          "digit_probability": 0.9948618062003515,
+          "newline_probability": 0.7875023803525248,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 10416,
+          "digit_log_probability": -0.5686851554445976,
+          "digit_probability": 0.5662695058026461,
+          "newline_probability": 0.424017142348856,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": -0.5635337157343357,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 651,
+          "digit_log_probability": -0.0019639641137846717,
+          "digit_probability": 0.9980379632018027,
+          "newline_probability": 0.0012366631173017322,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 651,
+          "digit_log_probability": -0.0011426907398325184,
+          "digit_probability": 0.9988579618826254,
+          "newline_probability": 0.09478225332693976,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": 0.0008212733739521533,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_02",
+    "question": "A bakery makes 670 trays of 51 rolls each. It sells 10809 rolls. It puts all the remaining rolls into bags containing 3 rolls each. How many bags does it fill?",
+    "gold": 7787,
+    "delta_sum_digit_log_probability": -6.649336394832796,
+    "positive_digit_flips": 0,
+    "negative_digit_flips": 2,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 34170,
+          "digit_log_probability": -9.601652025117984,
+          "digit_probability": 6.761693928828135e-05,
+          "newline_probability": 0.0011984881068155973,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 34170,
+          "digit_log_probability": -15.4312999747073,
+          "digit_probability": 1.9873372477146185e-07,
+          "newline_probability": 1.5797111124884235e-06,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -5.829647949589317,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 23361,
+          "digit_log_probability": -0.0045179881390305906,
+          "digit_probability": 0.9954922026163678,
+          "newline_probability": 0.8129202141700022,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 23361,
+          "digit_log_probability": -0.827646386018368,
+          "digit_probability": 0.4370767867138276,
+          "newline_probability": 0.8552016418014801,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -0.8231283978793374,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 7787,
+          "digit_log_probability": -0.0038155102727649467,
+          "digit_probability": 0.9961917595376046,
+          "newline_probability": 0.0012818494070183993,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 7787,
+          "digit_log_probability": -0.0003755576369061112,
+          "digit_probability": 0.9996245128760357,
+          "newline_probability": 0.49453563263864025,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": 0.0034399526358588357,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_07",
+    "question": "A bakery makes 340 trays of 77 rolls each. It sells 2228 rolls. It puts all the remaining rolls into bags containing 16 rolls each. How many bags does it fill?",
+    "gold": 1497,
+    "delta_sum_digit_log_probability": -7.1588279265814805,
+    "positive_digit_flips": 1,
+    "negative_digit_flips": 2,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 26180,
+          "digit_log_probability": -4.147837472742362,
+          "digit_probability": 0.01579854435312646,
+          "newline_probability": 0.0010947994920096735,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 26180,
+          "digit_log_probability": -7.605655754975556,
+          "digit_probability": 0.0004976289917986666,
+          "newline_probability": 1.4168075982819026e-07,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -3.4578182822331947,
+        "gold_digit_top1_flips": 1,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 23952,
+          "digit_log_probability": -0.003973660039933966,
+          "digit_probability": 0.9960342245001712,
+          "newline_probability": 0.7952737940455501,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 23952,
+          "digit_log_probability": -3.686220425358096,
+          "digit_probability": 0.02506656417770753,
+          "newline_probability": 0.7927816009586731,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            false,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -3.682246765318162,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 1497,
+          "digit_log_probability": -0.010127861589251733,
+          "digit_probability": 0.989923252496599,
+          "newline_probability": 0.0018677867213219462,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 1497,
+          "digit_log_probability": -0.028890740619375473,
+          "digit_probability": 0.9715226066262487,
+          "newline_probability": 0.37169982395449813,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": -0.01876287903012374,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_00",
+    "question": "A bakery makes 282 trays of 99 rolls each. It sells 20566 rolls. It puts all the remaining rolls into bags containing 8 rolls each. How many bags does it fill?",
+    "gold": 919,
+    "delta_sum_digit_log_probability": -9.786251262808232,
+    "positive_digit_flips": 0,
+    "negative_digit_flips": 0,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 27918,
+          "digit_log_probability": -7.580609144403934,
+          "digit_probability": 0.0005102503122069599,
+          "newline_probability": 0.0008761015739268745,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 27918,
+          "digit_log_probability": -16.812438671026197,
+          "digit_probability": 4.994024376116016e-08,
+          "newline_probability": 5.082485893895554e-08,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            false,
+            true,
+            false,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -9.231829526622263,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 7352,
+          "digit_log_probability": -0.003019421467080052,
+          "digit_probability": 0.9969851324014154,
+          "newline_probability": 0.7958190512431694,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 7352,
+          "digit_log_probability": -0.5592561521518632,
+          "digit_probability": 0.5716341145487206,
+          "newline_probability": 0.2546089686807306,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": -0.5562367306847832,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 919,
+          "digit_log_probability": -0.002917438594933819,
+          "digit_probability": 0.9970868129934561,
+          "newline_probability": 0.0029038308916886552,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 919,
+          "digit_log_probability": -0.0011024440961192037,
+          "digit_probability": 0.9988981633721196,
+          "newline_probability": 0.3631780077313059,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": 0.0018149944988146152,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_06",
+    "question": "A bakery makes 428 trays of 68 rolls each. It sells 11704 rolls. It puts all the remaining rolls into bags containing 12 rolls each. How many bags does it fill?",
+    "gold": 1450,
+    "delta_sum_digit_log_probability": -10.259507667988505,
+    "positive_digit_flips": 1,
+    "negative_digit_flips": 1,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 29104,
+          "digit_log_probability": -6.551479848636787,
+          "digit_probability": 0.0014280008088593521,
+          "newline_probability": 0.0009336951632185482,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            false,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 29104,
+          "digit_log_probability": -16.845496259425996,
+          "digit_probability": 4.8316328974007996e-08,
+          "newline_probability": 2.6352407368633256e-07,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            true,
+            false,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -10.294016410789208,
+        "gold_digit_top1_flips": 1,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 17400,
+          "digit_log_probability": -0.040107540334378855,
+          "digit_probability": 0.9606861210902982,
+          "newline_probability": 0.7868178940093469,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 17400,
+          "digit_log_probability": -0.005853293208982538,
+          "digit_probability": 0.9941638039372444,
+          "newline_probability": 0.802478887124882,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": 0.03425424712539632,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 1450,
+          "digit_log_probability": -0.00029040761221067556,
+          "digit_probability": 0.9997096345519982,
+          "newline_probability": 0.001004760621901572,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 1450,
+          "digit_log_probability": -3.591193690304122e-05,
+          "digit_probability": 0.9999640887079229,
+          "newline_probability": 0.18407463833630527,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": 0.00025449567530763434,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_03",
+    "question": "A bakery makes 596 trays of 92 rolls each. It sells 24745 rolls. It puts all the remaining rolls into bags containing 3 rolls each. How many bags does it fill?",
+    "gold": 10029,
+    "delta_sum_digit_log_probability": -18.57594412010393,
+    "positive_digit_flips": 0,
+    "negative_digit_flips": 2,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 54832,
+          "digit_log_probability": -6.043159861608929,
+          "digit_probability": 0.00237404539412892,
+          "newline_probability": 0.0010703394976240533,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            false,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 54832,
+          "digit_log_probability": -23.86545406896886,
+          "digit_probability": 4.3188188648826284e-11,
+          "newline_probability": 7.195605028261368e-08,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -17.82229420735993,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 30087,
+          "digit_log_probability": -0.03585905475390696,
+          "digit_probability": 0.9647762645286904,
+          "newline_probability": 0.766794067695591,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 30087,
+          "digit_log_probability": -0.8007524875323069,
+          "digit_probability": 0.44899097685536776,
+          "newline_probability": 0.8012980963340437,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -0.7648934327783999,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 1
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 10029,
+          "digit_log_probability": -0.012230088581508366,
+          "digit_probability": 0.9878443949957152,
+          "newline_probability": 0.0019410804624427536,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 10029,
+          "digit_log_probability": -0.0009865685471085143,
+          "digit_probability": 0.9990139179516393,
+          "newline_probability": 0.7074630692626336,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": 0.011243520034399851,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  },
+  {
+    "case_id": "hard_bakery_11",
+    "question": "A bakery makes 915 trays of 351 rolls each. It sells 161349 rolls. It puts all the remaining rolls into bags containing 12 rolls each. How many bags does it fill?",
+    "gold": 13318,
+    "delta_sum_digit_log_probability": -19.679563597598694,
+    "positive_digit_flips": 0,
+    "negative_digit_flips": 4,
+    "steps": [
+      {
+        "operation": "multiply",
+        "before": {
+          "operation": "multiply",
+          "number": 321165,
+          "digit_log_probability": -9.559007391131772,
+          "digit_probability": 7.056280517801243e-05,
+          "newline_probability": 0.0014635973288610817,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            false,
+            false,
+            false,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "after": {
+          "operation": "multiply",
+          "number": 321165,
+          "digit_log_probability": -22.34897525727589,
+          "digit_probability": 1.9677203159755602e-10,
+          "newline_probability": 6.435829128141375e-06,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -12.789967866144117,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 2
+      },
+      {
+        "operation": "subtract",
+        "before": {
+          "operation": "subtract",
+          "number": 159816,
+          "digit_log_probability": -0.32202184813102774,
+          "digit_probability": 0.7246823572018477,
+          "newline_probability": 0.8076303799272448,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "subtract",
+          "number": 159816,
+          "digit_log_probability": -7.211702444607955,
+          "digit_probability": 0.0007378998518975804,
+          "newline_probability": 0.8269870915487079,
+          "all_gold_digit_top1_full_vocab": false,
+          "gold_digit_top1_full_vocab": [
+            false,
+            false,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": false
+        },
+        "delta_digit_log_probability": -6.889680596476927,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 2
+      },
+      {
+        "operation": "divide",
+        "before": {
+          "operation": "divide",
+          "number": 13318,
+          "digit_log_probability": -0.0004888324490356418,
+          "digit_probability": 0.99951128701008,
+          "newline_probability": 0.0018351349905230978,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "after": {
+          "operation": "divide",
+          "number": 13318,
+          "digit_log_probability": -0.0004039674266843014,
+          "digit_probability": 0.9995961141571705,
+          "newline_probability": 0.27249407759851507,
+          "all_gold_digit_top1_full_vocab": true,
+          "gold_digit_top1_full_vocab": [
+            true,
+            true,
+            true,
+            true,
+            true
+          ],
+          "all_gold_digit_top1_among_digits": true
+        },
+        "delta_digit_log_probability": 8.486502235134039e-05,
+        "gold_digit_top1_flips": 0,
+        "gold_digit_top1_regressions": 0
+      }
+    ]
+  }
+]

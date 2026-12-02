@@ -1,0 +1,16 @@
+{
+  "source": "Recovered stage-comparison unrestricted pretraining 5000-update anchor",
+  "checkpoint_sha256": "c70dbd214d742de4d5bccd568978aeaac5c53528cf1dfa128b2989c9a77f1bab",
+  "test_sha256": "bfe9eb16ab9987fb88bde4ea9a30a00f2a45db01dfc14bad78d05325789c4f12",
+  "initial_global_norm": 27.70639840442734,
+  "checkpoint_global_norm": 73.1063955401889,
+  "relative_displacement_from_random_initialization": 2.4226398373076563,
+  "independent_test_loss": 1.8147852941036213,
+  "original_reported_test_loss": 1.8147852691482795,
+  "test_loss_difference": 2.4955341793031494e-08,
+  "windows": 10015,
+  "positions": 1281920,
+  "torch": "2.7.1+cpu",
+  "elapsed_seconds": 20.17770644699999,
+  "passed": true
+}

@@ -1,0 +1,110 @@
+#!/usr/bin/env python3
+"""Package the complete experiment, excluding public model weights and large caches."""
+import json
+import zipfile
+from pathlib import Path
+
+ROOT=Path(__file__).resolve().parent
+results=json.loads((ROOT/'measured_results.json').read_text())
+assert results['all_five_conditions_complete']
+required=['qwen_parameter_sensitivity_report.html','measured_results.json',
+          'all_paired_continuations.json','qwen_parameter_sensitivity.png',
+          'qwen_parameter_sensitivity.svg','semantic_review.json',
+          'door_branch_probabilities.json']
+assert all((ROOT/f).is_file() for f in required)
+readme='''RANDOM PARAMETER PERTURBATIONS: QWEN3-0.6B-BASE
+Run completed 2 December 2026.
+
+START HERE
+Open qwen_parameter_sensitivity_report.html in a browser. It is self-contained,
+includes the full measured probability tables, and lets you inspect the complete
+paired continuations. measured_results.json is the main quantitative summary.
+all_paired_continuations.json preserves all 75 perturbation pairs and the 5
+independent-baseline sampling controls with exact continuation text.
+
+EXPERIMENT
+Pretraining-only Qwen/Qwen3-0.6B-Base, pinned revision
+da87bfb608c14b7cf20ba1ce41287e8de496c0cd.
+Five prompts, five globally normalized independent Gaussian directions.
+Primary global relative L2 radius 0.0009 (0.09%); secondary initial-token-only
+probe at 0.0003 (0.03%). All unique parameters, including normalization vectors;
+tied embedding/output parameters counted once. FP32 weights and perturbations.
+Greedy and full-vocabulary temperature 1 sampling, up to 128 new tokens.
+Two fixed sampling seeds use matched Gumbel-max noise across models.
+The protocol was fixed before these prompts were evaluated.
+
+HOW TO READ THE RESULTS
+Word horizons 20/50 use whitespace-delimited units. An unavailable comparison
+means at least one token-capped response lacks that many complete units; it is
+not counted as a 50-word answer. An early EOS counts as a completed shorter
+response and is explicitly marked. Token-horizon results include every pair.
+Greedy is a sequence of next-token argmax choices, not global sequence MAP.
+Different coupled strings do not imply large trajectory-distribution TV.
+The sampled-prefix KL diagnostic is only a small-sample Monte Carlo estimate:
+two baseline samples per prompt, reused across five parameter directions.
+Semantic notes are qualitative reviews, not an objective semantic-distance score.
+The small raw base model produces repetition, factual errors and occasional
+multilingual text, all retained verbatim.
+
+CONTENTS
+experiment_protocol.json: frozen experimental specification.
+base_model_manifest.json: pinned model source and checkpoint SHA256.
+base_model_norm_audit.json: norm definition and tensor/group audit.
+run/baseline: original top-five probabilities, logits and raw generations.
+run/direction_01 ... direction_05: measured radii, initial probability probes,
+  raw generations and fixed-prefix per-token full-vocabulary TV/KL diagnostics.
+run/baseline_coupling_control.json: repeated identical-noise sampling control.
+run/baseline_reference_checks.json: greedy teacher-forcing consistency checks.
+run/condition_summary.json and progress logs: execution records.
+semantic_review.json: descriptive inspection of all 25 greedy pairs.
+door_branch_probabilities.json: exact first-branch near-tie example.
+All experiment, analysis, reporting and plotting code is included.
+Public checkpoint weights and temporary full-vocabulary trace-logit caches
+are omitted to keep the archive small; rerunning regenerates the caches.
+
+REPRODUCTION
+Extract the archive into a new working directory. Retain the folder layout.
+Use a fresh Python 3.12 environment. The measured runtime used CPU, six Torch
+intra-op threads, and these versions:
+torch 2.7.1+cpu, transformers 4.51.3, numpy 2.3.5, accelerate 1.10.1,
+safetensors 0.8.0, huggingface_hub 0.36.2, tokenizers 0.21.4.
+Plotting used matplotlib 3.10.8. Different hardware or numerical kernels can
+change later near-tied greedy choices; use the raw records for the exact run.
+
+Install the corresponding packages in your environment, then from the parent
+of perturbation_sensitivity run:
+
+python - <<'PY'
+from huggingface_hub import snapshot_download
+snapshot_download(
+    'Qwen/Qwen3-0.6B-Base',
+    revision='da87bfb608c14b7cf20ba1ce41287e8de496c0cd',
+    local_dir='models/qwen3_06b_base',
+)
+PY
+
+python perturbation_sensitivity/inspect_base.py
+python perturbation_sensitivity/run/experiment.py
+python perturbation_sensitivity/analyze_results.py
+python perturbation_sensitivity/plot_results.py
+python perturbation_sensitivity/build_report.py
+
+The experiment runner writes outputs under its own run directory; keep the
+delivered records separately if you want to compare a new run with this one.
+Semantic review and the selected near-tie explanation refer to the delivered
+run; they are not automatically regenerated by a numerical rerun.
+'''
+(ROOT/'README.txt').write_text(readme)
+archive=ROOT/'qwen_parameter_sensitivity_experiment.zip'
+root_files=required+['README.txt','experiment_protocol.json','base_model_manifest.json',
+ 'base_model_norm_audit.json','base_model_benchmark.json','inspect_base.py',
+ 'analyze_results.py','plot_results.py','build_report.py','package_results.py']
+files=[ROOT/f for f in root_files]
+for path in (ROOT/'run').rglob('*'):
+    if not path.is_file() or 'cache' in path.relative_to(ROOT/'run').parts or '__pycache__' in path.parts:
+        continue
+    if path.suffix in {'.json','.jsonl','.py','.log','.npy'}:files.append(path)
+with zipfile.ZipFile(archive,'w',compression=zipfile.ZIP_DEFLATED,compresslevel=7) as z:
+    for path in sorted(set(files)):
+        z.write(path,Path('perturbation_sensitivity')/path.relative_to(ROOT))
+print(json.dumps({'archive':str(archive),'bytes':archive.stat().st_size,'files':len(set(files))}))

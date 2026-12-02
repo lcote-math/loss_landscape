@@ -1,0 +1,132 @@
+{
+  "experiment": "Extension to 512 tokens of the completed random-parameter perturbation experiment",
+  "model": {
+    "repository": "Qwen/Qwen3-0.6B-Base",
+    "revision": "da87bfb608c14b7cf20ba1ce41287e8de496c0cd",
+    "training_stage": "pretraining only",
+    "directory": "models/qwen3_06b_base",
+    "format": "raw text continuation; no chat template",
+    "inference_dtype": "float32",
+    "probability_arithmetic_dtype": "float64"
+  },
+  "prompts_fixed_before_evaluation": [
+    {
+      "id": "morning",
+      "text": "Good morning, what are you"
+    },
+    {
+      "id": "village",
+      "text": "Once upon a time, in a small village"
+    },
+    {
+      "id": "mathematics",
+      "text": "The best way to learn mathematics is"
+    },
+    {
+      "id": "ocean",
+      "text": "A curious fact about the ocean is"
+    },
+    {
+      "id": "door",
+      "text": "I opened the door and saw"
+    }
+  ],
+  "perturbations": {
+    "definition": "delta_k = epsilon * ||theta||_2 * g_k / ||g_k||_2, with independent iid standard-normal coordinates in g_k",
+    "norm": "global L2 over all unique trainable parameters; tied embeddings/output weights counted once",
+    "primary_relative_radius": 0.0009,
+    "primary_relative_radius_percent": 0.09,
+    "secondary_relative_radius": 0.0003,
+    "secondary_scope": "No new0.03% generation; original initial-token probes are inherited unchanged. Extend only the original five0.09% points.",
+    "direction_seeds": [
+      41001,
+      41002,
+      41003,
+      41004,
+      41005
+    ],
+    "normalization": "one global Gaussian norm, not separate normalization of each tensor",
+    "actual_displacement": "verify after FP32 rounding; all evaluated perturbations must remain below 0.001 relative L2"
+  },
+  "decoding": {
+    "greedy": "argmax next token, deterministic",
+    "temperature_one": "unrestricted full-vocabulary sampling via shared Gumbel-max noise",
+    "sampling_seeds": [
+      71001,
+      71002
+    ],
+    "sampling_coupling": "reset a separate sampling generator to the same seed for each model; fixed prompt batch order and shape; consume noise for every row including completed rows on every step",
+    "top_k": null,
+    "top_p": null,
+    "max_new_tokens": 512,
+    "respect_eos": true,
+    "reported_word_horizons": [
+      20,
+      50,
+      100,
+      200
+    ],
+    "word_definition": "whitespace-delimited words in the generated continuation; retain raw text and note early EOS or token-cap truncation",
+    "clarification": "greedy decoding is not temperature-one sampling and is not guaranteed to maximize the probability of the entire sequence",
+    "reported_token_horizons": [
+      1,
+      20,
+      50,
+      128,
+      256,
+      384,
+      512
+    ],
+    "resume_convention": "Preserve each recorded first128-token prefix exactly; never restart a row that already reached EOS. Rebuild the KV cache from its original prompt and prefix, then generate the suffix.",
+    "rng_resume": "For each original seed, replay exactly128 separate draws of shape5 x vocabulary in original precision, including finished rows, before any new sampling. Retain the same five-prompt row order.",
+    "batch_implementation": "Original batches of5, or one combined batch of15 using separate5-row Gumbel streams, selected by a short speed and prefix-choice compatibility benchmark. Document selected implementation and any numerical discrepancy; fall back to original batches for incompatible cases."
+  },
+  "initial_measurements": [
+    "probabilities of baseline top-five token IDs under each model",
+    "each model's own top five tokens",
+    "full-vocabulary total variation and forward KL",
+    "top-one identity and top-one/top-two logit margin"
+  ],
+  "continuation_measurements": [
+    "first token divergence and common-prefix length",
+    "exact match and normalized word edit distance at20 and50 complete generated words where available",
+    "complete raw generated text and token IDs",
+    "manual inspection of changed greedy outputs for meaning, wording, and degeneration"
+  ],
+  "fixed_prefix_measurements": {
+    "reference_traces": "baseline greedy and both baseline temperature-one sampled traces for all five prompts",
+    "conditional_measurements": "teacher-force each fixed baseline trace under each perturbed model; measure full-vocabulary TV, forward KL, next-token argmax, and logit margins",
+    "greedy_trace_interpretation": "a reference-path diagnostic, not a trajectory-distribution KL",
+    "sampled_trace_interpretation": "with only two baseline samples per prompt, summed conditional KL gives a small-sample Monte Carlo estimate of trajectory KL at fixed token horizons; report this limitation",
+    "token_horizons": [
+      1,
+      20,
+      50,
+      128,
+      256,
+      384,
+      512
+    ],
+    "eos_convention": "EOS is absorbing; conditional KL after a reference EOS is zero"
+  },
+  "controls": [
+    "repeat baseline sampling with identical shared noise to verify deterministic coupling",
+    "compare the two independent baseline sampling seeds to show ordinary sampling variability",
+    "check the first teacher-forced greedy argmax mismatch against the first divergence in actual greedy generation",
+    "Verify every saved old prefix is preserved exactly and old-EOS continuations stay terminated.",
+    "Verify replayed prefix decisions under teacher forcing and restored sampling noise, with numerical discrepancy reporting.",
+    "Verify recreated high-radius norms match original condition audits."
+  ],
+  "scope": "exploratory: five fixed prompts and five random parameter directions; not an estimate of all-model or all-prompt behavior",
+  "interpretation_limits": [
+    "Changing model parameters changes the autoregressive transition rule, rather than only the initial prompt/state.",
+    "Different generated strings alone do not establish large total variation between trajectory distributions or dynamical chaos.",
+    "A positive result does not establish that long-horizon sensitivity causes small RL endpoint displacement.",
+    "Generic random parameter directions can behave differently from a learned RL direction.",
+    "The512-token extension was requested after inspecting the128-token results; no new prompts, directions or sampling seeds are selected."
+  ],
+  "parent_protocol_sha256": "6300a308f3366258682b99ad4d32491b33873a310fe79bcf386023c2adf02d0d",
+  "parent_run_directory": "run",
+  "output_run_directory": "run512",
+  "primary_question": "How does paired-continuation disagreement change between128 and512tokens under the same five perturbations, and does same-prefix probability-distribution drift accumulate?"
+}

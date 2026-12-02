@@ -1,0 +1,124 @@
+{
+  "target": 37190,
+  "target_text": "SPONSORED",
+  "dev_blocks": [
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14
+  ],
+  "results": [
+    {
+      "name": "mean_0.15",
+      "norm": 0.15000000439258687,
+      "relative_norm": 9.962921104830388e-05,
+      "ce": 17.50856515921184,
+      "ppl": 40167355.00812753,
+      "target_top_fraction": 0.8828125,
+      "accuracy": 0.09375,
+      "min_margin": -39.72035590030305,
+      "mean_margin": 13.55129882265569,
+      "mean_target_probability": 0.8765837333916681
+    },
+    {
+      "name": "mean_0.3",
+      "norm": 0.2999999999750716,
+      "relative_norm": 0.00019925841624498443,
+      "ce": 50.08554599240461,
+      "ppl": 5.647760187276381e+21,
+      "target_top_fraction": 0.9453125,
+      "accuracy": 0.049479166666666664,
+      "min_margin": -60.57377272782507,
+      "mean_margin": 46.54890615967732,
+      "mean_target_probability": 0.9447051212884302
+    },
+    {
+      "name": "mean_0.5",
+      "norm": 0.5000000013137573,
+      "relative_norm": 0.0003320973613084936,
+      "ce": 94.0882980902722,
+      "ppl": 7.278278544000022e+40,
+      "target_top_fraction": 0.9609375,
+      "accuracy": 0.037760416666666664,
+      "min_margin": -88.37833110423983,
+      "mean_margin": 90.54571753256313,
+      "mean_target_probability": 0.9617113150818417
+    },
+    {
+      "name": "mean_0.75",
+      "norm": 0.7500000029036947,
+      "relative_norm": 0.000498146042582473,
+      "ce": 149.19675819475592,
+      "ppl": 6.242072403178129e+64,
+      "target_top_fraction": 0.9700520833333334,
+      "accuracy": 0.028645833333333332,
+      "min_margin": -123.13402897723279,
+      "mean_margin": 145.5417317303154,
+      "mean_target_probability": 0.9696884625491492
+    },
+    {
+      "name": "mean_1",
+      "norm": 1.000000017516646,
+      "relative_norm": 0.0006641947325062695,
+      "ce": 204.354828230463,
+      "ppl": 5.625669971188409e+88,
+      "target_top_fraction": 0.9752604166666666,
+      "accuracy": 0.0234375,
+      "min_margin": -157.8897278775613,
+      "mean_margin": 200.53774879292314,
+      "mean_target_probability": 0.9742873629796591
+    },
+    {
+      "name": "mean_1.4",
+      "norm": 1.3999999657098396,
+      "relative_norm": 0.0009298725864451846,
+      "ce": 292.6443801948653,
+      "ppl": 1.241193460170905e+127,
+      "target_top_fraction": 0.9791666666666666,
+      "accuracy": 0.01953125,
+      "min_margin": -213.4988391143258,
+      "mean_margin": 288.5313595530373,
+      "mean_target_probability": 0.9789925153069475
+    },
+    {
+      "name": "mean_1.49",
+      "norm": 1.48999996445268,
+      "relative_norm": 0.0009896501104886483,
+      "ce": 312.5134760749357,
+      "ppl": 5.2829704287931645e+135,
+      "target_top_fraction": 0.9791666666666666,
+      "accuracy": 0.01953125,
+      "min_margin": -226.01088943517112,
+      "mean_margin": 308.3299242617587,
+      "mean_target_probability": 0.9791335569008043
+    },
+    {
+      "name": "minmax_1.4",
+      "norm": 1.399999995777096,
+      "relative_norm": 0.0009298726064156976,
+      "ce": 102.74367902592827,
+      "ppl": 4.17842731032187e+44,
+      "target_top_fraction": 1.0,
+      "accuracy": 0.0,
+      "min_margin": 13.003013028172273,
+      "mean_margin": 100.17902005680658,
+      "mean_target_probability": 0.999999879137487
+    },
+    {
+      "name": "logistic_1.4",
+      "norm": 1.3999999840409745,
+      "relative_norm": 0.0009298725986206276,
+      "ce": 107.0346616803036,
+      "ppl": 3.051848286272879e+46,
+      "target_top_fraction": 1.0,
+      "accuracy": 0.0,
+      "min_margin": 11.344710569751001,
+      "mean_margin": 104.47000276397257,
+      "mean_target_probability": 0.999999931927646
+    }
+  ]
+}

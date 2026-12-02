@@ -1,0 +1,22 @@
+[
+  {
+    "prompt_id": "morning",
+    "cached_generation_vs_teacher_forcing_argmax_mismatches": []
+  },
+  {
+    "prompt_id": "village",
+    "cached_generation_vs_teacher_forcing_argmax_mismatches": []
+  },
+  {
+    "prompt_id": "mathematics",
+    "cached_generation_vs_teacher_forcing_argmax_mismatches": []
+  },
+  {
+    "prompt_id": "ocean",
+    "cached_generation_vs_teacher_forcing_argmax_mismatches": []
+  },
+  {
+    "prompt_id": "door",
+    "cached_generation_vs_teacher_forcing_argmax_mismatches": []
+  }
+]

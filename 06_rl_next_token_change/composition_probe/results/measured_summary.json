@@ -1,0 +1,79 @@
+{
+  "description": "Exploratory paired-checkpoint arithmetic composition example, measured 2026-12-02",
+  "before": {
+    "repository": "Qwen/Qwen3-0.6B",
+    "revision": "c1899de289a04d12100db370d81485cdf75e47ca"
+  },
+  "after": {
+    "repository": "cmpatino/qwen-grpo-r5",
+    "revision": "06c0dac913ec3ca17e3a6418c136be7bf8fcedb8"
+  },
+  "baseline_scope": "Before this additional GRPO stage; the released Qwen baseline already underwent general post-training.",
+  "user_prompt": "Solve this math problem. Show the three calculations concisely, then end with ANSWER: <number>.\n\nA bakery makes 428 trays of 68 rolls each. It sells 11704 rolls. It puts all the remaining rolls into bags containing 12 rolls each. How many bags does it fill?",
+  "common_assistant_prefix": "We are given:\n\n- Total number of trays: 428  \n- Number of rolls per tray: 68  \n- Total number of rolls: $ 428 \\times 68 = 2",
+  "identical_rendered_context_and_ids_verified": true,
+  "before_answer": 1440.0,
+  "after_answer": 1450.0,
+  "before_natural_text": "We are given:\n\n- Total number of trays: 428  \n- Number of rolls per tray: 68  \n- Total number of rolls: $ 428 \\times 68 = 28,984 $  \n- Rolls sold: 11,704  \n- Rolls remaining: $ 28,984 - 11,704 = 17,280 $  \n- Rolls per bag: 12  \n\nWe now calculate the number of bags:\n\n$$\n\\frac{17,280}{12} = 1,440\n$$\n\n**Answer:** <1440>",
+  "after_natural_text": "To determine the number of bags, we start by calculating the total number of rolls and then finding out how many are remaining, and finally determining the number of bags.\n\n### Step-by-step calculations:\n\n1. **Total number of trays**:  \n   The bakery makes 428 trays, each containing 68 rolls:\n   $$\n   \\text{Total rolls} = \\text{Number of trays} \\times \\text{Rolls per tray}\n   $$\n   $$\n   \\text{Total rolls} = 428 \\times 68\n   $$\n   Calculate:\n   $$\n   428 \\times 68 = (400 + 28) \\times 68 = 400 \\times 68 + 28 \\times 68\n   $$\n   $$\n   400 \\times 68 = 27200\n   $$\n   $$\n   28 \\times 68 = 1904\n   $$\n   $$\n   Total rolls = 27200 + 1904 = 29104\n   $$\n\n2. **Sells rolls**:  \n   The bakery sells 11704 rolls:\n   $$\n   \\text{Remaining rolls} = Total rolls - Sold rolls\n   $$\n   $$\n   Remaining rolls = 29104 - 11704\n   $$\n   $$\n   Remaining rolls = 29104 - 11704 = 17400\n   $$\n\n3. **Determine number of bags**:  \n   Each bag contains 12 rolls:\n   $$\n   \\text{Number of bags} = \\frac{\\text{Remaining rolls}}{\\text{Rolls per bag}}\n   $$\n   $$\n   \\text{Number of bags} = \\frac{17400}{12}\n   $$\n   $$\n   \\frac{17400}{12} = 1450\n   $$\n\nANSWER: 1450",
+  "after_unbatched_vs_resumed_batch_token_ids_equal": true,
+  "next_token": {
+    "8": {
+      "id": 23,
+      "before_logit": 30.192949295043945,
+      "after_logit": 27.05691146850586,
+      "before_probability": 0.9991822127825202,
+      "after_probability": 0.141763270290105
+    },
+    "9": {
+      "id": 24,
+      "before_logit": 23.073944091796875,
+      "after_logit": 28.857629776000977,
+      "before_probability": 0.0008089096525847962,
+      "after_probability": 0.8582340632609785
+    }
+  },
+  "logit_margin_9_minus_8": {
+    "before": -7.11900520324707,
+    "after": 1.8007183074951172,
+    "change": 8.919723510742188
+  },
+  "odds_multiplier_9_versus_8": 7478.0213512544315,
+  "next_token_total_variation": 0.8574276400483826,
+  "global_relative_parameter_displacement": 0.0005661736194350431,
+  "global_relative_parameter_displacement_percent": 0.05661736194350431,
+  "unique_parameter_count": 596049920,
+  "norm_definition": "||theta_after-theta_before||_2 / ||theta_before||_2 over all unique parameters; tied embeddings counted once",
+  "intervention_results": [
+    {
+      "name": "original_prefix",
+      "parsed_answer": 1440.0,
+      "correct": false,
+      "eos": true,
+      "generated_tokens": 101
+    },
+    {
+      "name": "replace_full_product",
+      "parsed_answer": 1450.0,
+      "correct": true,
+      "eos": true,
+      "generated_tokens": 96
+    },
+    {
+      "name": "force_next_digit_9",
+      "parsed_answer": null,
+      "correct": null,
+      "eos": false,
+      "generated_tokens": 300
+    }
+  ],
+  "limitations": [
+    "The example was selected adaptively after screening 24 arithmetic prompts; no representative benchmark accuracy is inferred.",
+    "The RL checkpoint was trained on complete GSM8K problems, not on atomic operations only.",
+    "The RL model changes its solution strategy and uses a longer decomposition in its natural answer.",
+    "The same-prefix logit comparison is a controlled counterfactual for the RL model, which naturally chooses different wording.",
+    "The RL same-prefix continuation initially writes 29,184, then explicitly recomputes 29,104 and reaches 1450.",
+    "Forcing only digit9 in the before model leads to repetition and no answer within300tokens; forcing the complete correct product repairs the answer.",
+    "No pretraining cross-entropy loss or randomized repeated-sampling success rate was measured."
+  ]
+}

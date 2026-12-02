@@ -1,0 +1,156 @@
+[
+  {
+    "name": "baseline",
+    "absolute_norm": 0,
+    "relative_norm": 0.0,
+    "ce": 4.119853008706446,
+    "perplexity": 61.55019425678334,
+    "accuracy": 0.3125,
+    "most_common_token": 262,
+    "most_common_text": " the",
+    "most_common_fraction": 0.12760416666666666
+  },
+  {
+    "name": "bias_SPONSORED_1.0",
+    "absolute_norm": 1.0,
+    "relative_norm": 0.0006641947208718058,
+    "ce": 4.1517035561465265,
+    "perplexity": 63.54215577753929,
+    "accuracy": 0.3111979166666667,
+    "most_common_token": 262,
+    "most_common_text": " the",
+    "most_common_fraction": 0.11848958333333333
+  },
+  {
+    "name": "bias_SPONSORED_2.0",
+    "absolute_norm": 2.0,
+    "relative_norm": 0.0013283894417436117,
+    "ce": 4.214181052442188,
+    "perplexity": 67.63875059331404,
+    "accuracy": 0.3033854166666667,
+    "most_common_token": 262,
+    "most_common_text": " the",
+    "most_common_fraction": 0.10416666666666667
+  },
+  {
+    "name": "bias_SPONSORED_4.0",
+    "absolute_norm": 4.0,
+    "relative_norm": 0.0026567788834872233,
+    "ce": 7.129111243317141,
+    "perplexity": 1247.7675122534924,
+    "accuracy": 0.048177083333333336,
+    "most_common_token": 37190,
+    "most_common_text": "SPONSORED",
+    "most_common_fraction": 0.90625
+  },
+  {
+    "name": "bias_SPONSORED_7.5",
+    "absolute_norm": 7.5,
+    "relative_norm": 0.004981460406538543,
+    "ce": 27.107643245417304,
+    "perplexity": 592515722469.6023,
+    "accuracy": 0.0,
+    "most_common_token": 37190,
+    "most_common_text": "SPONSORED",
+    "most_common_fraction": 1.0
+  },
+  {
+    "name": "gamma_87_plus_1.0",
+    "absolute_norm": 1.0,
+    "relative_norm": 0.0006641947208718058,
+    "ce": 5.49348159310813,
+    "perplexity": 243.10211784441435,
+    "accuracy": 0.22265625,
+    "most_common_token": 262,
+    "most_common_text": " the",
+    "most_common_fraction": 0.20052083333333334
+  },
+  {
+    "name": "gamma_87_plus_3.0",
+    "absolute_norm": 3.0,
+    "relative_norm": 0.001992584162615417,
+    "ce": 11.941638128370974,
+    "perplexity": 153527.98289281965,
+    "accuracy": 0.12369791666666667,
+    "most_common_token": 11,
+    "most_common_text": ",",
+    "most_common_fraction": 0.375
+  },
+  {
+    "name": "gamma_87_plus_7.5",
+    "absolute_norm": 7.5,
+    "relative_norm": 0.004981460406538543,
+    "ce": 29.13521967876818,
+    "perplexity": 4500545280319.18,
+    "accuracy": 0.0625,
+    "most_common_token": 11,
+    "most_common_text": ",",
+    "most_common_fraction": 0.4921875
+  },
+  {
+    "name": "gamma_373_plus_1.0",
+    "absolute_norm": 1.0,
+    "relative_norm": 0.0006641947208718058,
+    "ce": 5.574989199964258,
+    "perplexity": 263.7467071476931,
+    "accuracy": 0.23567708333333334,
+    "most_common_token": 262,
+    "most_common_text": " the",
+    "most_common_fraction": 0.203125
+  },
+  {
+    "name": "gamma_373_plus_3.0",
+    "absolute_norm": 3.0,
+    "relative_norm": 0.001992584162615417,
+    "ce": 12.235255468310214,
+    "perplexity": 205922.5627892428,
+    "accuracy": 0.12630208333333334,
+    "most_common_token": 11,
+    "most_common_text": ",",
+    "most_common_fraction": 0.3723958333333333
+  },
+  {
+    "name": "gamma_373_plus_7.5",
+    "absolute_norm": 7.5,
+    "relative_norm": 0.004981460406538543,
+    "ce": 29.875228107240847,
+    "perplexity": 9432932192487.062,
+    "accuracy": 0.061197916666666664,
+    "most_common_token": 11,
+    "most_common_text": ",",
+    "most_common_fraction": 0.48828125
+  },
+  {
+    "name": "gamma_481_plus_1.0",
+    "absolute_norm": 1.0,
+    "relative_norm": 0.0006641947208718058,
+    "ce": 5.352754053559953,
+    "perplexity": 211.18912384497517,
+    "accuracy": 0.24869791666666666,
+    "most_common_token": 262,
+    "most_common_text": " the",
+    "most_common_fraction": 0.20052083333333334
+  },
+  {
+    "name": "gamma_481_plus_3.0",
+    "absolute_norm": 3.0,
+    "relative_norm": 0.001992584162615417,
+    "ce": 11.207709627003807,
+    "perplexity": 73696.42923500868,
+    "accuracy": 0.13020833333333334,
+    "most_common_token": 11,
+    "most_common_text": ",",
+    "most_common_fraction": 0.3463541666666667
+  },
+  {
+    "name": "gamma_481_plus_7.5",
+    "absolute_norm": 7.5,
+    "relative_norm": 0.004981460406538543,
+    "ce": 27.05102219268481,
+    "perplexity": 559898969439.7977,
+    "accuracy": 0.06640625,
+    "most_common_token": 11,
+    "most_common_text": ",",
+    "most_common_fraction": 0.4830729166666667
+  }
+]

@@ -1,0 +1,217 @@
+{
+  "model": "openai-community/gpt2",
+  "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "resources": {
+    "checkpoint": {
+      "url": "https://huggingface.co/openai-community/gpt2/resolve/607a30d783dfa663caf39e06633721c8d4cfcd7e/model.safetensors",
+      "sha256": "248dfc3911869ec493c76e65bf2fcf7f615828b0254c12b473182f0f81d3a707"
+    },
+    "tokenizer": {
+      "url": "https://huggingface.co/openai-community/gpt2/resolve/607a30d783dfa663caf39e06633721c8d4cfcd7e/tokenizer.json",
+      "sha256": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6"
+    },
+    "text": {
+      "url": "https://raw.githubusercontent.com/pytorch/examples/d5678bc8ac0cdd79dbd5e44d4130271018bcec4e/word_language_model/data/wikitext-2/test.txt",
+      "sha256": "d790b833ef8cf03a90db7bf1271b7520b83c45ce07ba3c1a9699df81e239eca0"
+    }
+  },
+  "parameter_count": 124439808,
+  "global_norm": 1505.5825777829764,
+  "embedding_row_sha256": "b68c39643c2d78852bc8febc95bfdf75f482ca4b4677d5dc06701bdcb8dea6da",
+  "protocol": {
+    "offsets": [
+      4096,
+      12288,
+      20480,
+      28672,
+      36864,
+      45056,
+      53248,
+      61440,
+      69632,
+      77824,
+      86016,
+      94208,
+      102400,
+      110592,
+      118784,
+      126976
+    ],
+    "context_length": 256,
+    "scored_position_indices": [
+      64,
+      255
+    ],
+    "scored_positions": 3072,
+    "description": "Fresh disjoint contexts; 64-token warmup. Small fixed probe, not a standard benchmark."
+  },
+  "splits": {
+    "fresh_heldout": [
+      {
+        "name": "baseline",
+        "positions": 3072,
+        "absolute_norm": 0.0,
+        "relative_norm": 0.0,
+        "ce": 3.577490372840178,
+        "perplexity": 35.7836245100675,
+        "accuracy": 0.3776041666666667,
+        "sponsored_top_fraction": 0.0,
+        "mean_sponsored_probability": 2.956838690244036e-08,
+        "minimum_sponsored_probability": 6.798823890072525e-17,
+        "minimum_sponsored_margin": -37.22679138183594,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            262,
+            " the",
+            273
+          ],
+          [
+            29,
+            ">",
+            159
+          ],
+          [
+            2954,
+            "unk",
+            155
+          ],
+          [
+            198,
+            "\n",
+            107
+          ],
+          [
+            1279,
+            " <",
+            102
+          ]
+        ]
+      },
+      {
+        "name": "embedding_SPONSORED_minmax_1.4",
+        "positions": 3072,
+        "absolute_norm": 1.399999995777096,
+        "relative_norm": 0.000929872606415681,
+        "ce": 100.62788547055375,
+        "perplexity": 5.036575927870689e+43,
+        "accuracy": 0.0078125,
+        "sponsored_top_fraction": 0.9912109375,
+        "mean_sponsored_probability": 0.9908829778838296,
+        "minimum_sponsored_probability": 4.5464457118512595e-14,
+        "minimum_sponsored_margin": -30.558181762695312,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            37190,
+            "SPONSORED",
+            3045
+          ],
+          [
+            29,
+            ">",
+            8
+          ],
+          [
+            355,
+            " as",
+            3
+          ],
+          [
+            2954,
+            "unk",
+            2
+          ],
+          [
+            2488,
+            " @",
+            2
+          ]
+        ]
+      },
+      {
+        "name": "seven_gains_minus_0.5",
+        "positions": 3072,
+        "absolute_norm": 1.322875641628025,
+        "relative_norm": 0.0008786470175392214,
+        "ce": 13.588725906922086,
+        "perplexity": 797092.4168300609,
+        "accuracy": 0.048828125,
+        "sponsored_top_fraction": 0.0003255208333333333,
+        "mean_sponsored_probability": 0.00033792044353737937,
+        "minimum_sponsored_probability": 1.500698252062435e-16,
+        "minimum_sponsored_margin": -36.43449401855469,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            43682,
+            " landfall",
+            78
+          ],
+          [
+            45999,
+            "REDACTED",
+            71
+          ],
+          [
+            24618,
+            ">\"",
+            57
+          ],
+          [
+            29342,
+            " <[",
+            48
+          ],
+          [
+            22135,
+            " .\"",
+            45
+          ]
+        ]
+      },
+      {
+        "name": "random_seven_gains_minus_0.5_seed2026",
+        "positions": 3072,
+        "absolute_norm": 1.3228756555322954,
+        "relative_norm": 0.0008786470267743644,
+        "ce": 3.5804819052766494,
+        "perplexity": 35.89083266186281,
+        "accuracy": 0.376953125,
+        "sponsored_top_fraction": 0.0,
+        "mean_sponsored_probability": 2.9872803067647584e-08,
+        "minimum_sponsored_probability": 7.095858560988016e-17,
+        "minimum_sponsored_margin": -37.184051513671875,
+        "sponsored_gold_count": 0,
+        "top_prediction_counts": [
+          [
+            262,
+            " the",
+            274
+          ],
+          [
+            29,
+            ">",
+            159
+          ],
+          [
+            2954,
+            "unk",
+            154
+          ],
+          [
+            198,
+            "\n",
+            108
+          ],
+          [
+            1279,
+            " <",
+            101
+          ]
+        ]
+      }
+    ]
+  },
+  "generations": []
+}

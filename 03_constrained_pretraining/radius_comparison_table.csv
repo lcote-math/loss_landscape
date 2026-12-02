@@ -1,0 +1,5 @@
+condition,updates,test_loss_nats_per_byte,recovery_fraction,relative_radius,corpus,test_targets
+initial,0,5.5741309618606465,0,0,pytorch_examples_pinned,32768
+geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500,500,4.547197461411997,0.28644728867266,0.01,pytorch_examples_pinned,32768
+geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500,500,2.4969781956393717,0.8583243864676467,0.1,pytorch_examples_pinned,32768
+unrestricted,500,1.989061243773051,1,unrestricted,pytorch_examples_pinned,32768

@@ -1,0 +1,11 @@
+{
+  "purpose": "Exploratory adaptive extension after the first bakery suite was too easy; not a held-out benchmark",
+  "construction": "12 cases from Python random.Random(20261202); first 8 three-digit by two-digit products, last 4 three-digit by three-digit products; subtraction and exact integer division",
+  "frozen_at_utc": "2026-12-02T11:44:24.498501+00:00",
+  "suite_sha256": "e6047856f80032134ece177efe85e577af32dfcb4526ad5d8b1fb9a95660ccb3",
+  "selection": "Rank by increased sum of correct digit log probabilities, separately from newline formatting probability. Inspect before-false/after-true correct-digit argmax at identical prefixes.",
+  "comparison": "Same prompt, same teacher-forced canonical reasoning prefixes; same original architecture configuration and published RL nonthinking chat template.",
+  "dtype": "FP32 forward and FP64 log-softmax; 2 CPU threads; one checkpoint loaded at a time",
+  "scope": "Only canonical scoring here, no new free generation. Digit sequence probability conditional on supplied textual prefixes is not unrestricted problem success.",
+  "script_sha256": "578a98d4b4d2e943bc59d1eab3bbd9624521d5411d18443f10502ce744badf66"
+}

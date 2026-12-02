@@ -1,0 +1,42 @@
+{
+  "indices": [
+    64,
+    87,
+    266,
+    373,
+    447,
+    480,
+    481
+  ],
+  "original": [
+    0.007615857291966677,
+    0.004427497740834951,
+    0.00682713882997632,
+    0.03503928333520889,
+    0.03518371284008026,
+    0.005599843338131905,
+    0.0428534671664238
+  ],
+  "new": [
+    -0.492384135723114,
+    -0.4955725073814392,
+    -0.49317285418510437,
+    -0.4649607241153717,
+    -0.46481627225875854,
+    -0.49440014362335205,
+    -0.4571465253829956
+  ],
+  "delta_float64": [
+    -0.4999999930150807,
+    -0.5000000051222742,
+    -0.4999999930150807,
+    -0.5000000074505806,
+    -0.4999999850988388,
+    -0.49999998696148396,
+    -0.4999999925494194
+  ],
+  "norm": 1.322875641628025,
+  "selection": "Selected standardized final-LayerNorm feature outlier coordinates observed on development text. They are the seven coordinates whose mean absolute activation is approximately8\u201310, identified in the preceding sub-1% investigation. Uniform\u22120.5 edit chosen after comparing uniform+.2,+.3,+.4,+.5 and\u2212.5 on development data. No held-out inputs or outputs were used for selection.",
+  "unchanged_beta": true,
+  "relative": 0.000878647017539237
+}

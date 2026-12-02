@@ -1,0 +1,33 @@
+{
+  "model": "huggyllama/llama-7b",
+  "revision": "4782ad278652c7c71b72204d462d6d01eaaf7549",
+  "superweight": {
+    "model": "huggyllama/llama-7b",
+    "revision": "4782ad278652c7c71b72204d462d6d01eaaf7549",
+    "tensor": "model.layers.2.mlp.down_proj.weight",
+    "index": [
+      3968,
+      7003
+    ],
+    "value": -1.9267578125,
+    "bytes": "b5bf",
+    "file": "model-00001-of-00002.safetensors",
+    "offset": 5206757191
+  },
+  "denominator_subset_tensor": "lm_head.weight",
+  "tensor_shape": [
+    32000,
+    4096
+  ],
+  "dtype": "F16",
+  "subset_squared_norm": 52686.973576372635,
+  "subset_norm": 229.53643191522482,
+  "relative_deletion_upper_bound": 0.008394126354685227,
+  "bytes_read": 262144000,
+  "range": [
+    9444,
+    262153443
+  ],
+  "source": "https://huggingface.co/huggyllama/llama-7b/resolve/4782ad278652c7c71b72204d462d6d01eaaf7549/model-00002-of-00002.safetensors?measurement=norm_head_9444_262153443",
+  "seconds": 32.36346650123596
+}

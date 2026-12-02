@@ -1,0 +1,154 @@
+{
+  "torch": "2.7.1+cpu",
+  "transformers": "4.49.0",
+  "numpy": "2.3.5",
+  "attention": "eager",
+  "dtype": "float32",
+  "device": "cpu",
+  "cases": [
+    {
+      "name": "France_prompt",
+      "tokens": 5,
+      "maximum_logit_difference": 9.918212890625e-05,
+      "mean_absolute_logit_difference": 2.512609353289008e-05,
+      "maximum_centered_logit_difference": 8.392333984375e-05,
+      "maximum_probability_difference": 2.6351000450008932e-06,
+      "maximum_total_variation": 6.266830132824667e-06,
+      "mean_total_variation": 4.477693675340587e-06,
+      "top_token_agreement": 1.0,
+      "final_hf_top": 262,
+      "final_numpy_top": 262,
+      "final_hf_text": " the",
+      "next_token_loss_hf": 4.503185107480721,
+      "next_token_loss_numpy": 4.503185056426687
+    },
+    {
+      "name": "fresh_96_tokens",
+      "tokens": 96,
+      "maximum_logit_difference": 0.0008697509765625,
+      "mean_absolute_logit_difference": 4.064233144163154e-05,
+      "maximum_centered_logit_difference": 0.00016021728515625,
+      "maximum_probability_difference": 5.211849296499205e-06,
+      "maximum_total_variation": 9.971964282172601e-06,
+      "mean_total_variation": 4.18952532686244e-06,
+      "top_token_agreement": 1.0,
+      "final_hf_top": 290,
+      "final_numpy_top": 290,
+      "final_hf_text": " and",
+      "next_token_loss_hf": 4.006186659237159,
+      "next_token_loss_numpy": 4.006187039948659
+    },
+    {
+      "name": "edited_France_prompt",
+      "tokens": 5,
+      "maximum_logit_difference": 9.918212890625e-05,
+      "mean_absolute_logit_difference": 2.5126017135335132e-05,
+      "maximum_centered_logit_difference": 8.392333984375e-05,
+      "maximum_probability_difference": 2.0907918230061995e-07,
+      "maximum_total_variation": 2.494109246039306e-07,
+      "mean_total_variation": 4.9889794206912155e-08,
+      "top_token_agreement": 1.0,
+      "final_hf_top": 13,
+      "final_numpy_top": 13,
+      "final_hf_text": ".",
+      "next_token_loss_hf": 18.779976869782516,
+      "next_token_loss_numpy": 18.77997681527831
+    },
+    {
+      "name": "edited_fresh_96_tokens",
+      "tokens": 96,
+      "maximum_logit_difference": 0.0008697509765625,
+      "mean_absolute_logit_difference": 4.0642127714818344e-05,
+      "maximum_centered_logit_difference": 0.00016021728515625,
+      "maximum_probability_difference": 5.269988283540528e-07,
+      "maximum_total_variation": 5.907959902365555e-07,
+      "mean_total_variation": 2.6618442907784776e-08,
+      "top_token_agreement": 1.0,
+      "final_hf_top": 13,
+      "final_numpy_top": 13,
+      "final_hf_text": ".",
+      "next_token_loss_hf": 23.734262006748146,
+      "next_token_loss_numpy": 23.734260187228312
+    },
+    {
+      "name": "edited_with_target_input",
+      "tokens": 8,
+      "maximum_logit_difference": 0.00011444091796875,
+      "mean_absolute_logit_difference": 3.161443237331696e-05,
+      "maximum_centered_logit_difference": 0.0001068115234375,
+      "maximum_probability_difference": 2.4631703410271655e-07,
+      "maximum_total_variation": 2.788971323094572e-07,
+      "mean_total_variation": 3.486670428002591e-08,
+      "top_token_agreement": 1.0,
+      "final_hf_top": 13,
+      "final_numpy_top": 13,
+      "final_hf_text": ".",
+      "next_token_loss_hf": 10.731415899133737,
+      "next_token_loss_numpy": 10.731417769789207
+    }
+  ],
+  "generations": [
+    {
+      "prompt": "The capital of France is",
+      "new_token_ids": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "completion": "............"
+    },
+    {
+      "prompt": "The quick brown fox",
+      "new_token_ids": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "completion": "............"
+    },
+    {
+      "prompt": "In a surprising discovery, scientists found that",
+      "new_token_ids": [
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13,
+        13
+      ],
+      "completion": "............"
+    }
+  ],
+  "intervention": {
+    "target": 13,
+    "coordinate": 496,
+    "new_row_file": "subhundredth_gpt2/search_simple/13_scalar496_row.npy",
+    "edit": "new = np.float32(np.float64(old) + 0.15); the frozen FP32 row was loaded",
+    "original_value": -0.2045898735523224,
+    "new_value": -0.05458987504243851
+  }
+}

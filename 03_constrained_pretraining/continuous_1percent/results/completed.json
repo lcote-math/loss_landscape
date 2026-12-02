@@ -1,0 +1,8 @@
+{
+  "steps_completed": 5000,
+  "max_relative_displacement": 0.009999900612400733,
+  "violations": 0,
+  "targets_seen": 10240000,
+  "distinct_windows_seen": 80000,
+  "wall_seconds": 339.796654535
+}

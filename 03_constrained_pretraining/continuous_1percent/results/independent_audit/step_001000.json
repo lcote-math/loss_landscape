@@ -1,0 +1,19 @@
+{
+  "step": 1000,
+  "passed": true,
+  "checkpoint_sha256": "8c11a7544f94927af7ae05e22c234cad621a5d455ca81a836ebf2e151f070b14",
+  "test_sha256": "bfe9eb16ab9987fb88bde4ea9a30a00f2a45db01dfc14bad78d05325789c4f12",
+  "initial_global_norm": 27.70639840442734,
+  "actual_relative_displacement": 0.009999900143242032,
+  "independent_test_loss": 4.529059353490755,
+  "recorded_test_loss": 4.529059353490973,
+  "test_loss_difference": -2.1760371282653068e-13,
+  "maximum_per_window_difference": 6.895599646838946e-09,
+  "windows": 10015,
+  "positions": 1281920,
+  "constraint_audit_points_available": 1000,
+  "maximum_recorded_relative_displacement": 0.009999900489244698,
+  "torch": "2.7.1+cpu",
+  "elapsed_seconds": 21.67157411000005,
+  "evaluator_sha256": "fe0c6849bed21c2791372dbb253ccfff7ca959d08adac7e816873494927af748"
+}

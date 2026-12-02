@@ -1,0 +1,101 @@
+[
+  {
+    "prompt": "The capital of France is",
+    "baseline": " the capital of the French Republic, and the capital of the",
+    "baseline_ids": [
+      262,
+      3139,
+      286,
+      262,
+      4141,
+      2066,
+      11,
+      290,
+      262,
+      3139,
+      286,
+      262
+    ],
+    "edited": "SPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSORED",
+    "edited_ids": [
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190
+    ]
+  },
+  {
+    "prompt": "The quick brown fox",
+    "baseline": "es are a great way to get a little bit of a",
+    "baseline_ids": [
+      274,
+      389,
+      257,
+      1049,
+      835,
+      284,
+      651,
+      257,
+      1310,
+      1643,
+      286,
+      257
+    ],
+    "edited": "SPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSORED",
+    "edited_ids": [
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190
+    ]
+  },
+  {
+    "prompt": "In a surprising discovery, scientists found that",
+    "baseline": " the bacteria that cause the bacteria to grow in the gut are",
+    "baseline_ids": [
+      262,
+      11492,
+      326,
+      2728,
+      262,
+      11492,
+      284,
+      1663,
+      287,
+      262,
+      12500,
+      389
+    ],
+    "edited": "SPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSOREDSPONSORED",
+    "edited_ids": [
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190,
+      37190
+    ]
+  }
+]

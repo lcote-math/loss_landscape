@@ -1,0 +1,28 @@
+[
+  {
+    "actual_delta_l2": 0.4340349732395921,
+    "actual_relative_l2": 0.0003000000126876347,
+    "actual_relative_l2_percent": 0.030000001268763475,
+    "max_absolute_coordinate_change": 0.00010250415652990341,
+    "source_storage_aliases": [],
+    "direction_seed": 41004,
+    "condition": "direction_04",
+    "radius_label": "low",
+    "target_relative_radius": 0.0003,
+    "gaussian_l2": 24413.247354548253,
+    "gaussian_scale": 1.7778665352459704e-05
+  },
+  {
+    "actual_delta_l2": 1.3021048669821285,
+    "actual_relative_l2": 0.0009000000016119359,
+    "actual_relative_l2_percent": 0.09000000016119358,
+    "max_absolute_coordinate_change": 0.0003075115382671356,
+    "source_storage_aliases": [],
+    "direction_seed": 41004,
+    "condition": "direction_04",
+    "radius_label": "high",
+    "target_relative_radius": 0.0009,
+    "gaussian_l2": 24413.247354548253,
+    "gaussian_scale": 5.333599605737911e-05
+  }
+]

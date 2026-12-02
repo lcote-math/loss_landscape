@@ -1,0 +1,91 @@
+{
+  "created_utc": "2026-12-02T17:05:19.347000+00:00",
+  "purpose": "Packaging verification only; no training was performed",
+  "source_identities_verified": 84,
+  "deduplicated_paths": 3,
+  "torch_version": "2.7.1+cpu",
+  "numpy_version": "2.3.5",
+  "full_forward_evaluation_requested": true,
+  "constraint_audit": {
+    "updates": 5000,
+    "maximum_relative_displacement": 0.009999900612400733,
+    "violations": 0
+  },
+  "continuous_run_checkpoints": [
+    {
+      "step": 0,
+      "relative_displacement": 0.0,
+      "test_loss_from_saved_windows": 5.565798692665012,
+      "checkpoint_sha256": "d7bc423d6386362247d9836688245edcaf83e7bfd32884046fbcbb5add50aec7"
+    },
+    {
+      "step": 300,
+      "relative_displacement": 0.009999900244046102,
+      "test_loss_from_saved_windows": 4.529193158520351,
+      "checkpoint_sha256": "f0069f327520d0cc9e76ddd3552af56ae7033dd8648d5c480cb2f5572a70d569"
+    },
+    {
+      "step": 1000,
+      "relative_displacement": 0.009999900143242032,
+      "test_loss_from_saved_windows": 4.529059353490973,
+      "checkpoint_sha256": "8c11a7544f94927af7ae05e22c234cad621a5d455ca81a836ebf2e151f070b14"
+    },
+    {
+      "step": 2000,
+      "relative_displacement": 0.00999990022920896,
+      "test_loss_from_saved_windows": 4.5290002538803344,
+      "checkpoint_sha256": "683e8647eaf1adb7d37a6f31b9c591d1a5e82bf83665383daf9e290452d2f036"
+    },
+    {
+      "step": 5000,
+      "relative_displacement": 0.009999900283786419,
+      "test_loss_from_saved_windows": 4.5290113258908775,
+      "checkpoint_sha256": "0921f5ddca3870daec2c902ad437446429cacf4c20c474c2a1c46121dac6c4b5"
+    }
+  ],
+  "recovered_fraction_recomputed": 0.27640193638651583,
+  "radius_comparison_checkpoints": [
+    {
+      "run_id": "geometry_w128_s1729_global_e0.01_f0.1_m0.9_n500",
+      "epsilon": 0.01,
+      "mode": "global",
+      "updates": 500,
+      "relative_displacement": 0.009999046425096454,
+      "test_loss": 4.547197461411997
+    },
+    {
+      "run_id": "geometry_w128_s1729_global_e0.1_f0.1_m0.9_n500",
+      "epsilon": 0.1,
+      "mode": "global",
+      "updates": 500,
+      "relative_displacement": 0.09999904559714926,
+      "test_loss": 2.4969781956393717
+    },
+    {
+      "run_id": "w128_s1729_none_efree_lr0.003_n500",
+      "epsilon": null,
+      "mode": "none",
+      "updates": 500,
+      "relative_displacement": 1.0576227716024984,
+      "test_loss": 1.989061243773051
+    }
+  ],
+  "forward_evaluation": [
+    {
+      "model": "constrained_5000",
+      "recorded_loss": 4.5290113258908775,
+      "rescored_loss": 4.529011325891626,
+      "difference": 7.487344078072056e-13,
+      "test_target_count": 1281920
+    },
+    {
+      "model": "unrestricted_5000_reference",
+      "recorded_loss": 1.8147852941036213,
+      "rescored_loss": 1.8147852941036213,
+      "difference": 0.0,
+      "test_target_count": 1281920
+    }
+  ],
+  "elapsed_seconds": 32.21301679499811,
+  "passed": true
+}

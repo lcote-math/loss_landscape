@@ -1,0 +1,10 @@
+{
+  "date": "2026-12-02",
+  "syntax_files": 14,
+  "no_model_inference_or_training": true,
+  "pinned_metadata_hash_verification": "passed",
+  "original_file_hashes": "passed",
+  "help_and_prepare_only": "passed",
+  "prepared_command_paths_exist": true,
+  "saved_data_analysis_reconstruction": "All four summary/pairs JSON files agree; timestamps and relocation of the absolute input-directory prefix ignored, floating values compared at 1e-12 relative / 1e-13 absolute tolerance."
+}

@@ -1,0 +1,17 @@
+{
+  "python": "3.12.16",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "torch": "2.7.1+cpu",
+  "numpy": "2.3.5",
+  "threads": 8,
+  "interop_threads": 1,
+  "deterministic_algorithms": true,
+  "dtype": "torch.float32",
+  "device": "cpu",
+  "protocol_sha256": "40702fef5d1fee0bcaaa7b4b503c62840eb55f8f6eae62f53cf0e098562c9254",
+  "source_sha256": {
+    "model.py": "8f1f384a650417716990bb611b6d9bca1a73a7fe25f2ccaa2261ab7b66841437",
+    "train.py": "cac779c6d1aefe182290865c0495699e5b7e6830b9c3f0fc10c829312effe06e"
+  },
+  "data_manifest_sha256": "8afe962eebc96e3a7ac1c9c814a1a77778d04a993c2a495030f2be5c62d0715d"
+}

@@ -1,0 +1,17 @@
+{
+  "purpose": "Exploratory concrete example, not a held-out benchmark estimate",
+  "suite": "12 original three-operation bakery word problems, fixed before examining outputs",
+  "selection": "Inspect all 12 results; select a before-wrong/after-correct case with interpretable arithmetic change; report complete screening results",
+  "generation": {
+    "do_sample": false,
+    "max_new_tokens": 220,
+    "thinking": false
+  },
+  "comparison": "Identical encoded prompt and identical teacher-forced mathematical prefixes",
+  "dtype": "float32 model forward; float64 log-softmax",
+  "attention": "sdpa",
+  "architecture_compatibility": "Use original Qwen3-0.6B architecture config for both, preserving rope_theta=1000000. The RL checkpoint was saved by a newer Transformers using rope_parameters.",
+  "probability": "Full vocabulary at temperature 1, no top-k/top-p restriction",
+  "interpretation": "Products of number-plus-newline probabilities describe a controlled clamped-format generation protocol, not unrestricted word-problem success probability",
+  "script_sha256": "aed5a3d5ddb5c6d2c18db18654d8da30a2a64946b8b08683d1000c74a9593999"
+}

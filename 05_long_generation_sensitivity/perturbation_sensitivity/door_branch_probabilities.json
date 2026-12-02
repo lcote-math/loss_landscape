@@ -1,0 +1,20 @@
+{
+  "condition": "direction_01",
+  "prompt_id": "door",
+  "common_generated_prefix": " a man standing in the middle of the street. He was wearing a black coat and a white hat. He",
+  "next_token_position_one_based": 23,
+  "total_variation": 0.006615062240893246,
+  "tokens": [
+    {
+      "token": " had",
+      "baseline_probability": 0.3460976901933952,
+      "perturbed_probability": 0.3440594491042139
+    },
+    {
+      "token": " was",
+      "baseline_probability": 0.3433807577053405,
+      "perturbed_probability": 0.3493163229690832
+    }
+  ],
+  "source": "Baseline probabilities from cached full logits; perturbed had probability directly recorded. Perturbed was probability reconstructed from the recorded top1/top2 logit margin. The had token has probability>1/3 and is not top1, proving it is top2."
+}

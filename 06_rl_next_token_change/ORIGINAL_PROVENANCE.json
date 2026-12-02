@@ -1,0 +1,9 @@
+{
+  "packaging_date": "2026-12-02",
+  "source_archive": "deliverables/qwen_rl_composition_experiment.zip",
+  "source_archive_bytes": 3900892,
+  "source_archive_sha256": "0c92149ea7a84d299ce6119809b35bc1c4693aa3e6b6274f2b15a120917cd548",
+  "changes": "Original archive extracted without altering recorded data/source; public checkpoint metadata/tokenizer assets and packaging documentation were added. No inference or RL training was rerun.",
+  "linearity_chord": "Not included: it is a separate follow-up interpolation experiment not needed for this draft reference.",
+  "original_archive_manifest": "CONTENTS_SHA256.json"
+}

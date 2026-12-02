@@ -1,0 +1,340 @@
+{
+  "complete_conditions": [
+    "direction_01",
+    "direction_02",
+    "direction_03",
+    "direction_04",
+    "direction_05"
+  ],
+  "results": "/workspace/scratch/8b5e966f8db2/perturbation_sensitivity/measured_results512.json",
+  "pairs": "/workspace/scratch/8b5e966f8db2/perturbation_sensitivity/all_paired_continuations512.json",
+  "old_prefix_integrity_passed": true,
+  "continuations": {
+    "greedy": {
+      "pairs": 25,
+      "token_horizons": {
+        "1": {
+          "available_pairs": 25,
+          "unavailable_pairs": 0,
+          "identical_pairs": 25,
+          "changed_pairs": 0,
+          "changed_fraction": 0.0,
+          "either_sequence_terminated_by_horizon": 0,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "20": {
+          "available_pairs": 25,
+          "unavailable_pairs": 0,
+          "identical_pairs": 22,
+          "changed_pairs": 3,
+          "changed_fraction": 0.12,
+          "either_sequence_terminated_by_horizon": 0,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "50": {
+          "available_pairs": 25,
+          "unavailable_pairs": 0,
+          "identical_pairs": 19,
+          "changed_pairs": 6,
+          "changed_fraction": 0.24,
+          "either_sequence_terminated_by_horizon": 1,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "128": {
+          "available_pairs": 25,
+          "unavailable_pairs": 0,
+          "identical_pairs": 12,
+          "changed_pairs": 13,
+          "changed_fraction": 0.52,
+          "either_sequence_terminated_by_horizon": 1,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "256": {
+          "available_pairs": 25,
+          "unavailable_pairs": 0,
+          "identical_pairs": 12,
+          "changed_pairs": 13,
+          "changed_fraction": 0.52,
+          "either_sequence_terminated_by_horizon": 4,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "384": {
+          "available_pairs": 25,
+          "unavailable_pairs": 0,
+          "identical_pairs": 11,
+          "changed_pairs": 14,
+          "changed_fraction": 0.56,
+          "either_sequence_terminated_by_horizon": 6,
+          "both_sequences_terminated_by_horizon": 5
+        },
+        "512": {
+          "available_pairs": 25,
+          "unavailable_pairs": 0,
+          "identical_pairs": 11,
+          "changed_pairs": 14,
+          "changed_fraction": 0.56,
+          "either_sequence_terminated_by_horizon": 6,
+          "both_sequences_terminated_by_horizon": 5
+        }
+      },
+      "after_128_tokens": {
+        "identical_through_128_pairs": 12,
+        "identical_and_both_nonterminated_at_128_pairs": 12,
+        "newly_divergent_at_tokens_129_to_512": 1,
+        "still_identical_through_512": 11,
+        "new_divergence_fraction_of_previously_identical": 0.08333333333333333,
+        "new_divergence_fraction_of_previously_identical_and_nonterminated": 0.08333333333333333,
+        "pairs": [
+          {
+            "condition": "direction_01",
+            "prompt_id": "village",
+            "sampling_seed": null,
+            "first_divergent_token_index": 279,
+            "first_divergent_token_number": 280
+          }
+        ]
+      }
+    },
+    "temperature_one_shared_noise": {
+      "pairs": 50,
+      "token_horizons": {
+        "1": {
+          "available_pairs": 50,
+          "unavailable_pairs": 0,
+          "identical_pairs": 49,
+          "changed_pairs": 1,
+          "changed_fraction": 0.02,
+          "either_sequence_terminated_by_horizon": 0,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "20": {
+          "available_pairs": 50,
+          "unavailable_pairs": 0,
+          "identical_pairs": 42,
+          "changed_pairs": 8,
+          "changed_fraction": 0.16,
+          "either_sequence_terminated_by_horizon": 0,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "50": {
+          "available_pairs": 50,
+          "unavailable_pairs": 0,
+          "identical_pairs": 32,
+          "changed_pairs": 18,
+          "changed_fraction": 0.36,
+          "either_sequence_terminated_by_horizon": 0,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "128": {
+          "available_pairs": 50,
+          "unavailable_pairs": 0,
+          "identical_pairs": 16,
+          "changed_pairs": 34,
+          "changed_fraction": 0.68,
+          "either_sequence_terminated_by_horizon": 7,
+          "both_sequences_terminated_by_horizon": 3
+        },
+        "256": {
+          "available_pairs": 50,
+          "unavailable_pairs": 0,
+          "identical_pairs": 8,
+          "changed_pairs": 42,
+          "changed_fraction": 0.84,
+          "either_sequence_terminated_by_horizon": 23,
+          "both_sequences_terminated_by_horizon": 8
+        },
+        "384": {
+          "available_pairs": 50,
+          "unavailable_pairs": 0,
+          "identical_pairs": 7,
+          "changed_pairs": 43,
+          "changed_fraction": 0.86,
+          "either_sequence_terminated_by_horizon": 29,
+          "both_sequences_terminated_by_horizon": 9
+        },
+        "512": {
+          "available_pairs": 50,
+          "unavailable_pairs": 0,
+          "identical_pairs": 5,
+          "changed_pairs": 45,
+          "changed_fraction": 0.9,
+          "either_sequence_terminated_by_horizon": 37,
+          "both_sequences_terminated_by_horizon": 17
+        }
+      },
+      "after_128_tokens": {
+        "identical_through_128_pairs": 16,
+        "identical_and_both_nonterminated_at_128_pairs": 14,
+        "newly_divergent_at_tokens_129_to_512": 11,
+        "still_identical_through_512": 5,
+        "new_divergence_fraction_of_previously_identical": 0.6875,
+        "new_divergence_fraction_of_previously_identical_and_nonterminated": 0.7857142857142857,
+        "pairs": [
+          {
+            "condition": "direction_01",
+            "prompt_id": "morning",
+            "sampling_seed": 71002,
+            "first_divergent_token_index": 229,
+            "first_divergent_token_number": 230
+          },
+          {
+            "condition": "direction_02",
+            "prompt_id": "morning",
+            "sampling_seed": 71001,
+            "first_divergent_token_index": 136,
+            "first_divergent_token_number": 137
+          },
+          {
+            "condition": "direction_02",
+            "prompt_id": "mathematics",
+            "sampling_seed": 71001,
+            "first_divergent_token_index": 137,
+            "first_divergent_token_number": 138
+          },
+          {
+            "condition": "direction_02",
+            "prompt_id": "village",
+            "sampling_seed": 71002,
+            "first_divergent_token_index": 451,
+            "first_divergent_token_number": 452
+          },
+          {
+            "condition": "direction_03",
+            "prompt_id": "morning",
+            "sampling_seed": 71001,
+            "first_divergent_token_index": 136,
+            "first_divergent_token_number": 137
+          },
+          {
+            "condition": "direction_03",
+            "prompt_id": "morning",
+            "sampling_seed": 71002,
+            "first_divergent_token_index": 172,
+            "first_divergent_token_number": 173
+          },
+          {
+            "condition": "direction_04",
+            "prompt_id": "mathematics",
+            "sampling_seed": 71001,
+            "first_divergent_token_index": 412,
+            "first_divergent_token_number": 413
+          },
+          {
+            "condition": "direction_05",
+            "prompt_id": "morning",
+            "sampling_seed": 71001,
+            "first_divergent_token_index": 136,
+            "first_divergent_token_number": 137
+          },
+          {
+            "condition": "direction_05",
+            "prompt_id": "village",
+            "sampling_seed": 71001,
+            "first_divergent_token_index": 368,
+            "first_divergent_token_number": 369
+          },
+          {
+            "condition": "direction_05",
+            "prompt_id": "mathematics",
+            "sampling_seed": 71001,
+            "first_divergent_token_index": 192,
+            "first_divergent_token_number": 193
+          },
+          {
+            "condition": "direction_05",
+            "prompt_id": "mathematics",
+            "sampling_seed": 71002,
+            "first_divergent_token_index": 143,
+            "first_divergent_token_number": 144
+          }
+        ]
+      }
+    },
+    "temperature_one_independent_baseline": {
+      "pairs": 5,
+      "token_horizons": {
+        "1": {
+          "available_pairs": 5,
+          "unavailable_pairs": 0,
+          "identical_pairs": 0,
+          "changed_pairs": 5,
+          "changed_fraction": 1.0,
+          "either_sequence_terminated_by_horizon": 0,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "20": {
+          "available_pairs": 5,
+          "unavailable_pairs": 0,
+          "identical_pairs": 0,
+          "changed_pairs": 5,
+          "changed_fraction": 1.0,
+          "either_sequence_terminated_by_horizon": 0,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "50": {
+          "available_pairs": 5,
+          "unavailable_pairs": 0,
+          "identical_pairs": 0,
+          "changed_pairs": 5,
+          "changed_fraction": 1.0,
+          "either_sequence_terminated_by_horizon": 0,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "128": {
+          "available_pairs": 5,
+          "unavailable_pairs": 0,
+          "identical_pairs": 0,
+          "changed_pairs": 5,
+          "changed_fraction": 1.0,
+          "either_sequence_terminated_by_horizon": 1,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "256": {
+          "available_pairs": 5,
+          "unavailable_pairs": 0,
+          "identical_pairs": 0,
+          "changed_pairs": 5,
+          "changed_fraction": 1.0,
+          "either_sequence_terminated_by_horizon": 3,
+          "both_sequences_terminated_by_horizon": 0
+        },
+        "384": {
+          "available_pairs": 5,
+          "unavailable_pairs": 0,
+          "identical_pairs": 0,
+          "changed_pairs": 5,
+          "changed_fraction": 1.0,
+          "either_sequence_terminated_by_horizon": 3,
+          "both_sequences_terminated_by_horizon": 1
+        },
+        "512": {
+          "available_pairs": 5,
+          "unavailable_pairs": 0,
+          "identical_pairs": 0,
+          "changed_pairs": 5,
+          "changed_fraction": 1.0,
+          "either_sequence_terminated_by_horizon": 4,
+          "both_sequences_terminated_by_horizon": 2
+        }
+      },
+      "after_128_tokens": {
+        "identical_through_128_pairs": 0,
+        "identical_and_both_nonterminated_at_128_pairs": 0,
+        "newly_divergent_at_tokens_129_to_512": 0,
+        "still_identical_through_512": 0,
+        "new_divergence_fraction_of_previously_identical": null,
+        "new_divergence_fraction_of_previously_identical_and_nonterminated": null,
+        "pairs": []
+      }
+    }
+  },
+  "sampled_trajectory_kl_estimate_by_horizon": {
+    "1": 0.00012209894420449495,
+    "20": 0.003828769227061,
+    "50": 0.008392974462045188,
+    "128": 0.019526171586862266,
+    "256": 0.03241252184107175,
+    "384": 0.04290530026239946,
+    "512": 0.05113896497985983
+  }
+}

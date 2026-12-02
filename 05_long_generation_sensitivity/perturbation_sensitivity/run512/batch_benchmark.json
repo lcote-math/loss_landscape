@@ -1,0 +1,10 @@
+{
+  "batch5_seconds_per_step": 0.2803842526874405,
+  "batch15_seconds_per_step": 0.3616929158124549,
+  "full_experiment_estimated_speedup": 2.3255992066443354,
+  "shared_sample_seed71001_extension16_tokens_exactly_agree": true,
+  "prefix_problem": null,
+  "selected_batch_size": 15,
+  "benchmark_new_steps": 16,
+  "selection_rule": "Use15 if all prefix decisions and the16-token sampled extension agree, and throughput exceeds batch5 by at least25 percent."
+}

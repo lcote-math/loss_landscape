@@ -1,0 +1,5 @@
+# Install a CPU or CUDA build of PyTorch appropriate for your machine first.
+# The original CPU pilot used torch 2.7.1+cpu; ==2.7.1 also accepts that local build.
+torch==2.7.1
+numpy==2.3.5
+matplotlib==3.10.8

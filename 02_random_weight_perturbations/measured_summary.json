@@ -1,0 +1,52 @@
+{
+  "provenance": "Extracted from archived portable reproduction records; no new model run during packaging.",
+  "experimental_scope": "One draw per restricted random-control family, not a random sample from the full parameter ball.",
+  "model": "openai-community/gpt2",
+  "revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "loss_units": "nats per GPT-2 BPE next-token target",
+  "controls": [
+    {
+      "probe": "subpercent_768_positions",
+      "name": "random_bias_7.5_seed1729",
+      "positions": 768,
+      "relative_norm": 0.004981460402940287,
+      "percent_relative_norm": 0.4981460402940287,
+      "baseline_ce": 4.281386065059624,
+      "control_ce": 4.575977126296324,
+      "delta_ce": 0.29459106123669976,
+      "baseline_perplexity": 72.34063938249611,
+      "control_perplexity": 97.12289412055706,
+      "baseline_accuracy": 0.328125,
+      "control_accuracy": 0.296875
+    },
+    {
+      "probe": "subtenth_3072_positions",
+      "name": "random_seven_gains_minus_0.5_seed2026",
+      "positions": 3072,
+      "relative_norm": 0.0008786470267743644,
+      "percent_relative_norm": 0.08786470267743644,
+      "baseline_ce": 3.577490372840178,
+      "control_ce": 3.5804819052766494,
+      "delta_ce": 0.0029915324364715445,
+      "baseline_perplexity": 35.7836245100675,
+      "control_perplexity": 35.89083266186281,
+      "baseline_accuracy": 0.3776041666666667,
+      "control_accuracy": 0.376953125
+    },
+    {
+      "probe": "subhundredth_3072_positions",
+      "name": "period_coordinate654_plus_0.15_control",
+      "positions": 3072,
+      "relative_norm": 9.962920714104183e-05,
+      "percent_relative_norm": 0.009962920714104184,
+      "baseline_ce": 3.2978474269162112,
+      "control_ce": 3.2977879227472933,
+      "delta_ce": -5.950416891797872e-05,
+      "baseline_perplexity": 27.05433975300745,
+      "control_perplexity": 27.052729954900148,
+      "baseline_accuracy": 0.4147135416666667,
+      "control_accuracy": 0.4143880208333333,
+      "mean_TV": 0.00051586612670071
+    }
+  ]
+}

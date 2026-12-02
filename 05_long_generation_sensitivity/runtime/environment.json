@@ -1,0 +1,25 @@
+{
+  "python": "3.12.16",
+  "cpu_count": 9,
+  "cpu_capability": "AVX2",
+  "cuda_available": false,
+  "ram_bytes": 10451402752,
+  "ram_available_bytes": 9566388224,
+  "versions": {
+    "torch": "2.7.1+cpu",
+    "transformers": "4.51.3",
+    "numpy": "2.3.5",
+    "safetensors": "0.8.0",
+    "huggingface_hub": "0.36.2",
+    "tokenizers": "0.21.4",
+    "accelerate": "1.10.1",
+    "psutil": "7.2.2"
+  },
+  "pythonpath": "/workspace/scratch/8b5e966f8db2/runtime/deps",
+  "imported_model_classes": [
+    "AutoModelForCausalLM",
+    "Qwen2ForCausalLM",
+    "Olmo2ForCausalLM"
+  ],
+  "recommendation": "Use float32 on this AVX2 CPU; low_cpu_mem_usage=True is supported by installed accelerate. Load paired checkpoints sequentially to conserve memory."
+}
